@@ -1,0 +1,358 @@
+{
+ "headline": "Irca, CVC si ritira dal deal da 3 mld con Advent; sul fronte macro i mercati scontano rialzi dei tassi e il Fed hike pesa sullo yen",
+ "top": [
+  {
+   "id": "4fa887e298",
+   "title": "CVC to acquire Irca from Advent",
+   "source": "PEI Private Equity",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdDJMcFJpOXlGUGFldWtGcWdyeG8zZG44YW02bDhsRWtPd3NaTTYzVzY3cGQtMG5UQzVsYzFCbFdmQnQwWks0NEFpcXBMQVVZLXZKbldZWEVNWW9nclpmRl9BbklIZThIeGQwVXN6a2tUV09CWEd6a043NGhQVldUTA?oc=5",
+   "published": "2026-11-28T19:04:09+00:00",
+   "category": "LBO / PE Italia",
+   "tags": [
+    "Irca",
+    "CVC",
+    "Advent",
+    "secondary buyout"
+   ],
+   "summary": "Secondo PEI Private Equity, CVC acquisirà Irca da Advent. Dal solo titolo non emergono prezzo, struttura del debito o finanziatori.",
+   "why_it_matters": "Se confermato, è un secondary buyout tra due grandi sponsor. Per un banker LevFin conta il pacchetto di finanziamento: leva, banche e fondi di direct lending coinvolti, e se sia un refinancing o un nuovo debito. Per ora questi dati mancano.",
+   "for_you": "Da seguire come caso di secondary buyout tra grandi sponsor. Quando escono i dettagli, guarda come cambia la struttura del debito rispetto al deal di Advent: è un buon argomento da colloquio.",
+   "verified": false,
+   "exploratory": false,
+   "original_url": null
+  },
+  {
+   "id": "f2df033d65",
+   "title": "Private equity, 549 operazioni in Italia nei primi 10 mesi del 2026 per un EV pro-quota di 39,7 mld euro. Il report di BeBeez",
+   "source": "BeBeez",
+   "url": "https://bebeez.it/insight-views/private-equity-549-operazioni-in-italia-nei-primi-10-mesi-del-2026-per-un-ev-pro-quota-di-397-mld-euro-il-report-di-bebeez/",
+   "published": "2026-11-28T08:53:59+00:00",
+   "category": "LBO / PE Italia",
+   "tags": [
+    "BeBeez",
+    "report",
+    "private equity Italia",
+    "EV"
+   ],
+   "summary": "Il report di BeBeez conta 549 operazioni di private equity in Italia nei primi 10 mesi del 2026, per un EV pro-quota di 39,7 mld euro. Il testo recuperato contiene solo annunci anonimi di ricerca target e cessioni, non il contenuto del report, quindi la sintesi si basa sul titolo.",
+   "why_it_matters": "Il dato dà l'ordine di grandezza dell'attività degli sponsor in Italia, cioè la pipeline di deal che richiedono finanziamento. Mancano la ripartizione per tipologia (buyout, add-on, exit) e il ruolo del debito.",
+   "for_you": "Utile come dato di contesto per un colloquio sul mercato LBO italiano. Cerca il report completo per vedere la quota di buyout e di operazioni mid-market.",
+   "verified": false,
+   "exploratory": false,
+   "original_url": null
+  },
+  {
+   "id": "1751a3a902",
+   "title": "Blackstone tra i fondi disposti a finanziare l'acquisizione di Everaxis, azienda francese del settore difesa",
+   "source": "la Repubblica",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQzFoNjdRcU01MXJPbVFIZldiZFlMNV9vZTRDMnNpX1U5bGN2R3A5MzV2RHE2Zmhjd3VtQ3FiTTBqTnlUbG5icVA1MS1LNmRmeWc5U3dobnBMbkxyR1lMUThaOWJ1azY3ckpXZlNSaFhkUlJYSFZHOGswcWFpOXdVUmhSa0JZajRUY0ZvclhLS2w3ZzRQWnFWdWdJYUFrS1Jvb2ZpWVpNdU9zTnZ4cXZ4ZEY1VFJtbXBsdm9hZGxkWFI0emZ1MDR1QnVoN0kwTDh5UEtKWm1CdV9MMGdpQmdLbG1LZU9SX3FiMEdPcHhn?oc=5",
+   "published": "2026-11-27T19:33:00+00:00",
+   "category": "LevFin & Private credit",
+   "tags": [
+    "Blackstone",
+    "Everaxis",
+    "difesa",
+    "financing"
+   ],
+   "summary": "Secondo la Repubblica, Blackstone è tra i fondi disposti a finanziare l'acquisizione di Everaxis, azienda francese del settore difesa. Dal titolo non emergono importi, condizioni né l'identità dell'acquirente.",
+   "why_it_matters": "Segnala l'interesse dei fondi di credito alternativo per il finanziamento di asset della difesa europea. Per un banker LevFin è un esempio di competizione tra private credit e banche; restano da capire dimensione, leva e struttura.",
+   "for_you": "Il tema difesa europea e il ruolo dei fondi come finanziatori è da seguire per un percorso Londra/Parigi. Tieni d'occhio i dettagli del financing quando usciranno.",
+   "verified": false,
+   "exploratory": true,
+   "original_url": null
+  }
+ ],
+ "market_pill": {
+  "what_is_happening": "I mercati scontano rialzi dei tassi di Fed, BCE e BoE nei prossimi 12 mesi, con tassi alti che potrebbero durare a lungo. Wall Street chiude in rialzo in una settimana volatile per i titoli AI, mentre i metalli preziosi salgono con la ripresa del risk appetite. S&P ha messo la Francia a outlook negativo.",
+  "for_you": "Il rialzo dei metalli preziosi sostiene la piccola quota in oro, e il rimbalzo dell'AI è coerente con la tesi sulle infrastrutture AI, pur con alta volatilità. Il contesto di tassi in salita conferma la cautela sul private credit; l'USD/JPY con yen debole tocca invece la tesi Giappone.",
+  "watch": "Nessuna azione: proseguire il PAC. Monitorare le prossime decisioni di BCE e Fed e l'evoluzione dello spread sulla Francia dopo il downgrade dell'outlook.",
+  "sources": [
+   {
+    "title": "Markets Bet on Fed, ECB and BOE Rate Hikes Over the Next 12 Months as High Rates Could Last Until 2031",
+    "source": "KuCoin",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JRW9xWjV0c25Kdm5LTGVJNzVFX1pMbHVlQkdNaXlFbnVzLVVXTlhLeGxrNWJXbmNpVWFXMExyM0JWVUxPYWNodG1qazE4M3JlMEFseE1zbjdTR2NCR04wbmZTaEtJRU50NEJaX29Ldk8?oc=5"
+   },
+   {
+    "title": "Wall Street ends higher as battered AI stocks gain in volatile week",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVGx5dUNYcGtCM2ZGUXB0RDNfNzF5TkNJNEctdjFiak5JRHExWWZVODg2c3hDcDZCUjdpWGpVYUg2bFE4UE5NQVJZUk52UzZGS082TTJiRWN4MTVxQlNXSTlmWnkzXzlyUzJONjlGSkNzVFNFSUlvRTRXQWxpbC1mQ2llcXRWWEIwZlpnVjBDZy1LcXU0MGc?oc=5"
+   },
+   {
+    "title": "Precious Metals Rally as AI Trade Revives Risk Appetite",
+    "source": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORmhUS2hfSENsVnNTc1FUcmFiYjZPSndvTnpmQzVsTDktbVEtTUpPZE9oTGFhdFRkckd4Y3VUMURSeThfSVU5NGtnc2tRbzVsVmotNlVoVUhBc0ZRZ1ZsNHhaelFXbFNxRy1lTjgxbmEzQTNwVFNMT2hldC1jejN0c0VWM0NZZ3d4Vmx6RHJUdFNwTlpmUU9qT083NkVGbTBZMW0xa0hmbG1kMlBwSDRSQm13?oc=5"
+   },
+   {
+    "title": "S&P cuts France outlook to negative on budget, politics",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSHlHVU5tTTJaQ21PUzY4S1VubHVSYk5rMy1rRFJYbWpKTUNLR0ljaGNMTklRLTVGSC1YN3FLeV9BNFRVbmMzM25jckV0MHJ0ME5GMGxheEwtS2lNWWVTc1lGdkloLURKc2FxWEkwZ3plS0ZFV2hqR09DNEpmeGp0QV85alE0c0xINHV1bTZSUko1UklHZk5DYUtsWmptekpxN3JjakVWeFItNjhMYllSMF96QWVzOU1LeW5JcnNNNkhiYXhpSUE?oc=5"
+   }
+  ],
+  "stock_ideas": []
+ },
+ "briefs": [
+  {
+   "id": "8cce182eba",
+   "title": "Keyhaven Capital backs Augens Capital’s investment in SRG Associati",
+   "source": "PEI Private Equity",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ3M1ZE41THVqUVV1Uk5TUkswcFB4SEdLQ3U3TXJPclRuUUNIWFFtSHpPR3FSTWFxa1BHbVdnM1hiQ1p3NW1GZ1lmXzVpdEI2MFcwZ0dWck01eWlxT2VOaklZbDZ5ZFZpd3k2NDdLTWxmRGlXN01wZWpGMlJkOUswQUNYNlhHVFBUNy1DcjNCbWFpMXFvRFIyTDdSOG4wQkIwakNkcm83b0wzcGhmdnpV?oc=5",
+   "published": "2026-11-28T00:22:07+00:00",
+   "category": "LBO / PE Italia",
+   "tags": [
+    "Keyhaven",
+    "Augens",
+    "SRG Associati"
+   ],
+   "one_liner": "Keyhaven Capital sostiene l'investimento di Augens Capital in SRG Associati: operazione mid-market di private equity sul mercato italiano."
+  },
+  {
+   "id": "ebdbcbddb9",
+   "title": "Piazza Affari chiude in forte rialzo, FTSE MIB a 49.276 punti",
+   "source": "BusinessCommunity.it",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSjVXcUh0ZHRraFJSYzI3NTJsTWprdUpMdlZOVWtKaVZab3NZSlNINEU3Y21lZzBWUnExS0pDRDk3SWV4VGw0dGstdlY2VkQ1V3hBN3RzM295ODI1S2JxaDJkVXlfMnF1STFVSTBWcS1ybjZRNzVzbGxDWHo4dXdQaHR3QXdjSUd4Z0hqNVM4THZkRnpVRk8tS3RDNGg5Uy1jOHI0RXFmdkRMN2NlOWxuc0dEbFU1V1JfMXZ0SVdxdzZhSEdZMXhv0gHGAUFVX3lxTFAtUXVOZEVoMjBBeXliR1VLeWl6eGlERjByMXBpQm5lVjFqWlZDQ1h6RXlDSFV0M1dCeEFQZkFvTTBKR2NITnRpZ1o5a29uR0xVQUtsY1dsU0dtb3k5Q1NVaUhsRWlKVDdNaTRQaEg3bEpMM19ESzVocGo3N1YtMWVIVjZfaFNQSHZXWE92LXJkWGtidnIxRF9CSnp1Nk9VQjZYU2xad2Z4NzVNTEpOWkxWRW0yT3h2OTg2R1ZhMjVYV2pUTG5fdw?oc=5",
+   "published": "2026-11-27T19:05:26+00:00",
+   "category": "Piazza Affari / EGM",
+   "tags": [
+    "FTSE MIB",
+    "Piazza Affari"
+   ],
+   "one_liner": "Piazza Affari chiude in forte rialzo venerdì, con il FTSE MIB a 49.276 punti."
+  },
+  {
+   "id": "9f1aa23162",
+   "title": "Spain’s NxN acquires hosting and services firm Occentus Networks",
+   "source": "BeBeez International",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMmg5WDFQaXhSRVhPbHRHRW5jM1ZBd3MxSVJ4eGpxZWRmSlZidF9FQTRlbS1EOFg1TzRLM2VqQ0pFRDExc2F0TEJEMzFkUVp1MHZWWGlqUUtPeGltR21tb21SQk1DT2FsY1U5ZDl6dnNRdnB5aDV4N1ctYVJ0a0NYRTlzNXNJU0VFYWpkSFltQWdHLUhpMEw5Ng?oc=5",
+   "published": "2026-11-28T08:09:09+00:00",
+   "category": "LBO / PE Italia",
+   "tags": [
+    "NxN",
+    "Occentus Networks",
+    "add-on"
+   ],
+   "one_liner": "La spagnola NxN rileva Occentus Networks, società di hosting e servizi: un add-on sul mercato iberico segnalato da BeBeez International."
+  },
+  {
+   "id": "c1e91c03b3",
+   "title": "BeBeez Magazine n. 47 – Private capital, la sfida non è più soltanto trovare i capitali. Ma saperli investire",
+   "source": "BeBeez",
+   "url": "https://bebeez.it/bebeez-mag/bebeez-magazine-n-47-private-capital-la-sfida-non-e-piu-soltanto-trovare-i-capitali-ma-saperli-investire/",
+   "published": "2026-11-28T15:33:09+00:00",
+   "category": "Fondi PE",
+   "tags": [
+    "private capital",
+    "BeBeez"
+   ],
+   "one_liner": "BeBeez Magazine n. 47: nel private capital la sfida non è più raccogliere capitali ma saperli investire."
+  },
+  {
+   "id": "d365094b27",
+   "title": "Tesla: Norges Bank in assemblea voterà contro la remunerazione 2025 di Musk",
+   "source": "Il Sole 24 ORE",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWjJNWWtibXE3aHBYRUhyeWtXX3FSZUEtclZFQU9QU1AxMTEzbW42WURMZml4S3F4T20wcjRZVHBQUGhzbzFhdHM3cmRwUXEtRzNPRWEyYjFqbUM0S3dDNWZUWTFrSDVpTlZkaFUweTVVWGNtVDZhNk9QejBQUndEV2V6NXA2dFd2QjVnNlFDUkFTWnVjVkxtTVBsQTY2dktsejRjclp1OGp3Zw?oc=5",
+   "published": "2026-11-28T17:50:04+00:00",
+   "category": "Macro & Mercati",
+   "tags": [
+    "Tesla",
+    "Norges Bank",
+    "governance"
+   ],
+   "one_liner": "Norges Bank voterà in assemblea contro la remunerazione 2025 di Musk in Tesla."
+  },
+  {
+   "id": "197baa14b7",
+   "title": "Form 8K T. Rowe Price OHA Select Private Credit Fund For: 27 November By Investing.com",
+   "source": "Investing.com India",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdkZjYnFGcEYyVlRVZy1fZzNiUThnQnB4YTVuUnJjZ1UybC1lOEU2RHFfbHJ1Y2ZraTYxNXFjRUlEMlBHY29xbEx2UTZWT2RVckZMV3VsaF81b25hdk85QllPYkh3U1diVWFSS0VlVlhqVnl3QlR0dG9CLUVpT0ZnY1p6NS02VVBqUWhKd1NYNUwzZU5jUlEtVkNHSmxwaE9YMVU4MjBGQTJnR3pIZzRWU3R1d21CX29yRTZ3Vk5NbkdWd0VXMHFF?oc=5",
+   "published": "2026-11-27T22:17:10+00:00",
+   "category": "LevFin & Private credit",
+   "tags": [
+    "T. Rowe Price",
+    "OHA",
+    "private credit"
+   ],
+   "one_liner": "T. Rowe Price OHA Select Private Credit Fund deposita un Form 8-K del 27 novembre: segnale sul fronte dei fondi di private credit evergreen."
+  }
+ ],
+ "international": [
+  {
+   "id": "4f77518c07",
+   "title": "Puig to buy Parfums de Marly owner from Advent in €1.2 billion deal",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR0hlSDU3ZzhTM1JDY2MxREZMRjM2NFhQTm5fSG14Zmp0SFQwUFhSSTRtS25rQllOU29QZy1fZ2tmcGlGZU1rOC1FQUkteE8teXg5UUoxTmdCLXM0LUNtT2dZT29CQ1VVMkFianB6SFhQZnFDN0dhaFJ1WU5vTW5Cd0ZrZnpwOFRxQ1c2blJhRkZMcDE0X08wOFlqWllOR3lxdkxqLUM3T1kyM2syUFA2cTFPOThMamtsVmc?oc=5",
+   "published": "2026-11-27T20:03:50+00:00",
+   "category": "LBO / PE Italia",
+   "tags": [
+    "Puig",
+    "Advent",
+    "Parfums de Marly",
+    "exit"
+   ],
+   "one_liner": "Puig acquista da Advent il proprietario di Parfums de Marly in un deal da 1,2 miliardi di euro: exit rilevante per lo sponsor."
+  },
+  {
+   "id": "644e7ac359",
+   "title": "S&P cuts France outlook to negative on budget, politics",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSHlHVU5tTTJaQ21PUzY4S1VubHVSYk5rMy1rRFJYbWpKTUNLR0ljaGNMTklRLTVGSC1YN3FLeV9BNFRVbmMzM25jckV0MHJ0ME5GMGxheEwtS2lNWWVTc1lGdkloLURKc2FxWEkwZ3plS0ZFV2hqR09DNEpmeGp0QV85alE0c0xINHV1bTZSUko1UklHZk5DYUtsWmptekpxN3JjakVWeFItNjhMYllSMF96QWVzOU1LeW5JcnNNNkhiYXhpSUE?oc=5",
+   "published": "2026-11-27T22:46:09+00:00",
+   "category": "Macro & Mercati",
+   "tags": [
+    "S&P",
+    "Francia",
+    "rating"
+   ],
+   "one_liner": "S&P porta l'outlook della Francia a negativo per bilancio e instabilità politica: rischio per spread e credito europeo."
+  },
+  {
+   "id": "5a0e3289fc",
+   "title": "Verizon in talks over $6 billion deal for Fidium, FT reports",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMG12dXVFaTVOY1I4QnVlelVHenRWT3RKNDA4RWotOXZLSTF0ZThySjZUWlcycnlwNmZ4cjF3SDZIbUdydlJVOWNxNjlqcVBYb3RjcTZSbjNpRkZPZUZBUkxtSWlwVzZENnZIVkNzVFBfTndxc25wN2RobHZSajFLVTlxYVRCcXA3U2FadjlTUS1kNVlOaUVGVlVqUHktUF8yX3pWSmNLY0JKOXAzV2lz?oc=5",
+   "published": "2026-11-27T18:25:00+00:00",
+   "category": "M&A Italia",
+   "tags": [
+    "Verizon",
+    "Fidium",
+    "telecom"
+   ],
+   "one_liner": "Verizon in trattative per un deal da 6 miliardi di dollari su Fidium, secondo il Financial Times."
+  },
+  {
+   "id": "d87d129880",
+   "title": "Europeans work to save Iran deal, and business, after Trump pulls out",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMW5RM1lRaHpYTW9HSDhLSUdjS3ZLR1lrbS1hRnRDQ2lMLW40eE5WODhKdnpXODB2Q244Q25rejF0aFJCRWc2WlBUVU5wYmo1c1FxMTNuY1VOcHBwNFAxYm4xejhCTVJrOU42WVE3eXpKSlZ0M3FSanRwTVNNVWxVRmlKNUlnV3YtR0dfQ1JxcUxEVFZuYkU2UDZidGVsaFFoam83OHd3YU96bUF2dEZnVXhSQTlaWmY1NUwxa0RLWXo?oc=5",
+   "published": "2026-11-28T01:01:24+00:00",
+   "category": "Macro & Mercati",
+   "tags": [
+    "Iran",
+    "Trump",
+    "Europa"
+   ],
+   "one_liner": "Gli europei cercano di salvare l'accordo con l'Iran e gli affari dopo il ritiro di Trump: rischio geopolitico su energia e mercati."
+  }
+ ],
+ "deals": [
+  {
+   "date": "2026-11-28",
+   "target": "Irca",
+   "buyer": "CVC",
+   "seller": "Advent",
+   "deal_type": "Secondary buyout",
+   "sector": null,
+   "country": null,
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "PEI Private Equity",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdDJMcFJpOXlGUGFldWtGcWdyeG8zZG44YW02bDhsRWtPd3NaTTYzVzY3cGQtMG5UQzVsYzFCbFdmQnQwWks0NEFpcXBMQVVZLXZKbldZWEVNWW9nclpmRl9BbklIZThIeGQwVXN6a2tUV09CWEd6a043NGhQVldUTA?oc=5",
+   "title": "CVC to acquire Irca from Advent"
+  },
+  {
+   "date": "2026-11-27",
+   "target": "Parfums de Marly",
+   "buyer": "Puig",
+   "seller": "Advent",
+   "deal_type": "Exit",
+   "sector": "Profumeria",
+   "country": null,
+   "ev_eur_m": 1200.0,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR0hlSDU3ZzhTM1JDY2MxREZMRjM2NFhQTm5fSG14Zmp0SFQwUFhSSTRtS25rQllOU29QZy1fZ2tmcGlGZU1rOC1FQUkteE8teXg5UUoxTmdCLXM0LUNtT2dZT29CQ1VVMkFianB6SFhQZnFDN0dhaFJ1WU5vTW5Cd0ZrZnpwOFRxQ1c2blJhRkZMcDE0X08wOFlqWllOR3lxdkxqLUM3T1kyM2syUFA2cTFPOThMamtsVmc?oc=5",
+   "title": "Puig to buy Parfums de Marly owner from Advent in €1.2 billion deal"
+  },
+  {
+   "date": "2026-11-27",
+   "target": "Everaxis",
+   "buyer": null,
+   "seller": null,
+   "deal_type": "Acquisition financing",
+   "sector": "Difesa",
+   "country": "Francia",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": "Blackstone (tra i fondi disposti a finanziare)",
+   "source": "la Repubblica",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQzFoNjdRcU01MXJPbVFIZldiZFlMNV9vZTRDMnNpX1U5bGN2R3A5MzV2RHE2Zmhjd3VtQ3FiTTBqTnlUbG5icVA1MS1LNmRmeWc5U3dobnBMbkxyR1lMUThaOWJ1azY3ckpXZlNSaFhkUlJYSFZHOGswcWFpOXdVUmhSa0JZajRUY0ZvclhLS2w3ZzRQWnFWdWdJYUFrS1Jvb2ZpWVpNdU9zTnZ4cXZ4ZEY1VFJtbXBsdm9hZGxkWFI0emZ1MDR1QnVoN0kwTDh5UEtKWm1CdV9MMGdpQmdLbG1LZU9SX3FiMEdPcHhn?oc=5",
+   "title": "Blackstone tra i fondi disposti a finanziare l'acquisizione di Everaxis, azienda francese del settore difesa"
+  },
+  {
+   "date": "2026-11-28",
+   "target": "SRG Associati",
+   "buyer": "Augens Capital",
+   "seller": null,
+   "deal_type": "Minoranza",
+   "sector": null,
+   "country": null,
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "PEI Private Equity",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ3M1ZE41THVqUVV1Uk5TUkswcFB4SEdLQ3U3TXJPclRuUUNIWFFtSHpPR3FSTWFxa1BHbVdnM1hiQ1p3NW1GZ1lmXzVpdEI2MFcwZ0dWck01eWlxT2VOaklZbDZ5ZFZpd3k2NDdLTWxmRGlXN01wZWpGMlJkOUswQUNYNlhHVFBUNy1DcjNCbWFpMXFvRFIyTDdSOG4wQkIwakNkcm83b0wzcGhmdnpV?oc=5",
+   "title": "Keyhaven Capital backs Augens Capital’s investment in SRG Associati"
+  },
+  {
+   "date": "2026-11-28",
+   "target": "Occentus Networks",
+   "buyer": "NxN",
+   "seller": null,
+   "deal_type": "M&A",
+   "sector": "Hosting e servizi",
+   "country": "Spagna",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "BeBeez International",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMmg5WDFQaXhSRVhPbHRHRW5jM1ZBd3MxSVJ4eGpxZWRmSlZidF9FQTRlbS1EOFg1TzRLM2VqQ0pFRDExc2F0TEJEMzFkUVp1MHZWWGlqUUtPeGltR21tb21SQk1DT2FsY1U5ZDl6dnNRdnB5aDV4N1ctYVJ0a0NYRTlzNXNJU0VFYWpkSFltQWdHLUhpMEw5Ng?oc=5",
+   "title": "Spain’s NxN acquires hosting and services firm Occentus Networks"
+  },
+  {
+   "date": "2026-11-28",
+   "target": "BluePeak Private Capital Fund II",
+   "buyer": null,
+   "seller": null,
+   "deal_type": "Fundraising",
+   "sector": null,
+   "country": null,
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "Tech In Africa",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ0k2SmU4NWJNTkxGbVRxQW1IV1NoNkp3LXBCZzJRZGhRSU5aanJOOVJpRWxxOUxLRnpMcFN6Y21jLWJJeDFkcF9faDVIaWlmdGFwU3Y2em5aaHJWSG9lVF9HUTNHV1dNaHB4dHNhWWtELWdreDFGNTRzVlRraDZwbEhHWGtEWWVGRjZWZlFpQ0wxaHVzc2JTSUFrUVlwRkpsLUs3dk5WUnBWRzVqQllxTDlyYWZYYlZoMS16aVpn?oc=5",
+   "title": "BluePeak Private Capital's Fund II reaches $153 million with new backing from DEG and Norfund"
+  },
+  {
+   "date": "2026-11-27",
+   "target": "GEF South Asia Growth Fund IV",
+   "buyer": null,
+   "seller": null,
+   "deal_type": "Fundraising",
+   "sector": null,
+   "country": null,
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "HedgeCo.Net",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOVi12Qk00WjhfMnBYZml1Z0RrUVBfRTFWVF9mV2JPUnRuYWZNY3pXWm1JQWF4OTJ5cGFWREpPc2l2d2dFMGV4QlAtMlMzQXVUQUhKay1XTm41cVc3dUs5Vmx5akZURVVKaTdLTl9MQy1WMmp5Qkl4M3hHYTNRRTBlVkh2Smk3dEFzVGFtOFJmb0xGR0ZSUHo4QkF1eXFGeTRLSXJlRWEwa3drejVEc1ZpT3JnX25mbmVPdG05Q1NqbnR2VmNHdzJLOGZrZlFtWlJlSFQ1ak5jOE9UeGdNTUo1c3hhODM2SzRFSjJnQkx2MFFTUXFpVk12TENxSmE?oc=5",
+   "title": "GEF Capital Partners Raises $615 Million at First Close of South Asia Growth Fund IV, Topping Its Target for India Climate Investing"
+  }
+ ],
+ "date": "2026-11-29"
+}
