@@ -1,0 +1,502 @@
+{
+ "headline": "CVC si sfila da Irca? No: oggi dominano exit e buyout PE (Ardian-Sintetica, Ambienta-Maccaferri, Star Capital), mentre i mercati scontano rialzi Fed e rischi AI sul credito",
+ "top": [
+  {
+   "id": "4e93d8962f",
+   "title": "Ardian firma l’exit da Sintetica. L’indiana Zydus rileva la farmaceutica svizzera a un enterprise value di 190 mln di franchi",
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-equity/ardian-firma-lexit-da-sintetica-lindiana-zydus-rileva-la-farmaceutica-svizzera-a-un-enterprise-value-di-190-mln-di-franchi/",
+   "published": "2026-12-01T06:54:52+00:00",
+   "category": "LBO / PE Italia",
+   "tags": [
+    "exit",
+    "Ardian",
+    "Sintetica",
+    "Zydus"
+   ],
+   "summary": "Ardian ha firmato la cessione della farmaceutica svizzera Sintetica (iniettabili sterili ospedalieri) al gruppo indiano Zydus Lifesciences, che rileverà il 100% con corrispettivo interamente cash tramite Zydus Pharmaceuticals UK. L'enterprise value è di 190 mln di franchi (circa 227 mln di dollari), con closing atteso nei primi mesi del 2027. Sintetica ha chiuso il 2025 con ricavi di 77,9 mln di franchi (77,2 mln nel 2024); EBITDA non comunicato.",
+   "why_it_matters": "L'EV/ricavi è circa 2,4x (calcolo di BeBeez sui ricavi 2025) e senza EBITDA non si può leggere il multiplo di uscita: con ricavi quasi piatti dal 2023 il ritorno dello sponsor sembra più industriale che di crescita. L'LBO del 2019 era finanziato da un pool di banche (tra cui UBS e Credit Suisse) con circa 70 mln di franchi di debito, e secondo il periodico area l'indebitamento riconducibile all'acquisizione era di circa 100 mln. Il compratore è un trade buyer strategico, non un altro sponsor: è la via d'uscita tipica per asset healthcare di nicchia.",
+   "for_you": "Caso utile per un colloquio su exit a trade buyer di un asset healthcare mid-size: l'EV/ricavi senza EBITDA mostra i limiti di valutazione sui soli ricavi. Da seguire Jefferies e BNP Paribas come advisor, e PedersoliGattai per il lato finanziamento.",
+   "verified": true,
+   "exploratory": false,
+   "original_url": null
+  },
+  {
+   "id": "977b4a4bb5",
+   "title": "Officine Maccaferri (Ambienta), si prepara l’exit per il 2027. In corso la selezione degli advisor",
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-equity/officine-maccaferri-ambienta-si-prepara-lexit-per-il-2027-in-corso-la-selezione-degli-advisor/",
+   "published": "2026-12-01T06:50:46+00:00",
+   "category": "LBO / PE Italia",
+   "tags": [
+    "exit",
+    "Ambienta",
+    "Maccaferri",
+    "advisor"
+   ],
+   "summary": "Il titolo indica che Ambienta si prepara a vendere Officine Maccaferri nel 2027 e che è in corso la selezione degli advisor. Il testo disponibile, però, contiene solo annunci di aziende in vendita o in cerca di acquisizioni, e non l'articolo. Non ci sono dati su valutazione, struttura del debito o advisor scelti.",
+   "why_it_matters": "Un'exit di un portafoglio Ambienta (fondo focalizzato su sostenibilità) sarebbe un possibile deal di secondary o trade sale da monitorare. Senza numeri né controparti non si può dire nulla su multipli o leva.",
+   "for_you": null,
+   "verified": false,
+   "exploratory": false,
+   "original_url": null
+  },
+  {
+   "id": "7e1b2eba33",
+   "title": "The Italian Sea Group, Gallazzi e Vacchi puntano all’acquisizione diretta senza affitto d’azienda. Sul piatto 275 mln, ripartenza a gennaio e addio alla Borsa",
+   "source": "BeBeez",
+   "url": "https://bebeez.it/crisi-rilanci/the-italian-sea-group-gallazzi-e-vacchi-puntano-allacquisizione-diretta-senza-affitto-dazienda-sul-piatto-275-mln-ripartenza-a-gennaio-e-addio-alla-borsa/",
+   "published": "2026-12-01T06:52:20+00:00",
+   "category": "Piazza Affari / EGM",
+   "tags": [
+    "Italian Sea Group",
+    "delisting",
+    "Gallazzi",
+    "Vacchi"
+   ],
+   "summary": "SRI Global (52% Giulio Gallazzi, 48% Bernardo Vacchi) vuole acquisire direttamente il complesso aziendale di The Italian Sea Group per 220 mln di euro, senza passare dall'affitto d'azienda. L'impegno totale stimato dal ceo designato Vincenzo Poerio è di 275 mln: 220 mln per l'acquisizione, 40 mln per la ripartenza e circa 15 mln di imposta di registro. Le autorizzazioni sono attese entro il 23 dicembre, con ripartenza a gennaio 2027. Il perimetro comprende gli stabilimenti di Marina di Carrara, La Spezia, Viareggio e Terni e i marchi Admiral, Tecnomar, Perini Navi e Picchiotti, ma non i debiti di TISG, che aveva un patrimonio netto negativo di 435,2 mln al 30 settembre 2026.",
+   "why_it_matters": "È un'operazione di turnaround e distressed M&A con trasferimento degli asset a una newco e passività lasciate nella procedura concordataria: un modello da conoscere per chi guarda al credito in crisi. Delle 17 commesse originarie due sarebbero a rischio e vanno rinegoziate con gli armatori. Il testo non indica come verranno finanziati i 275 mln, un'informazione decisiva per i finanziatori.",
+   "for_you": "Esempio concreto di acquisto di asset fuori da un concordato (newco senza debiti pregressi) da citare in un colloquio su situazioni special/distressed. Da seguire chi finanzierà i 275 mln e come verranno gestite le commesse.",
+   "verified": true,
+   "exploratory": false,
+   "original_url": null
+  }
+ ],
+ "market_pill": {
+  "what_is_happening": "I mercati scontano un rialzo dei tassi Fed (atteso il 9 dicembre): rendimenti Treasury in salita, dollaro vicino ai massimi da 20 mesi e oro in calo per il terzo mese. Pesano anche i rischi legati al finanziamento dell'AI, segnalati da BoE e Moody's.",
+  "for_you": "Il dollaro forte e i tassi in rialzo mettono sotto pressione l'oro e rendono meno comoda la tesi di underweight USA. La tesi Giappone trova attenzione con la BoJ che segnala un possibile rialzo a dicembre; il rischio credito AI richiede cautela sul tema infrastrutture.",
+  "watch": "Nessuna azione sul PAC: monitorare i dati sul lavoro USA, la riunione Fed del 9 dicembre e la decisione BoJ di dicembre.",
+  "sources": [
+   {
+    "title": "U.S. Treasury Yields Rise Amid Wall Street Optimism, Fed Rate Hike Expectations",
+    "source": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOellLMjExWUcwZjg1VEVPWWpEVE92VmdaUGFGb2g1OGk3VTdKWWdReE5oV0VteHlyQ2pWSXpDYnljYW1TRXdHWUhBN1FMUjhxMk1nMGp4NTB2LVNLYVZfbi00QkRrcjdkOXM1VGdrX2VRQm03amhncXhyS3BnYmU0dHJ4OGNwdjY1NTJ0YTFHMmU5NHFicWdKS1B5amRsRUdFTmZhRzdHeUFrdTVCUTEyX0R3d08zQlI4dGgteUZWX19QUQ?oc=5"
+   },
+   {
+    "title": "BOE Warns Scale and Breadth Of AI Financing Poses Threat to Financial Stability",
+    "source": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOHotR2FRM0dVS0xOVjFsRDRqMWE2SVdPaTEyRkFEWmlIaG0zZ21HZ2hKS1JPUU1uWDE3SUlmSjE4LThhbEU1dDk4X2dqUDJMTElpakdmVnZZSUlWRlJjdVVYQXM2bUJrdm54S3o1ZnBqSnVNWXp2aXBvLXhuWWJfQ1JoZzhnNjZJSkhRdS0tWHR0a1E4V1pZOEY5VFVGaFBiTkhZQzJIZ2lCTk1XWDRzYzU3cXBnc3Z0?oc=5"
+   },
+   {
+    "title": "Moody’s Sees $1 Trillion AI Spending Boom Raising Lender Risks",
+    "source": "Bloomberg.com",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeUtXM0ExNzB4bkNURXhzaHZoUjFpc0dBenR3STVaMDZma2hUbUlpREFzdnNCa3M0Q2NmNzV6T0ZWa0VjMDdoV1EzWWlpaEFzRTVHR2cxX0kzeHhVcW5leEhvRDQwaGE3dU9Gc2pHRTBJT0lXaFdXaElVbE9UMERpR1V5X1J1RUdvMGxSS2lpYjFHb3owNjdpM3hOTUhlbkNhUHo2NGd0MDd6TFJVeXFIVUd3?oc=5"
+   },
+   {
+    "title": "Gold loses ground below $3,650 on stronger US Dollar, Fed rate-hike bets",
+    "source": "FXStreet",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNTByb3pRTnRLNU5FcEl6YTQ0MXZZTjc3RFRUdkJ0Ni1vbkgtaUZkWnZpa3dBazZUbDlXVkd4T1VHYzk0TnU0b2ZNRDY2dmpyYXk3YzQ0ZkIwWlF0bDMxcWJSYl9YZnZ3SXhZcGk5a1dQNzFRdW9qU0lKUWl0bTRyX1B6clMxZVdkNl9VMWZTVWZxMWoxcTgzMER2NU1xbUROQ21lZGlnYmtwM0lVUXZDRkU2MA?oc=5"
+   }
+  ],
+  "stock_ideas": [
+   {
+    "name": "Italian Sea Group",
+    "ticker": "ITSG",
+    "direction": "Da monitorare",
+    "rationale": "Gallazzi e Vacchi puntano all'acquisizione diretta con 275 mln sul piatto e addio alla Borsa: possibile delisting come catalizzatore.",
+    "risk": "Un cambio dei termini dell'operazione o il mancato accordo ridurrebbe lo spunto.",
+    "url": "https://bebeez.it/crisi-rilanci/the-italian-sea-group-gallazzi-e-vacchi-puntano-allacquisizione-diretta-senza-affitto-dazienda-sul-piatto-275-mln-ripartenza-a-gennaio-e-addio-alla-borsa/",
+    "source": "BeBeez"
+   },
+   {
+    "name": "Trevi",
+    "ticker": null,
+    "direction": "Da monitorare",
+    "rationale": "Webuild ha conquistato Trevi e ora punta al delisting: la prossima mossa sull'offerta è il catalizzatore.",
+    "risk": "Condizioni di delisting sfavorevoli agli azionisti di minoranza smentirebbero lo spunto.",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNM041X2xGWVpSYzFKcTBVbEJ4Mi12bWwzdXRoMHpncHhEUjE5M3lqck9SeDlDbm9yMUwwLXo5N0F5LTlPdmNzN3lqWnFPcVdGa1Z3UGh1NmlMTU1BVFkweTZfWDV1dXlVUDNGeDhnclZqZnA3VFhLekxyc3dwSlFrN3E2NTA?oc=5",
+    "source": "Forbes Italia"
+   }
+  ]
+ },
+ "briefs": [
+  {
+   "id": "1856a76f95",
+   "title": "OpenGate Capital firma un accordo vincolante per vendere Maersk Training a RelyOn",
+   "source": "Business Wire",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TRkxrTVNfRk1aUlQ0eE54aG40RHRHbjlka2w3OUx6R0RjVDg3MW0tZGtKOHczZWtHTjVKTHFqTUN0d0NyQ2FmZmFKazdkT0pReV9WVG03YzNBMzdfd2xtUXFPYWticDQ?oc=5",
+   "published": "2026-12-01T00:52:00+00:00",
+   "category": "LBO / PE Italia",
+   "tags": [
+    "exit",
+    "OpenGate"
+   ],
+   "one_liner": "OpenGate Capital firma un accordo vincolante per cedere Maersk Training a RelyOn: exit per il fondo su una piattaforma di formazione marittima."
+  },
+  {
+   "id": "d73633bb4c",
+   "title": "Il perpetual compounder svedese Addtech compra la salernitana Beta Cavi",
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-equity/il-perpetual-compounder-svedese-addtech-compra-la-salernitana-beta-cavi/",
+   "published": "2026-12-01T06:47:50+00:00",
+   "category": "M&A Italia",
+   "tags": [
+    "Addtech",
+    "Beta Cavi"
+   ],
+   "one_liner": "Il gruppo svedese Addtech, compounder di lungo periodo, acquisisce la salernitana Beta Cavi: ancora un'acquisizione estera su una PMI industriale italiana."
+  },
+  {
+   "id": "1cd499a48a",
+   "title": "Sigit Group compra Speedline. Ecco gli advisor",
+   "source": "Financecommunity",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83N2NnN1h6OXg3TERYSTZYazNpYkZOT2VfUVcxdzN6czBfVW92d3ZSNG04Vk90YjFVWnVxWXNkcFZxVzZmX2UwM1JHbzhuVS0wY1Zjd1FwWEN4R2NCTXdRQkhiUUZLUWRIUTJYQlUySzFlMktpSVNDRDJJV2VUVjQ?oc=5",
+   "published": "2026-11-30T15:42:38+00:00",
+   "category": "LBO / PE Italia",
+   "tags": [
+    "Sigit",
+    "Speedline"
+   ],
+   "one_liner": "Sigit Group rileva Speedline; Financecommunity riporta anche gli advisor coinvolti nell'operazione."
+  },
+  {
+   "id": "abde3c5306",
+   "title": "Quarto investimento italiano del 2026 per la svedese Lifco, che compra la padovana EG Medical. La società ha un ebitda margin del 43%",
+   "source": "BeBeez",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOUHg2ZnRPcG5oRnIzVVJrQ2t2SjAwck1zTjV0QXFXOWNKMm0xZFdqZHpVcUpfamIzanZaQUNaUjJpcUhIcjZBazdqcDNIQTBnbVhpYlNVVjl0b0l6bjNySS10cThpb2I1M0NnV3pDN29oWnFFTm1ING50R05tMVJWcVNBLUFKbm95cl9WUnZqN3VSYXpMVVNnbFkza2cwQi0xTlBnWjUxamZWREtfREdram1OaWpsSEp4elFreXJHeFpwRnNZYXQ3eXFRTUZkT1BFU2J2Sy1oYmtjR19nTW03YjAwLUhuVXgwV0FMYm1qTFNZdHdCNUprbnFlZlhFekJsREE?oc=5",
+   "published": "2026-11-30T06:45:10+00:00",
+   "category": "M&A Italia",
+   "tags": [
+    "Lifco",
+    "EG Medical"
+   ],
+   "one_liner": "La svedese Lifco compra la padovana EG Medical, quarto investimento italiano del 2026; la società ha un ebitda margin del 43%."
+  },
+  {
+   "id": "40625c4111",
+   "title": "La famiglia Cocchioni sale al 100% del gruppo Diva (FRIA). Prezzo pattuito di 13,5 mln euro, finanziamento sino a 21,9 mln guidato da Cassa Centrale Banca",
+   "source": "BeBeez",
+   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNMTVJRUs0cjE5dmo0bnlMY3NUV1ltVklNVmtGai04UVZMVzlha19XQXlhUHNxOXZaLXdEdW5IUDZHS3VDUkFQdS1Ic1BZWGU0aWRWWEVwTjlLekpZWmxIZlJJeDNCcnpiREp6dTVQOTZvSTZhaEZMNnhySEh6cnkxMXl3MWpnYjVjazk2ODhLZW92ZXVCMTdCNER2bTJPd3dBd2p4bmNrM3pDVndhZTNyejRRRk5UYkl3S1BrTTVlbWdMOW83QXBzc05wemJzNFFiVkFQMzQ1dV8xYlJZTDQxb1V5U0ptNFlZTWF4S2I5MTZRSVBRWnhBRTc5LVpWMHNrSGxBWlNCRXY3cW52YmVnbTItMnRlS3Ff?oc=5",
+   "published": "2026-11-30T06:40:58+00:00",
+   "category": "LevFin & Private credit",
+   "tags": [
+    "Diva",
+    "Cassa Centrale Banca"
+   ],
+   "one_liner": "La famiglia Cocchioni sale al 100% del gruppo Diva a 13,5 mln euro; finanziamento fino a 21,9 mln guidato da Cassa Centrale Banca."
+  },
+  {
+   "id": "4f30d84abf",
+   "title": "M&A nel digitale: Altea Federation (fondo Chequers Capital) rileva Elmi e rafforza l’offerta in Ibm Maximo, cybersecurity e trasformazione digitale",
+   "source": "Industria Italiana",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQb3pyWnJUWVpRamJTRFh4ZkNXTUp0VXNRM2E5cFpjcEVmX050QUNrMTg3RldaUTFtVDhCWG5FR0JMUkNiNjV2bU9NM19WUFJDUnAyWUc0T012eUtsNTZ1UnBsdklXZHp3cV95cXo2SHFGT0lCNWJXbnkxdWxzcU4zbzNQSVE4dw?oc=5",
+   "published": "2026-11-30T08:17:29+00:00",
+   "category": "LBO / PE Italia",
+   "tags": [
+    "Chequers",
+    "Altea",
+    "add-on"
+   ],
+   "one_liner": "Altea Federation (fondo Chequers Capital) rileva Elmi e rafforza l'offerta in IBM Maximo, cybersecurity e trasformazione digitale: add-on di buy-and-build."
+  },
+  {
+   "id": "03c891f430",
+   "title": "Webuild conquista Trevi, ora il delisting. Salini prepara il nuovo piano e non esclude altre mosse",
+   "source": "Forbes Italia",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNM041X2xGWVpSYzFKcTBVbEJ4Mi12bWwzdXRoMHpncHhEUjE5M3lqck9SeDlDbm9yMUwwLXo5N0F5LTlPdmNzN3lqWnFPcVdGa1Z3UGh1NmlMTU1BVFkweTZfWDV1dXlVUDNGeDhnclZqZnA3VFhLekxyc3dwSlFrN3E2NTA?oc=5",
+   "published": "2026-11-30T15:43:17+00:00",
+   "category": "Piazza Affari / EGM",
+   "tags": [
+    "Webuild",
+    "Trevi",
+    "delisting"
+   ],
+   "one_liner": "Webuild conquista Trevi e ora punta al delisting; Salini prepara il nuovo piano senza escludere altre mosse."
+  },
+  {
+   "id": "7acea619f0",
+   "title": "Private capital, l’industria vale il 27% dei deal di private equity. E il private debt supera già il 2025 con 1,44 miliardi",
+   "source": "BeBeez",
+   "url": "https://bebeez.it/insight-views/private-capital-lindustria-vale-il-27-dei-deal-di-private-equity-e-il-private-debt-supera-gia-il-2025-con-144-miliardi/",
+   "published": "2026-11-30T06:56:38+00:00",
+   "category": "LevFin & Private credit",
+   "tags": [
+    "private debt",
+    "Italia"
+   ],
+   "one_liner": "L'industria vale il 27% dei deal di private equity in Italia; il private debt supera già il 2025 con 1,44 miliardi."
+  }
+ ],
+ "international": [
+  {
+   "id": "c604413cdc",
+   "title": "Cinven tried to blacklist Gibson Dunn during $2.2bn debt deal",
+   "source": "Financial Times",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOc3ctQUxhejdXdkdkLWR4eDFuVms0d3hoMTBnVi1ERmJxUVI2U2dxSHZGQV9tTVFJTDlIZ05sV1VIcTN6Vmc0U0RTeE5fY2xNaXcyRWM0dEE3V1M2N1hZbEl6eWQ5RWs1VWpJbkFBTVlJaHlXQlFReFg3N21LbkpWb0FkYW8?oc=5",
+   "published": "2026-12-01T05:14:04+00:00",
+   "category": "LevFin & Private credit",
+   "tags": [
+    "Cinven",
+    "debt",
+    "FT"
+   ],
+   "one_liner": "Secondo il FT, Cinven avrebbe tentato di mettere in blacklist lo studio Gibson Dunn durante un'operazione di debito da 2,2 miliardi di dollari."
+  },
+  {
+   "id": "57707bc6d0",
+   "title": "BOE Warns Scale and Breadth Of AI Financing Poses Threat to Financial Stability",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOHotR2FRM0dVS0xOVjFsRDRqMWE2SVdPaTEyRkFEWmlIaG0zZ21HZ2hKS1JPUU1uWDE3SUlmSjE4LThhbEU1dDk4X2dqUDJMTElpakdmVnZZSUlWRlJjdVVYQXM2bUJrdm54S3o1ZnBqSnVNWXp2aXBvLXhuWWJfQ1JoZzhnNjZJSkhRdS0tWHR0a1E4V1pZOEY5VFVGaFBiTkhZQzJIZ2lCTk1XWDRzYzU3cXBnc3Z0?oc=5",
+   "published": "2026-12-01T07:09:38+00:00",
+   "category": "Macro & Mercati",
+   "tags": [
+    "BoE",
+    "AI",
+    "stabilità finanziaria"
+   ],
+   "one_liner": "La BoE avverte che dimensione e ampiezza del finanziamento dell'AI minacciano la stabilità finanziaria, tema rilevante per credito e infrastrutture AI."
+  },
+  {
+   "id": "66df91ddd8",
+   "title": "Moody’s Sees $1 Trillion AI Spending Boom Raising Lender Risks",
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeUtXM0ExNzB4bkNURXhzaHZoUjFpc0dBenR3STVaMDZma2hUbUlpREFzdnNCa3M0Q2NmNzV6T0ZWa0VjMDdoV1EzWWlpaEFzRTVHR2cxX0kzeHhVcW5leEhvRDQwaGE3dU9Gc2pHRTBJT0lXaFdXaElVbE9UMERpR1V5X1J1RUdvMGxSS2lpYjFHb3owNjdpM3hOTUhlbkNhUHo2NGd0MDd6TFJVeXFIVUd3?oc=5",
+   "published": "2026-11-30T23:52:42+00:00",
+   "category": "LevFin & Private credit",
+   "tags": [
+    "Moody's",
+    "AI",
+    "credito"
+   ],
+   "one_liner": "Moody's stima un boom di spesa AI da 1.000 miliardi di dollari che aumenta i rischi per i finanziatori."
+  },
+  {
+   "id": "b070c83adc",
+   "title": "KKR Bids for Japanese Curry Chain Ichibanya in $1.1 Billion Deal",
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOVpoQndrU0NfSW54MUlaaTR5dEUycEJPYXJhT1ZIM2N2Q1NSbnp4QVVjMXNvb3NtR0JLUE9kLUZhVzZUNTkxVEFpcmp3c0xQVE1MQjlDajRKRGh6ZndjZERDVEJjVERUa0FfcmRVaThTOWlBQUtFV2ROcDJFSEFjU1BrNXQtYmdDNk5pcWhMbTJTdnk1NHRBR29EOTZWMDdyREVsS2NOVVlId2NDNlhaTDZuOTg?oc=5",
+   "published": "2026-11-30T13:02:16+00:00",
+   "category": "LBO / PE Italia",
+   "tags": [
+    "KKR",
+    "Giappone",
+    "take-private"
+   ],
+   "one_liner": "KKR presenta un'offerta da 1,1 miliardi di dollari per la catena giapponese di curry Ichibanya: deal PE in Giappone, tema del portafoglio."
+  }
+ ],
+ "deals": [
+  {
+   "date": "2026-12-01",
+   "target": "Sintetica",
+   "buyer": "Zydus Lifesciences (tramite Zydus Pharmaceuticals UK)",
+   "seller": "Ardian",
+   "deal_type": "Exit",
+   "sector": "Farmaceutico (iniettabili sterili ospedalieri)",
+   "country": "Svizzera",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": "Acquisizione 2019 (LBO): circa 70 mln CHF da un pool di banche (tra cui UBS e Credit Suisse); indebitamento complessivo circa 100 mln CHF (fonte area). EV attuale 190 mln CHF, circa 2,4x i ricavi 2025, corrispettivo interamente cash.",
+   "banks_advisors": "Ardian/Sintetica: Jefferies International (financial advisor), PwC (financial e tax), Advancy (commercial), Niederer Kraft Frey (legale), PedersoliGattai (legale sul finanziamento). Zydus: BNP Paribas (financial advisor), Herbert Smith Freehills Kramer (legale).",
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-equity/ardian-firma-lexit-da-sintetica-lindiana-zydus-rileva-la-farmaceutica-svizzera-a-un-enterprise-value-di-190-mln-di-franchi/",
+   "title": "Ardian firma l’exit da Sintetica. L’indiana Zydus rileva la farmaceutica svizzera a un enterprise value di 190 mln di franchi"
+  },
+  {
+   "date": "2026-12-01",
+   "target": "The Italian Sea Group (complesso aziendale)",
+   "buyer": "SRI Global (Giulio Gallazzi 52%, Bernardo Vacchi 48%)",
+   "seller": "The Italian Sea Group (procedura concordataria)",
+   "deal_type": "Acquisizione di asset / turnaround",
+   "sector": "Nautica e yacht",
+   "country": "Italia",
+   "ev_eur_m": 220.0,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "BeBeez",
+   "url": "https://bebeez.it/crisi-rilanci/the-italian-sea-group-gallazzi-e-vacchi-puntano-allacquisizione-diretta-senza-affitto-dazienda-sul-piatto-275-mln-ripartenza-a-gennaio-e-addio-alla-borsa/",
+   "title": "The Italian Sea Group, Gallazzi e Vacchi puntano all’acquisizione diretta senza affitto d’azienda. Sul piatto 275 mln, ripartenza a gennaio e addio alla Borsa"
+  },
+  {
+   "date": "2026-12-01",
+   "target": "Vetraria Bergamasca Tecnovetro",
+   "buyer": "Star Capital (Holding Glass)",
+   "seller": null,
+   "deal_type": "Add-on",
+   "sector": "Lavorazione vetro piano",
+   "country": "Italia",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-equity/star-capital-compra-vetraria-bergamasca-tecnovetro-seconda-acquisizione-per-holding-glass-il-polo-della-lavorazione-del-vetro-piano/",
+   "title": "Star Capital compra Vetraria Bergamasca Tecnovetro. Seconda acquisizione per Holding Glass, il polo della lavorazione del vetro piano"
+  },
+  {
+   "date": "2026-12-01",
+   "target": "Officine Maccaferri",
+   "buyer": null,
+   "seller": "Ambienta",
+   "deal_type": "Exit",
+   "sector": "Ingegneria ambientale",
+   "country": "Italia",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-equity/officine-maccaferri-ambienta-si-prepara-lexit-per-il-2027-in-corso-la-selezione-degli-advisor/",
+   "title": "Officine Maccaferri (Ambienta), si prepara l’exit per il 2027. In corso la selezione degli advisor"
+  },
+  {
+   "date": "2026-12-01",
+   "target": "Anthilia BIT V",
+   "buyer": "Fondo Telemaco",
+   "seller": null,
+   "deal_type": "Fundraising",
+   "sector": "Private debt",
+   "country": "Italia",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-debt/fondo-telemaco-investe-13-mln-euro-in-anthilia-bit-v-la-raccolta-sale-a-142-mln/",
+   "title": "Fondo Telemaco investe 13 mln euro in Anthilia BIT V. La raccolta sale a 142 mln"
+  },
+  {
+   "date": "2026-12-01",
+   "target": "Beta Cavi",
+   "buyer": "Addtech",
+   "seller": null,
+   "deal_type": "M&A",
+   "sector": "Cavi",
+   "country": "Italia",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-equity/il-perpetual-compounder-svedese-addtech-compra-la-salernitana-beta-cavi/",
+   "title": "Il perpetual compounder svedese Addtech compra la salernitana Beta Cavi"
+  },
+  {
+   "date": "2026-12-01",
+   "target": "Maersk Training",
+   "buyer": "RelyOn",
+   "seller": "OpenGate Capital",
+   "deal_type": "Exit",
+   "sector": "Formazione marittima",
+   "country": null,
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "Business Wire",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TRkxrTVNfRk1aUlQ0eE54aG40RHRHbjlka2w3OUx6R0RjVDg3MW0tZGtKOHczZWtHTjVKTHFqTUN0d0NyQ2FmZmFKazdkT0pReV9WVG03YzNBMzdfd2xtUXFPYWticDQ?oc=5",
+   "title": "OpenGate Capital firma un accordo vincolante per vendere Maersk Training a RelyOn"
+  },
+  {
+   "date": "2026-11-30",
+   "target": "Speedline",
+   "buyer": "Sigit Group",
+   "seller": null,
+   "deal_type": "M&A",
+   "sector": null,
+   "country": "Italia",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "Financecommunity",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE83N2NnN1h6OXg3TERYSTZYazNpYkZOT2VfUVcxdzN6czBfVW92d3ZSNG04Vk90YjFVWnVxWXNkcFZxVzZmX2UwM1JHbzhuVS0wY1Zjd1FwWEN4R2NCTXdRQkhiUUZLUWRIUTJYQlUySzFlMktpSVNDRDJJV2VUVjQ?oc=5",
+   "title": "Sigit Group compra Speedline. Ecco gli advisor"
+  },
+  {
+   "date": "2026-11-30",
+   "target": "EG Medical",
+   "buyer": "Lifco",
+   "seller": null,
+   "deal_type": "M&A",
+   "sector": "Medicale",
+   "country": "Italia",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "BeBeez",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOUHg2ZnRPcG5oRnIzVVJrQ2t2SjAwck1zTjV0QXFXOWNKMm0xZFdqZHpVcUpfamIzanZaQUNaUjJpcUhIcjZBazdqcDNIQTBnbVhpYlNVVjl0b0l6bjNySS10cThpb2I1M0NnV3pDN29oWnFFTm1ING50R05tMVJWcVNBLUFKbm95cl9WUnZqN3VSYXpMVVNnbFkza2cwQi0xTlBnWjUxamZWREtfREdram1OaWpsSEp4elFreXJHeFpwRnNZYXQ3eXFRTUZkT1BFU2J2Sy1oYmtjR19nTW03YjAwLUhuVXgwV0FMYm1qTFNZdHdCNUprbnFlZlhFekJsREE?oc=5",
+   "title": "Quarto investimento italiano del 2026 per la svedese Lifco, che compra la padovana EG Medical. La società ha un ebitda margin del 43%"
+  },
+  {
+   "date": "2026-11-30",
+   "target": "Gruppo Diva",
+   "buyer": "Famiglia Cocchioni",
+   "seller": null,
+   "deal_type": "Financing",
+   "sector": null,
+   "country": "Italia",
+   "ev_eur_m": 13.5,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": "Finanziamento fino a 21,9 mln euro guidato da Cassa Centrale Banca",
+   "banks_advisors": "Cassa Centrale Banca",
+   "source": "BeBeez",
+   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNMTVJRUs0cjE5dmo0bnlMY3NUV1ltVklNVmtGai04UVZMVzlha19XQXlhUHNxOXZaLXdEdW5IUDZHS3VDUkFQdS1Ic1BZWGU0aWRWWEVwTjlLekpZWmxIZlJJeDNCcnpiREp6dTVQOTZvSTZhaEZMNnhySEh6cnkxMXl3MWpnYjVjazk2ODhLZW92ZXVCMTdCNER2bTJPd3dBd2p4bmNrM3pDVndhZTNyejRRRk5UYkl3S1BrTTVlbWdMOW83QXBzc05wemJzNFFiVkFQMzQ1dV8xYlJZTDQxb1V5U0ptNFlZTWF4S2I5MTZRSVBRWnhBRTc5LVpWMHNrSGxBWlNCRXY3cW52YmVnbTItMnRlS3Ff?oc=5",
+   "title": "La famiglia Cocchioni sale al 100% del gruppo Diva (FRIA). Prezzo pattuito di 13,5 mln euro, finanziamento sino a 21,9 mln guidato da Cassa Centrale Banca"
+  },
+  {
+   "date": "2026-11-30",
+   "target": "Elmi",
+   "buyer": "Altea Federation (Chequers Capital)",
+   "seller": null,
+   "deal_type": "Add-on",
+   "sector": "IT / digitale",
+   "country": "Italia",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "Industria Italiana",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQb3pyWnJUWVpRamJTRFh4ZkNXTUp0VXNRM2E5cFpjcEVmX050QUNrMTg3RldaUTFtVDhCWG5FR0JMUkNiNjV2bU9NM19WUFJDUnAyWUc0T012eUtsNTZ1UnBsdklXZHp3cV95cXo2SHFGT0lCNWJXbnkxdWxzcU4zbzNQSVE4dw?oc=5",
+   "title": "M&A nel digitale: Altea Federation (fondo Chequers Capital) rileva Elmi e rafforza l’offerta in Ibm Maximo, cybersecurity e trasformazione digitale"
+  },
+  {
+   "date": "2026-11-30",
+   "target": "Trevi",
+   "buyer": "Webuild",
+   "seller": null,
+   "deal_type": "OPA / Delisting",
+   "sector": "Ingegneria / fondazioni",
+   "country": "Italia",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "Forbes Italia",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNM041X2xGWVpSYzFKcTBVbEJ4Mi12bWwzdXRoMHpncHhEUjE5M3lqck9SeDlDbm9yMUwwLXo5N0F5LTlPdmNzN3lqWnFPcVdGa1Z3UGh1NmlMTU1BVFkweTZfWDV1dXlVUDNGeDhnclZqZnA3VFhLekxyc3dwSlFrN3E2NTA?oc=5",
+   "title": "Webuild conquista Trevi, ora il delisting. Salini prepara il nuovo piano e non esclude altre mosse"
+  },
+  {
+   "date": "2026-11-30",
+   "target": "Ichibanya",
+   "buyer": "KKR",
+   "seller": null,
+   "deal_type": "LBO",
+   "sector": "Ristorazione",
+   "country": "Giappone",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOVpoQndrU0NfSW54MUlaaTR5dEUycEJPYXJhT1ZIM2N2Q1NSbnp4QVVjMXNvb3NtR0JLUE9kLUZhVzZUNTkxVEFpcmp3c0xQVE1MQjlDajRKRGh6ZndjZERDVEJjVERUa0FfcmRVaThTOWlBQUtFV2ROcDJFSEFjU1BrNXQtYmdDNk5pcWhMbTJTdnk1NHRBR29EOTZWMDdyREVsS2NOVVlId2NDNlhaTDZuOTg?oc=5",
+   "title": "KKR Bids for Japanese Curry Chain Ichibanya in $1.1 Billion Deal"
+  }
+ ],
+ "date": "2026-12-01"
+}
