@@ -1,0 +1,446 @@
+{
+ "headline": "Intesa-Mps ok dell'Antitrust con condizioni, IMA raddoppia il bond HY a 1,75 mld, Ambienta chiude il fundraising; tassi e Fed in primo piano dopo la scomparsa di Buffett",
+ "top": [
+  {
+   "id": "2293db9cac",
+   "title": "IMA (Vacchi-BDT & MSD) raddoppia il bond high yield a 1,75 mld euro e rifinanzia tutto il debito obbligazionario",
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-debt/ima-vacchi-bdt-msd-raddoppia-il-bond-high-yield-a-175-mld-euro-e-rifinanzia-tutto-il-debito-obbligazionario/",
+   "published": "2026-12-02T06:55:25+00:00",
+   "category": "LevFin & Private credit",
+   "tags": [
+    "high yield",
+    "IMA",
+    "BDT & MSD",
+    "refinancing"
+   ],
+   "summary": "IMA, gruppo bolognese delle macchine per packaging controllato da Vacchi, BDT e MSD, raddoppia il bond high yield a 1,75 miliardi di euro. Con l'operazione rifinanzia tutto il debito obbligazionario. Il testo recuperato conteneva solo annunci di BeBeez e non l'articolo, quindi la sintesi si basa solo sul titolo.",
+   "why_it_matters": "Per un banker LevFin è un caso di sponsor che usa l'high yield per rifinanziare l'intera struttura obbligazionaria di un asset italiano. Mostra che il mercato HY europeo è aperto a emittenti mid/large cap con sponsor. Servono cedole, rating e leva per giudicare il pricing.",
+   "for_you": "Utile come esempio da citare in colloquio sul rifinanziamento di un capital structure sponsor-backed via bond HY. Conviene recuperare cedola, scadenza e leva dalla fonte primaria, perché qui mancano.",
+   "verified": false,
+   "exploratory": false,
+   "original_url": null
+  },
+  {
+   "id": "977b4a4bb5",
+   "title": "Officine Maccaferri (Ambienta), si prepara l’exit per il 2027. In corso la selezione degli advisor",
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-equity/officine-maccaferri-ambienta-si-prepara-lexit-per-il-2027-in-corso-la-selezione-degli-advisor/",
+   "published": "2026-12-01T06:50:46+00:00",
+   "category": "LBO / PE Italia",
+   "tags": [
+    "Ambienta",
+    "Officine Maccaferri",
+    "exit",
+    "advisor"
+   ],
+   "summary": "Ambienta sgr starebbe preparando l'exit da Officine Maccaferri, di cui ha il controllo dal 2024 tramite il fondo Ambienta IV. Secondo il Sole 24 Ore è in corso la selezione degli advisor finanziari per una possibile cessione nel secondo semestre 2027. A fine ottobre erano circolati i nomi di Goldman Sachs e JPMorgan per un mandato di valutazione. Nel 2025 il gruppo ha chiuso con ricavi di 708,8 mln di euro, ebitda di 102,4 mln e debito finanziario netto di 152,3 mln.",
+   "why_it_matters": "Il debito netto di 152,3 mln su un ebitda di 102,4 mln implica una leva contenuta, circa 1,5x. È un dato calcolato dai numeri dell'articolo, che non cita la leva. Il profilo da buy-and-build, con acquisizioni 2026 non ancora nei conti, dà all'asset spazio per un'eventuale struttura LevFin in caso di secondary buyout.",
+   "for_you": "È un caso concreto di exit pianificata di un asset industriale mid-large italiano con crescita per add-on. Conviene seguire chi vincerà il mandato e quale sponsor e quale debito arriveranno nel 2027. È un buon esempio per ragionare in colloquio su come si finanzia un secondary di un buy-and-build.",
+   "verified": true,
+   "exploratory": false,
+   "original_url": null
+  },
+  {
+   "id": "4e93d8962f",
+   "title": "Ardian firma l’exit da Sintetica. L’indiana Zydus rileva la farmaceutica svizzera a un enterprise value di 190 mln di franchi",
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-equity/ardian-firma-lexit-da-sintetica-lindiana-zydus-rileva-la-farmaceutica-svizzera-a-un-enterprise-value-di-190-mln-di-franchi/",
+   "published": "2026-12-01T06:54:52+00:00",
+   "category": "LBO / PE Italia",
+   "tags": [
+    "Ardian",
+    "Sintetica",
+    "Zydus",
+    "exit"
+   ],
+   "summary": "Ardian firma l'exit da Sintetica, farmaceutica svizzera, ceduta all'indiana Zydus a un enterprise value di 190 mln di franchi. Il testo recuperato conteneva solo annunci di BeBeez e non l'articolo, quindi la sintesi si basa solo sul titolo.",
+   "why_it_matters": "È un'exit di Ardian verso un acquirente strategico indiano, non verso un altro sponsor. Mostra che nel pharma mid-cap i buyer industriali extra-europei sono una via d'uscita concreta. Mancano multipli e ricavi, quindi non si può valutare il prezzo.",
+   "for_you": "Utile come esempio di exit verso uno strategico asiatico nel healthcare. Prima di citarlo in colloquio conviene recuperare ebitda e multiplo dalla fonte primaria.",
+   "verified": false,
+   "exploratory": false,
+   "original_url": null
+  }
+ ],
+ "market_pill": {
+  "what_is_happening": "I mercati prezzano rialzi dei tassi: il Treasury a 10 anni supera il 5% e le scommesse su un rialzo Fed a dicembre spingono dollaro e vendite sui bond, anche giapponesi. In Eurozona l'inflazione rallenta ma un rialzo BCE a dicembre resta probabile.",
+  "for_you": "Tassi USA in rialzo e dollaro forte mettono in discussione l'underweight USA nel breve e pesano sui bond giapponesi; la tesi sull'AI infrastructure resta, ma banche e agenzie segnalano cautela sul credito.",
+  "watch": "Nessuna azione: il PAC resta invariato. Monitorare la riunione Fed e BCE di dicembre e il livello del 10 anni USA sopra il 5%.",
+  "sources": [
+   {
+    "title": "US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount",
+    "source": "Bloomberg.com",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZkZrd0FHcEs0MXNIUlVQckg0X0hneFU0cTBiamtxbDd3TmFDN3hFR0VjWFdDT3k3bDRGbUZTUDJhYWRGc1JZQmFQcmFnVnBLaFVPOWp6YnBUME1VYU9kVEhFY1Jia0ZNR0RjUENXWTUtU2ZoMDd1TXY2LVFmaFpOTkh5Ump3QlpZa3pmNVYyVlBza2RLYlJwTjNmRWxoN0tyQzJTY1hsWUszOTNxc3VLTHpNbw?oc=5"
+   },
+   {
+    "title": "Stocks wobble while dollar climbs on hawkish Fed bets",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbHdBNXBMNnlvcl9RYTJlQVpnZ3c5QjVDb3dySU9Jb0tUNU1HbnlFbmRmTDRtcnZsdzRUU200Uzl3c0FvRVgyUUNTdlFYMEpCUnpKZGk1TkR3UVF6VHRDOU9tcFhCNEM5QkYzU1NneVYtVUNhcV92RGV5WERTQy1WYmxsNA?oc=5"
+   },
+   {
+    "title": "Japanese Bonds Drop as Fed Rate-Hike Bets Drive Treasury Selloff",
+    "source": "Bloomberg.com",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbWZOMWFBa2pwOVJFeXNWN3Q1Y3JyYjZELWcxVi0tVWF5ZkVZYnRSN1p0RGtnTEZ2bVRKOXpXbWF0ZWh1MkZ0UlZiNnZ4MDhsR2g2ZjJDVWlLZzRyQ2FqajlCelF6cTZvYTVkSTd2bXVHTlRpdXhzVlJFZlE5dWtqbjhxTWotdGw4eEt2VzIyLW1uajgtenBtSGI0ZUpyaXUxem9tY1Q5d0hPZmp3czk5VVR6TGFhQQ?oc=5"
+   },
+   {
+    "title": "Euro zone inflation eases but December rate hike still likely",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNM1ZBSUxIak1DQWlUZGowbHVrM0dsQXJFLXoxLVY4Q0JXeS1UTFBjaC1tN1o2dmU1RUdVTWRmV3hKVTdKOVR5MFRqaDNud2p1SHFyOFE1V2p2cWtxREpRd01mZWdfN0plU0pfVFpLX1dWYW9oblpoRFlkM1FhaERfZUVSc3RmMWJPM2xvbFhERDVsdFdfR3BwSVV3RjB5UzF3ZDJHNlFwTDh2MG8z?oc=5"
+   }
+  ],
+  "stock_ideas": [
+   {
+    "name": "Webuild",
+    "ticker": "WBD",
+    "direction": "Da monitorare",
+    "rationale": "Ha raggiunto il 90,6% di Trevi e lancia lo squeeze-out con delisting il 9 dicembre: il completamento è il catalizzatore.",
+    "risk": "Ritardi nell'iter dello squeeze-out o difficoltà nell'integrazione industriale.",
+    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPR0otNlRsSVhhR19BS0lGenFBa2hHbmNaWlY3VFd6RXF3bHJxSmNPSFdxQ3VDdlY2VzJ6MjlTX3V1aVVCb2Z3X3RIRVYwZnlFNjAtQTFoTnktS3FZdFJHazlKb2RvUFJzenJwNDRmaXRLXzJDUjd1M3dBNDNHdDExaGMweVR3bV9HbVlKWmZwbXR2a1RBS1ZnTjhrVml1VlJHLWtab1BWdlZvOXNoS1FjZHNzdkdvZjZSaDFQb2o2M0pHVTI4dVMwTWYwVlRReGY0X3J3ZHJoaVhlVl90aVJvU3l4RlBXZkV2WENsTzBOUHlaUlZIVGhBNGpLMC13TmRBdEdr?oc=5",
+    "source": "Il Giornale d'Italia"
+   }
+  ]
+ },
+ "briefs": [
+  {
+   "id": "b0a5917f6b",
+   "title": "Ambienta cheers €2.5bn fundraise",
+   "source": "Private Equity News",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAxbElpUDZ1QlhHOXVJM0ZITzBJcy1PbmI0Q1lrNDhZMmFGeTBHYnljck5oTHpPTURqMm1tTnZqMVppZFNKTHBOR3lKZXVuQjZveC16eDJDOGZZYzhNQVJXYVBNWXFrMFNDN05Xd0xTSkhqWFR3TmswTExubHHSAYIBQVVfeXFMTTk4WGdFdldDdnBHX1ZlU01XdTlrSW5uUHBKSE1kNHVCMFdXOW9mdlFoOVVIbHp4X3RVdnVuV3FwX2Jlb2g2TTh6QjY4VU82dTd4ZDdseXQwWDVLZFFxN0lQaWc0MW51OEgxeV9PeGNkcGlUN3ZPSmNYUy1ueWxKcVBQUQ?oc=5",
+   "published": "2026-12-02T07:00:20+00:00",
+   "category": "Fondi PE",
+   "tags": [
+    "Ambienta",
+    "fundraising"
+   ],
+   "one_liner": "Ambienta chiude un fundraising da 2,5 mld di euro: segnale di raccolta ancora aperta per i fondi mid-market europei con tema sostenibilità."
+  },
+  {
+   "id": "69820497a4",
+   "title": "Star Capital compra Vetraria Bergamasca Tecnovetro. Seconda acquisizione per Holding Glass, il polo della lavorazione del vetro piano",
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-equity/star-capital-compra-vetraria-bergamasca-tecnovetro-seconda-acquisizione-per-holding-glass-il-polo-della-lavorazione-del-vetro-piano/",
+   "published": "2026-12-01T06:51:13+00:00",
+   "category": "LBO / PE Italia",
+   "tags": [
+    "Star Capital",
+    "add-on",
+    "vetro"
+   ],
+   "one_liner": "Star Capital compra Vetraria Bergamasca Tecnovetro: seconda acquisizione per Holding Glass, polo italiano della lavorazione del vetro piano."
+  },
+  {
+   "id": "d4c23b0c2f",
+   "title": "Studio Rock (Montefiore Investment), prima aggregazione dopo l’ingresso del fondo. Accordo con Paroli Fossa e Associati",
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-equity/studio-rock-montefiore-investment-prima-aggregazione-dopo-lingresso-del-fondo-accordo-con-paroli-fossa-e-associati/",
+   "published": "2026-12-02T06:52:50+00:00",
+   "category": "LBO / PE Italia",
+   "tags": [
+    "Montefiore",
+    "Studio Rock",
+    "add-on"
+   ],
+   "one_liner": "Studio Rock (Montefiore Investment) mette a segno la prima aggregazione dopo l'ingresso del fondo, con l'accordo con Paroli Fossa e Associati."
+  },
+  {
+   "id": "e22663f41c",
+   "title": "Webuild conquista il 90,6% di Trevi e lancia lo squeeze-out; delisting il 9 dicembre e integrazione industriale",
+   "source": "Il Giornale d'Italia",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPR0otNlRsSVhhR19BS0lGenFBa2hHbmNaWlY3VFd6RXF3bHJxSmNPSFdxQ3VDdlY2VzJ6MjlTX3V1aVVCb2Z3X3RIRVYwZnlFNjAtQTFoTnktS3FZdFJHazlKb2RvUFJzenJwNDRmaXRLXzJDUjd1M3dBNDNHdDExaGMweVR3bV9HbVlKWmZwbXR2a1RBS1ZnTjhrVml1VlJHLWtab1BWdlZvOXNoS1FjZHNzdkdvZjZSaDFQb2o2M0pHVTI4dVMwTWYwVlRReGY0X3J3ZHJoaVhlVl90aVJvU3l4RlBXZkV2WENsTzBOUHlaUlZIVGhBNGpLMC13TmRBdEdr?oc=5",
+   "published": "2026-12-01T09:09:45+00:00",
+   "category": "Piazza Affari / EGM",
+   "tags": [
+    "Webuild",
+    "Trevi",
+    "delisting"
+   ],
+   "one_liner": "Webuild raggiunge il 90,6% di Trevi e lancia lo squeeze-out; delisting previsto il 9 dicembre, con integrazione industriale."
+  },
+  {
+   "id": "741cebb746",
+   "title": "Fondo Telemaco investe 13 mln euro in Anthilia BIT V. La raccolta sale a 142 mln",
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-debt/fondo-telemaco-investe-13-mln-euro-in-anthilia-bit-v-la-raccolta-sale-a-142-mln/",
+   "published": "2026-12-01T06:49:10+00:00",
+   "category": "Fondi PE",
+   "tags": [
+    "Anthilia",
+    "fundraising",
+    "private debt"
+   ],
+   "one_liner": "Il Fondo Telemaco investe 13 mln di euro in Anthilia BIT V, il cui fundraising sale a 142 mln."
+  },
+  {
+   "id": "5e00f35193",
+   "title": "Fondo Italiano d'Investimento prepara 5 acquisizioni",
+   "source": "Milano Finanza",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYW1IR21kLUdJWUdBTENNTGp3Sm5wZzVrVGRSUGNhZ3hUdFIyTzRHX0ZHYUpBdi15MlQ2ZENSR0FYSVdFLTVWbkpDblFnWER4aFpjN05zeWVMbzRULUUtZ2NXZUZaZGM1S0FTcmlPRGNVUzNFcW80azluS3FzdThxZ0RSUldKUWFZcDI2VEFtMjRFbThJOFVlWkZ1YW1oNTdoQVJwSHlCRUc?oc=5",
+   "published": "2026-12-01T21:00:00+00:00",
+   "category": "Fondi PE",
+   "tags": [
+    "FII",
+    "pipeline"
+   ],
+   "one_liner": "Fondo Italiano d'Investimento prepara cinque acquisizioni: pipeline attiva per il mid-market italiano."
+  },
+  {
+   "id": "55509d92e9",
+   "title": "Private capital, in dieci mesi movimentati 70 mld euro, di cui 36,7 mld di EV nei deal di private equity, 2,9 mld di round venture e 30 mld di private debt. I numeri di BeBeez",
+   "source": "BeBeez",
+   "url": "https://bebeez.it/studi-e-approfondimenti/private-capital-in-dieci-mesi-movimentati-70-mld-euro-di-cui-367-mld-di-ev-nei-deal-di-private-equity-29-mld-di-round-venture-e-30-mld-di-private-debt-i-numeri-di-bebeez/",
+   "published": "2026-12-02T06:58:44+00:00",
+   "category": "LevFin & Private credit",
+   "tags": [
+    "BeBeez",
+    "mercato",
+    "private debt"
+   ],
+   "one_liner": "Private capital in Italia: in dieci mesi movimentati 70 mld di euro, di cui 36,7 mld di EV nei deal PE e 30 mld di private debt."
+  },
+  {
+   "id": "a163887648",
+   "title": "*** Intesa: Antitrust autorizza con condizioni acquisizione Mps",
+   "source": "Il Sole 24 ORE",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lVG82NjUwNVVIS1g1TEI1b1UyZHZLWHJMem1aazVHMUstY1M1REpaVWNMQzhURXQ5YVVXMlUxN3JwWE5GcC0xejhLRE5PdWJOM2VDT0hsTnVMU3lONF8xTGhVcGlhYjA4enlGUE50cTh3TzRu?oc=5",
+   "published": "2026-12-02T07:38:53+00:00",
+   "category": "M&A Italia",
+   "tags": [
+    "Intesa",
+    "Mps",
+    "Antitrust"
+   ],
+   "one_liner": "L'Antitrust autorizza con condizioni l'acquisizione di Mps da parte di Intesa."
+  }
+ ],
+ "international": [
+  {
+   "id": "c604413cdc",
+   "title": "Cinven tried to blacklist Gibson Dunn during $2.2bn debt deal",
+   "source": "Financial Times",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOc3ctQUxhejdXdkdkLWR4eDFuVms0d3hoMTBnVi1ERmJxUVI2U2dxSHZGQV9tTVFJTDlIZ05sV1VIcTN6Vmc0U0RTeE5fY2xNaXcyRWM0dEE3V1M2N1hZbEl6eWQ5RWs1VWpJbkFBTVlJaHlXQlFReFg3N21LbkpWb0FkYW8?oc=5",
+   "published": "2026-12-01T05:00:22+00:00",
+   "category": "LevFin & Private credit",
+   "tags": [
+    "Cinven",
+    "FT",
+    "debt"
+   ],
+   "one_liner": "Cinven avrebbe tentato di escludere lo studio Gibson Dunn durante un'operazione di debito da 2,2 mld di dollari: dettaglio sul potere negoziale degli sponsor."
+  },
+  {
+   "id": "ebb8db0112",
+   "title": "SocGen prepares for slowdown in AI-driven data centre financing",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYzFzcFhnNzM4UHFaTUVUWmJpbmxPME4zM2hKVFBWb1hSM1JsbWY0dTJQeDRzZ2t0eXB2bEhsYTl4UDRwTnREQm1ZeU5iaFJZMmZUSVVtYmtsU0lxODJ4QjU3ZnFtWnJ5R3lBdHRUTGZHaXdYOVljSVNQbWZ2cFVUVFV6QXRTWndPUm1wc2phRlN4WFBVT05xV19GVjVMVm9sbmdZYnVIYVMyazRiTFE?oc=5",
+   "published": "2026-12-01T06:08:00+00:00",
+   "category": "LevFin & Private credit",
+   "tags": [
+    "SocGen",
+    "data center",
+    "Reuters"
+   ],
+   "one_liner": "SocGen si prepara a un rallentamento del finanziamento dei data center legato all'AI: segnale di cautela delle banche sul tema infrastrutture AI."
+  },
+  {
+   "id": "66df91ddd8",
+   "title": "Moody’s Sees $1 Trillion AI Spending Boom Raising Lender Risks",
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeUtXM0ExNzB4bkNURXhzaHZoUjFpc0dBenR3STVaMDZma2hUbUlpREFzdnNCa3M0Q2NmNzV6T0ZWa0VjMDdoV1EzWWlpaEFzRTVHR2cxX0kzeHhVcW5leEhvRDQwaGE3dU9Gc2pHRTBJT0lXaFdXaElVbE9UMERpR1V5X1J1RUdvMGxSS2lpYjFHb3owNjdpM3hOTUhlbkNhUHo2NGd0MDd6TFJVeXFIVUd3?oc=5",
+   "published": "2026-11-30T23:52:42+00:00",
+   "category": "LevFin & Private credit",
+   "tags": [
+    "Moody's",
+    "AI",
+    "credito"
+   ],
+   "one_liner": "Moody's stima un boom di spesa AI da 1.000 mld di dollari che aumenta i rischi per i prestatori."
+  },
+  {
+   "id": "68d8dfc422",
+   "title": "US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount",
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZkZrd0FHcEs0MXNIUlVQckg0X0hneFU0cTBiamtxbDd3TmFDN3hFR0VjWFdDT3k3bDRGbUZTUDJhYWRGc1JZQmFQcmFnVnBLaFVPOWp6YnBUME1VYU9kVEhFY1Jia0ZNR0RjUENXWTUtU2ZoMDd1TXY2LVFmaFpOTkh5Ump3QlpZa3pmNVYyVlBza2RLYlJwTjNmRWxoN0tyQzJTY1hsWUszOTNxc3VLTHpNbw?oc=5",
+   "published": "2026-12-01T20:34:58+00:00",
+   "category": "Macro & Mercati",
+   "tags": [
+    "Treasury",
+    "Fed",
+    "tassi"
+   ],
+   "one_liner": "Il rendimento del Treasury USA a 10 anni supera il 5% mentre crescono le scommesse su rialzi dei tassi Fed."
+  }
+ ],
+ "deals": [
+  {
+   "date": "2026-12-02",
+   "target": "IMA",
+   "buyer": null,
+   "seller": null,
+   "deal_type": "Refinancing",
+   "sector": "Macchine per packaging",
+   "country": "Italia",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": "Bond high yield da 1,75 mld di euro (raddoppiato), rifinanzia tutto il debito obbligazionario",
+   "banks_advisors": null,
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-debt/ima-vacchi-bdt-msd-raddoppia-il-bond-high-yield-a-175-mld-euro-e-rifinanzia-tutto-il-debito-obbligazionario/",
+   "title": "IMA (Vacchi-BDT & MSD) raddoppia il bond high yield a 1,75 mld euro e rifinanzia tutto il debito obbligazionario"
+  },
+  {
+   "date": "2026-12-01",
+   "target": "Sintetica",
+   "buyer": "Zydus",
+   "seller": "Ardian",
+   "deal_type": "Exit",
+   "sector": "Farmaceutico",
+   "country": "Svizzera",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-equity/ardian-firma-lexit-da-sintetica-lindiana-zydus-rileva-la-farmaceutica-svizzera-a-un-enterprise-value-di-190-mln-di-franchi/",
+   "title": "Ardian firma l’exit da Sintetica. L’indiana Zydus rileva la farmaceutica svizzera a un enterprise value di 190 mln di franchi"
+  },
+  {
+   "date": "2026-12-01",
+   "target": "Officine Maccaferri",
+   "buyer": null,
+   "seller": "Ambienta (fondo Ambienta IV)",
+   "deal_type": "Exit",
+   "sector": "Soluzioni ingegneristiche per infrastrutture e protezione ambientale",
+   "country": "Italia",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": "Goldman Sachs e JPMorgan (nomi circolati per un mandato di valutazione)",
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-equity/officine-maccaferri-ambienta-si-prepara-lexit-per-il-2027-in-corso-la-selezione-degli-advisor/",
+   "title": "Officine Maccaferri (Ambienta), si prepara l’exit per il 2027. In corso la selezione degli advisor"
+  },
+  {
+   "date": "2026-12-01",
+   "target": "The Italian Sea Group",
+   "buyer": "Gallazzi e Vacchi",
+   "seller": null,
+   "deal_type": "OPA / Delisting",
+   "sector": "Nautica",
+   "country": "Italia",
+   "ev_eur_m": 275.0,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "BeBeez",
+   "url": "https://bebeez.it/crisi-rilanci/the-italian-sea-group-gallazzi-e-vacchi-puntano-allacquisizione-diretta-senza-affitto-dazienda-sul-piatto-275-mln-ripartenza-a-gennaio-e-addio-alla-borsa/",
+   "title": "The Italian Sea Group, Gallazzi e Vacchi puntano all’acquisizione diretta senza affitto d’azienda. Sul piatto 275 mln, ripartenza a gennaio e addio alla Borsa"
+  },
+  {
+   "date": "2026-12-01",
+   "target": "Vetraria Bergamasca Tecnovetro",
+   "buyer": "Star Capital (Holding Glass)",
+   "seller": null,
+   "deal_type": "Add-on",
+   "sector": "Vetro piano",
+   "country": "Italia",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-equity/star-capital-compra-vetraria-bergamasca-tecnovetro-seconda-acquisizione-per-holding-glass-il-polo-della-lavorazione-del-vetro-piano/",
+   "title": "Star Capital compra Vetraria Bergamasca Tecnovetro. Seconda acquisizione per Holding Glass, il polo della lavorazione del vetro piano"
+  },
+  {
+   "date": "2026-12-02",
+   "target": "Paroli Fossa e Associati",
+   "buyer": "Studio Rock (Montefiore Investment)",
+   "seller": null,
+   "deal_type": "Add-on",
+   "sector": "Studi professionali",
+   "country": "Italia",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-equity/studio-rock-montefiore-investment-prima-aggregazione-dopo-lingresso-del-fondo-accordo-con-paroli-fossa-e-associati/",
+   "title": "Studio Rock (Montefiore Investment), prima aggregazione dopo l’ingresso del fondo. Accordo con Paroli Fossa e Associati"
+  },
+  {
+   "date": "2026-12-01",
+   "target": "Trevi",
+   "buyer": "Webuild",
+   "seller": null,
+   "deal_type": "OPA / Delisting",
+   "sector": "Costruzioni / fondazioni",
+   "country": "Italia",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "Il Giornale d'Italia",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPR0otNlRsSVhhR19BS0lGenFBa2hHbmNaWlY3VFd6RXF3bHJxSmNPSFdxQ3VDdlY2VzJ6MjlTX3V1aVVCb2Z3X3RIRVYwZnlFNjAtQTFoTnktS3FZdFJHazlKb2RvUFJzenJwNDRmaXRLXzJDUjd1M3dBNDNHdDExaGMweVR3bV9HbVlKWmZwbXR2a1RBS1ZnTjhrVml1VlJHLWtab1BWdlZvOXNoS1FjZHNzdkdvZjZSaDFQb2o2M0pHVTI4dVMwTWYwVlRReGY0X3J3ZHJoaVhlVl90aVJvU3l4RlBXZkV2WENsTzBOUHlaUlZIVGhBNGpLMC13TmRBdEdr?oc=5",
+   "title": "Webuild conquista il 90,6% di Trevi e lancia lo squeeze-out; delisting il 9 dicembre e integrazione industriale"
+  },
+  {
+   "date": "2026-12-02",
+   "target": "Ambienta",
+   "buyer": null,
+   "seller": null,
+   "deal_type": "Fundraising",
+   "sector": null,
+   "country": null,
+   "ev_eur_m": 2500.0,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "Private Equity News",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAxbElpUDZ1QlhHOXVJM0ZITzBJcy1PbmI0Q1lrNDhZMmFGeTBHYnljck5oTHpPTURqMm1tTnZqMVppZFNKTHBOR3lKZXVuQjZveC16eDJDOGZZYzhNQVJXYVBNWXFrMFNDN05Xd0xTSkhqWFR3TmswTExubHHSAYIBQVVfeXFMTTk4WGdFdldDdnBHX1ZlU01XdTlrSW5uUHBKSE1kNHVCMFdXOW9mdlFoOVVIbHp4X3RVdnVuV3FwX2Jlb2g2TTh6QjY4VU82dTd4ZDdseXQwWDVLZFFxN0lQaWc0MW51OEgxeV9PeGNkcGlUN3ZPSmNYUy1ueWxKcVBQUQ?oc=5",
+   "title": "Ambienta cheers €2.5bn fundraise"
+  },
+  {
+   "date": "2026-12-01",
+   "target": "Anthilia BIT V",
+   "buyer": "Fondo Telemaco",
+   "seller": null,
+   "deal_type": "Fundraising",
+   "sector": "Private debt",
+   "country": "Italia",
+   "ev_eur_m": 142.0,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-debt/fondo-telemaco-investe-13-mln-euro-in-anthilia-bit-v-la-raccolta-sale-a-142-mln/",
+   "title": "Fondo Telemaco investe 13 mln euro in Anthilia BIT V. La raccolta sale a 142 mln"
+  },
+  {
+   "date": "2026-12-02",
+   "target": "Avio",
+   "buyer": "ICEYE",
+   "seller": null,
+   "deal_type": "OPA / Delisting",
+   "sector": "Aerospazio",
+   "country": "Italia",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-equity/avio-iceye-apre-a-un-ingresso-dello-stato-italiano-nel-capitale-del-gruppo-finlandese-o-al-mantenimento-di-una-quota-nella-societa-italiana/",
+   "title": "Avio, ICEYE apre a un ingresso dello Stato italiano nel capitale del gruppo finlandese o al mantenimento di una quota nella società italiana"
+  }
+ ],
+ "date": "2026-12-02"
+}
