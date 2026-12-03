@@ -1,0 +1,453 @@
+{
+ "headline": "Ambienta chiude a 2,5 mld il fondo V, Fondo Italiano e Perwyn investono in Italia mentre Ardian chiude il private credit da 8 mld e la BCE verso il rialzo",
+ "top": [
+  {
+   "id": "2293db9cac",
+   "title": "IMA (Vacchi-BDT & MSD) raddoppia il bond high yield a 1,75 mld euro e rifinanzia tutto il debito obbligazionario",
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-debt/ima-vacchi-bdt-msd-raddoppia-il-bond-high-yield-a-175-mld-euro-e-rifinanzia-tutto-il-debito-obbligazionario/",
+   "published": "2026-12-02T06:55:25+00:00",
+   "category": "LevFin & Private credit",
+   "tags": [
+    "IMA",
+    "high yield",
+    "BDT",
+    "MSD",
+    "refinancing"
+   ],
+   "summary": "Secondo il titolo di BeBeez, IMA, la società controllata da Vacchi con BDT & MSD, porta il bond high yield a 1,75 mld di euro, cioè il doppio dell'emissione precedente. Con questa operazione rifinanzia tutto il debito obbligazionario. Il testo dell'articolo non era disponibile, quindi non ho altri dettagli su pricing, struttura o banche coinvolte.",
+   "why_it_matters": "Un upsizing del 100% di un bond HY di uno sponsor-backed italiano indica che il mercato HY europeo è aperto per i nomi mid/large cap italiani. Il rifinanziamento dell'intero stock obbligazionario sposta la scadenza del debito. Senza pricing e leva nel testo, non si possono fare confronti con il direct lending.",
+   "for_you": "È un caso utile per un colloquio LevFin: bond HY contro unitranche/TLB come fonte di rifinanziamento per un asset sponsor-backed italiano. Segui anche il ruolo di BDT & MSD come investitori in un deal italiano.",
+   "verified": false,
+   "exploratory": false,
+   "original_url": null
+  },
+  {
+   "id": "756ec8ca5e",
+   "title": "Ambienta, primo closing a 2,5 mld di euro per il fondo V. A sei mesi dall’avvio della raccolta",
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-equity/ambienta-primo-closing-a-25-mld-di-euro-per-il-fondo-v-a-sei-mesi-dallavvio-della-raccolta/",
+   "published": "2026-12-03T06:55:47+00:00",
+   "category": "Fondi PE",
+   "tags": [
+    "Ambienta",
+    "fundraising",
+    "mid-cap",
+    "sostenibilità"
+   ],
+   "summary": "Secondo il titolo di BeBeez, Ambienta ha raggiunto il primo closing a 2,5 mld di euro per il fondo V, sei mesi dopo l'avvio della raccolta. Il testo dell'articolo non era disponibile, quindi non ho dettagli su target finale, LP o strategia.",
+   "why_it_matters": "Un primo closing di queste dimensioni in sei mesi mostra che il fundraising è ancora possibile per i gestori europei con una strategia chiara (qui Ambienta, nota per i temi di sostenibilità). Per le banche LevFin significa più capitale da impiegare e più deal sponsor-backed in arrivo.",
+   "for_you": "Ambienta è un player europeo con base a Milano: vale la pena seguirlo come possibile controparte o sbocco buy side. Come spunto per un colloquio, la velocità di raccolta del fondo V dice qualcosa sullo stato del fundraising PE in Europa.",
+   "verified": false,
+   "exploratory": false,
+   "original_url": null
+  },
+  {
+   "id": "530bd20a13",
+   "title": "Fondo Italiano d’Investimento rileva la maggioranza di ABG Systems. Quarto deal per FITEC II, che punta ad altri quattro entro fine anno",
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-equity/fondo-italiano-dinvestimento-rileva-la-maggioranza-di-abg-systems-quarto-deal-per-fitec-ii-che-punta-ad-altri-quattro-entro-fine-anno/",
+   "published": "2026-12-03T06:53:12+00:00",
+   "category": "LBO / PE Italia",
+   "tags": [
+    "Fondo Italiano d'Investimento",
+    "ABG Systems",
+    "FITEC II"
+   ],
+   "summary": "Secondo il titolo di BeBeez, Fondo Italiano d'Investimento rileva la maggioranza di ABG Systems. È il quarto deal per il fondo FITEC II, che punta ad altre quattro operazioni entro fine anno. Il testo dell'articolo non era disponibile, quindi non ho dati su valutazione, venditori o finanziamento.",
+   "why_it_matters": "Fondo Italiano è un investitore mid-market con ruolo pubblico-privato, e il ritmo dichiarato di quattro deal in più entro fine anno indica un flusso di operazioni di mercato. Per un banker LevFin è un possibile cliente per acquisition financing, anche se qui non risultano dati sul debito.",
+   "for_you": "Segui il ritmo di deployment di FITEC II come indicatore dell'attività nel mid-market italiano. È un nome da conoscere per chi punta al buy side italiano.",
+   "verified": false,
+   "exploratory": false,
+   "original_url": null
+  }
+ ],
+ "market_pill": {
+  "what_is_happening": "Le banche centrali restano in modalità restrittiva: Reuters indica che la Fed alzerà i tassi questo mese e ancora a inizio anno, mentre Lane (BCE) sostiene un rialzo a dicembre. Le azioni salgono per il sesto giorno, ma Nvidia e i timori sulla Fed frenano il sentiment. Il selloff del debito AI evidenzia tensioni nel finanziamento del settore.",
+  "for_you": "La stretta monetaria e le tensioni sul debito AI mettono in discussione in parte la tesi infrastrutture AI, mentre l'underweight USA resta coerente con la debolezza di Nvidia. L'oro tiene nonostante una Fed hawkish, a conferma della piccola quota in portafoglio.",
+  "watch": "Nessuna azione sul PAC: monitorare le decisioni di BCE e Fed di dicembre e la tenuta dei credit spread legati all'AI.",
+  "sources": [
+   {
+    "title": "Fed to raise interest rates this month and again early next year",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNnhKS25mWWg1TEpHZXVWN2hkRDdaQk55R0hyM1Baa1hpVW1QZ2Rnak1TNVVOWk8zUGZYdzhGU1BoVWRKbFJ5SUg5WnpzUExSWlBDSVUxRlFoXzFMU2JzLVlTLTNSQ3VMbXhCb2hLU0VnVU1jX1JodU9QbkVFMmhnOGFQMjFidzZ1ZklDX2lhN1MyVVpSQU1lLURSMW5RRzM0QTlvNA?oc=5"
+   },
+   {
+    "title": "ECB's Lane Supports December Interest Rate Hike Amid Rising Inflation",
+    "source": "Global Banking & Finance Review",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNb0d5NXc5SkxKWnFKdDQ1azJOcFY0OW9QUnlVX3gtSFBPQ29RbDQyaFhyWFd6ZEh6a01RTTFabUc3NW5DblZRNHYzNFhmanBfQkZoQnMyMDNGcFl5OU1wa1lZRVFJQlVDcGhKWmQyUVY1dUpjN19KTkk3UzNkRmtfOW1BanMyRHV4NHdCYlc1VHJoNzlzVGxr?oc=5"
+   },
+   {
+    "title": "Stocks up for sixth day, but Nvidia and Fed concerns temper mood",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wbWVSRm5uOWpLS1NvamFycVQ4eFl0YS0xMVRDOTNTN1prYlljMU5YRUViZC1lWUhZaXFweVN2d0xQRnpIODhEZWhLZkI3VmZSeEh0a3RMR1J5ZkhSTHBSdzRxM3BSS1d2RWRZeHhYNVIxdDVtM18wZnUxUQ?oc=5"
+   },
+   {
+    "title": "AI debt selloff exposes growing divide in financing its growth",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR3FzcWtTSmFjUzRQV2tLQ0ViU1RnSmNESnpWbndYUkd0VEhIeEtKMVJreG96WkNidFRYQndMQ3g4Y0xwcUIwSk5ncU1KX1VaMFUzbGdpZ0ppN043Y2lnWE1VcnJ0ZTZaWWRWemxYYTVxLTlDR2s3N0FPYzNCTjBlVU1qWkZ6YUItUmQ3WUhPTV9oa0ctT0JvSWEtRm40TTNlNkVqclM3dWFTU1V6ZHIxUXpydlpiUQ?oc=5"
+   }
+  ],
+  "stock_ideas": []
+ },
+ "briefs": [
+  {
+   "id": "07ecbd24fe",
+   "title": "Equita, dopo l’acquisizione di Xenon, punta a 3,5 mld euro di AuM nel 2029",
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-equity/equita-dopo-lacquisizione-di-xenon-punta-a-35-mld-euro-di-aum-nel-2029/",
+   "published": "2026-12-03T06:58:07+00:00",
+   "category": "M&A Italia",
+   "tags": [
+    "Equita",
+    "Xenon",
+    "AuM"
+   ],
+   "one_liner": "Equita, dopo l'acquisizione di Xenon, punta a 3,5 miliardi di euro di AuM nel 2029: piano di crescita nel risparmio gestito."
+  },
+  {
+   "id": "aae0c8c7a4",
+   "title": "Doppelgänger, accordo con 11 banche e con il Fisco. Si chiude la composizione negoziata della crisi",
+   "source": "BeBeez",
+   "url": "https://bebeez.it/crisi-rilanci/doppelganger-accordo-con-11-banche-e-con-il-fisco-si-chiude-la-composizione-negoziata-della-crisi/",
+   "published": "2026-12-03T06:50:55+00:00",
+   "category": "LevFin & Private credit",
+   "tags": [
+    "ristrutturazione",
+    "banche",
+    "distressed"
+   ],
+   "one_liner": "Doppelgänger chiude la composizione negoziata della crisi con accordo con 11 banche e con il Fisco."
+  },
+  {
+   "id": "d4c23b0c2f",
+   "title": "Studio Rock (Montefiore Investment), prima aggregazione dopo l’ingresso del fondo. Accordo con Paroli Fossa e Associati",
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-equity/studio-rock-montefiore-investment-prima-aggregazione-dopo-lingresso-del-fondo-accordo-con-paroli-fossa-e-associati/",
+   "published": "2026-12-02T06:52:50+00:00",
+   "category": "LBO / PE Italia",
+   "tags": [
+    "Montefiore",
+    "add-on",
+    "buy-and-build"
+   ],
+   "one_liner": "Studio Rock (Montefiore Investment) mette a segno la prima aggregazione dopo l'ingresso del fondo, con Paroli Fossa e Associati."
+  },
+  {
+   "id": "86fc79e7ad",
+   "title": "Coster acquista Precision Valve Corporation. Tutti gli advisor",
+   "source": "Financecommunity",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOW1US1BpTl9TNW5kZ2FMaWhoMU51NTBqNXhiM2psNWw3Skp1cTBBbGVKNzVHVC1MMTNORHZudzFqYlpVYk1hWi11a29ZSmdCUTZrV1NMSXVULTB0TUF5Uk9nSUVJMWFveV9mZVZnTXk2WEJhaGdGT0VueXREcHVYRTNJRG5rV1ozQTdoQVluQ1p5WjVt?oc=5",
+   "published": "2026-12-02T11:57:18+00:00",
+   "category": "LBO / PE Italia",
+   "tags": [
+    "Coster",
+    "advisor",
+    "M&A"
+   ],
+   "one_liner": "Coster acquista Precision Valve Corporation; Financecommunity elenca tutti gli advisor coinvolti nell'operazione."
+  },
+  {
+   "id": "5e00f35193",
+   "title": "Fondo Italiano d'Investimento prepara 5 acquisizioni",
+   "source": "Milano Finanza",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYW1IR21kLUdJWUdBTENNTGp3Sm5wZzVrVGRSUGNhZ3hUdFIyTzRHX0ZHYUpBdi15MlQ2ZENSR0FYSVdFLTVWbkpDblFnWER4aFpjN05zeWVMbzRULUUtZ2NXZUZaZGM1S0FTcmlPRGNVUzNFcW80azluS3FzdThxZ0RSUldKUWFZcDI2VEFtMjRFbThJOFVlWkZ1YW1oNTdoQVJwSHlCRUc?oc=5",
+   "published": "2026-12-01T21:00:00+00:00",
+   "category": "Fondi PE",
+   "tags": [
+    "Fondo Italiano",
+    "pipeline"
+   ],
+   "one_liner": "Fondo Italiano d'Investimento prepara cinque acquisizioni tramite i suoi fondi in vista della fine dell'anno."
+  },
+  {
+   "id": "bbf47837e3",
+   "title": "Lifco rileva EG Medical. Gli advisor coinvolti",
+   "source": "Financecommunity",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE51ZVVsTUVCRVdqWDlfU3BhUFMwd0ZQa0pYZ3dhQ2pidEVKU3pYeHlOS3NEa0U0djI2OHZEbFlZanZLdjF2Qlc4emVaRmcxN2hTZ2NIYXZnMklwNm9FaUkzSXpUV2dpZlpRVmlQX0lCM2RudTFpYmc5R2Z4dzlYWGc?oc=5",
+   "published": "2026-12-02T10:23:16+00:00",
+   "category": "M&A Italia",
+   "tags": [
+    "Lifco",
+    "EG Medical",
+    "advisor"
+   ],
+   "one_liner": "Lifco rileva EG Medical; pubblicati gli advisor coinvolti nell'operazione."
+  },
+  {
+   "id": "0f3842f249",
+   "title": "L’Antitrust autorizza Intesa all’acquisizione di Mps: ecco tutti i paletti",
+   "source": "Il Sole 24 ORE",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTWY2YW9xX0pyZUdYVy1VMWlZRExpYlFkVEk3QnZ6X0tRdGwxX1N2Y0RFNVdSUk5VdG5pUnVFUjdiRldUQkpHQmF4enRCdUhIOEdXRW95bEdEQjdKVHpVa1BWeGxvcUgxaTBnSlRGVmc5X3hueVRWcFpQaF94Umx3OG1vVzJqTFF2N3FTaWZNeU05NVJRY3pTOFVnMUhtV255RGpj?oc=5",
+   "published": "2026-12-02T17:46:02+00:00",
+   "category": "Piazza Affari / EGM",
+   "tags": [
+    "Intesa",
+    "Mps",
+    "Antitrust"
+   ],
+   "one_liner": "L'Antitrust autorizza con paletti l'acquisizione di Mps da parte di Intesa: via libera condizionato."
+  },
+  {
+   "id": "9d679cb0d1",
+   "title": "Groma, la società casertana d’ingegneria avvia la quotazione su Euronext Growth Milan",
+   "source": "ANSA",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPanVFR2NUOVAwTkdlcmtMaVBUcGl2WkppSDFyYVFOamJ5UHZPSDJZcjFMbDZWQnk5R05CcE9fZ1VvcUJfQnJYeGI5eml0V05iLVdneEgyLTdQTThjTWVlV1l2UnZ0aUhHY3RITTBUalIzbFFDd29PaC1mWlFJQlRJNjZKVm1JRGMwUkdHZEpOZ1JVVzJJa3dBZ0lOU2JuZXJNNGRGcEtGd2dnd3JteVdwWmpNU2NkU2Rqd3B6UnE1TVNOSHd0czZhNw?oc=5",
+   "published": "2026-12-03T06:03:29+00:00",
+   "category": "Piazza Affari / EGM",
+   "tags": [
+    "Groma",
+    "EGM",
+    "IPO"
+   ],
+   "one_liner": "Groma, società casertana di ingegneria, avvia la quotazione su Euronext Growth Milan."
+  }
+ ],
+ "international": [
+  {
+   "id": "f47ffdabdb",
+   "title": "Virtu Scraps Sale of Brokerage Unit After Weighing Offers From Private Equity, Banks",
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVzkwU0J2emhZX0pWamxaS3F5cEdESElTY0FXbDV5b2RvNTJWa0xhUElTTDRqcFd6OXZ0Y042RFl1aFRLWUt1OGRSaU5aT3BxV1pFX283UF9JVjVXcm82ZXdhTnZ2MGIyaDU3QlZuNG1iZmlOZWxxUHlmMG0xdmdwTHBJY0NmTkVYejdybkpIdVdReGEzMmZ5MUVLaGNGaVBxWkR6TC1jcjhBWEZka2UtQjhQZzZZZElDQ0huLU1TYw?oc=5",
+   "published": "2026-12-02T21:26:27+00:00",
+   "category": "LBO / PE Italia",
+   "tags": [
+    "Virtu",
+    "PE",
+    "M&A"
+   ],
+   "one_liner": "Virtu rinuncia alla vendita dell'unità brokerage dopo aver valutato offerte da private equity e banche."
+  },
+  {
+   "id": "13cdfcf990",
+   "title": "AI debt selloff exposes growing divide in financing its growth",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOR3FzcWtTSmFjUzRQV2tLQ0ViU1RnSmNESnpWbndYUkd0VEhIeEtKMVJreG96WkNidFRYQndMQ3g4Y0xwcUIwSk5ncU1KX1VaMFUzbGdpZ0ppN043Y2lnWE1VcnJ0ZTZaWWRWemxYYTVxLTlDR2s3N0FPYzNCTjBlVU1qWkZ6YUItUmQ3WUhPTV9oa0ctT0JvSWEtRm40TTNlNkVqclM3dWFTU1V6ZHIxUXpydlpiUQ?oc=5",
+   "published": "2026-12-02T05:03:00+00:00",
+   "category": "LevFin & Private credit",
+   "tags": [
+    "AI",
+    "debito",
+    "credito"
+   ],
+   "one_liner": "Reuters: il selloff del debito legato all'AI evidenzia una divisione crescente nel modo di finanziare la crescita del settore."
+  },
+  {
+   "id": "d85ba28d3e",
+   "title": "Fed to raise interest rates this month and again early next year",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNnhKS25mWWg1TEpHZXVWN2hkRDdaQk55R0hyM1Baa1hpVW1QZ2Rnak1TNVVOWk8zUGZYdzhGU1BoVWRKbFJ5SUg5WnpzUExSWlBDSVUxRlFoXzFMU2JzLVlTLTNSQ3VMbXhCb2hLU0VnVU1jX1JodU9QbkVFMmhnOGFQMjFidzZ1ZklDX2lhN1MyVVpSQU1lLURSMW5RRzM0QTlvNA?oc=5",
+   "published": "2026-12-02T13:49:09+00:00",
+   "category": "Macro & Mercati",
+   "tags": [
+    "Fed",
+    "tassi"
+   ],
+   "one_liner": "Reuters: la Fed alzerà i tassi questo mese e di nuovo all'inizio del prossimo anno."
+  },
+  {
+   "id": "99b741321e",
+   "title": "Japan's low-return supermarkets are tantalising to private equity",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYVFEMzU3eGM1aGZidmx2Wk05NzdmVlNtQWliZXBPTFlHR0FMNFhVT0s5T2xJUi01QmIxTWV1dnN4RDAwQ0tQTHRwOE5oUFRZZE12RDczbDZrdGFXdkRZT19Vc3A3MjFicWVzc3ZIQnc0TE0tUm80U3RSNEZTdW41MHNzQlNkNzNXb0hIMnFJamJ5LTRXZm9EOG40OHhJV29JRmZobG1UdWh0bXVVU2Y5SDlIcmxNZGpy?oc=5",
+   "published": "2026-12-02T16:44:26+00:00",
+   "category": "LBO / PE Italia",
+   "tags": [
+    "Giappone",
+    "PE",
+    "retail"
+   ],
+   "one_liner": "Reuters: i supermercati giapponesi a basso rendimento attirano l'interesse del private equity."
+  }
+ ],
+ "deals": [
+  {
+   "date": "2026-12-02",
+   "target": "IMA",
+   "buyer": null,
+   "seller": null,
+   "deal_type": "Financing",
+   "sector": null,
+   "country": "Italia",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": "Bond high yield da 1,75 mld di euro (importo raddoppiato), con rifinanziamento di tutto il debito obbligazionario",
+   "banks_advisors": null,
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-debt/ima-vacchi-bdt-msd-raddoppia-il-bond-high-yield-a-175-mld-euro-e-rifinanzia-tutto-il-debito-obbligazionario/",
+   "title": "IMA (Vacchi-BDT & MSD) raddoppia il bond high yield a 1,75 mld euro e rifinanzia tutto il debito obbligazionario"
+  },
+  {
+   "date": "2026-12-03",
+   "target": "Ambienta V (fondo)",
+   "buyer": null,
+   "seller": null,
+   "deal_type": "Fundraising",
+   "sector": null,
+   "country": "Italia",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-equity/ambienta-primo-closing-a-25-mld-di-euro-per-il-fondo-v-a-sei-mesi-dallavvio-della-raccolta/",
+   "title": "Ambienta, primo closing a 2,5 mld di euro per il fondo V. A sei mesi dall’avvio della raccolta"
+  },
+  {
+   "date": "2026-12-03",
+   "target": "ABG Systems",
+   "buyer": "Fondo Italiano d'Investimento (fondo FITEC II)",
+   "seller": null,
+   "deal_type": "Acquisizione di maggioranza",
+   "sector": null,
+   "country": "Italia",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-equity/fondo-italiano-dinvestimento-rileva-la-maggioranza-di-abg-systems-quarto-deal-per-fitec-ii-che-punta-ad-altri-quattro-entro-fine-anno/",
+   "title": "Fondo Italiano d’Investimento rileva la maggioranza di ABG Systems. Quarto deal per FITEC II, che punta ad altri quattro entro fine anno"
+  },
+  {
+   "date": "2026-12-03",
+   "target": "OBM & Associati",
+   "buyer": "Perwyn",
+   "seller": null,
+   "deal_type": "Minoranza",
+   "sector": "Servizi professionali",
+   "country": "Italia",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-equity/perwyn-entra-in-obm-associati-secondo-investimento-in-italia-per-il-private-equity-britannico/",
+   "title": "Perwyn entra in OBM & Associati. Secondo investimento in Italia per il private equity britannico"
+  },
+  {
+   "date": "2026-12-02",
+   "target": "Ardian Private Credit (sesta generazione)",
+   "buyer": null,
+   "seller": null,
+   "deal_type": "Fundraising",
+   "sector": "Private credit",
+   "country": "Europa",
+   "ev_eur_m": 8000.0,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "Alternatives Watch",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeFloSXJGR0hoM3g0M1UxOGVnRnFSOVVra1NBN3l5cHE5M2FiYWVvNWlDUlZZdThtam5aZnUxM2xKb0tRSk5sSjVJMWRhRmpWN2ItLUJacDhrdmpZQkNsTWpWNWs2YU9yU3hUdHBPSHBxODlnM1R5SVlHaDFhRFkyUURsTjA0RDlkRjRKQ0d0YXhjQk1Q?oc=5",
+   "title": "Ardian closes €8bn private credit platform as North American commitments rise fivefold"
+  },
+  {
+   "date": "2026-12-02",
+   "target": "Paroli Fossa e Associati",
+   "buyer": "Studio Rock (Montefiore Investment)",
+   "seller": null,
+   "deal_type": "Add-on",
+   "sector": "Servizi professionali",
+   "country": "Italia",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-equity/studio-rock-montefiore-investment-prima-aggregazione-dopo-lingresso-del-fondo-accordo-con-paroli-fossa-e-associati/",
+   "title": "Studio Rock (Montefiore Investment), prima aggregazione dopo l’ingresso del fondo. Accordo con Paroli Fossa e Associati"
+  },
+  {
+   "date": "2026-12-02",
+   "target": "Precision Valve Corporation",
+   "buyer": "Coster",
+   "seller": null,
+   "deal_type": "M&A",
+   "sector": null,
+   "country": null,
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "Financecommunity",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOW1US1BpTl9TNW5kZ2FMaWhoMU51NTBqNXhiM2psNWw3Skp1cTBBbGVKNzVHVC1MMTNORHZudzFqYlpVYk1hWi11a29ZSmdCUTZrV1NMSXVULTB0TUF5Uk9nSUVJMWFveV9mZVZnTXk2WEJhaGdGT0VueXREcHVYRTNJRG5rV1ozQTdoQVluQ1p5WjVt?oc=5",
+   "title": "Coster acquista Precision Valve Corporation. Tutti gli advisor"
+  },
+  {
+   "date": "2026-12-02",
+   "target": "EG Medical",
+   "buyer": "Lifco",
+   "seller": null,
+   "deal_type": "M&A",
+   "sector": "Medtech",
+   "country": null,
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "Financecommunity",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE51ZVVsTUVCRVdqWDlfU3BhUFMwd0ZQa0pYZ3dhQ2pidEVKU3pYeHlOS3NEa0U0djI2OHZEbFlZanZLdjF2Qlc4emVaRmcxN2hTZ2NIYXZnMklwNm9FaUkzSXpUV2dpZlpRVmlQX0lCM2RudTFpYmc5R2Z4dzlYWGc?oc=5",
+   "title": "Lifco rileva EG Medical. Gli advisor coinvolti"
+  },
+  {
+   "date": "2026-12-02",
+   "target": "Mps",
+   "buyer": "Intesa Sanpaolo",
+   "seller": null,
+   "deal_type": "M&A",
+   "sector": "Banche",
+   "country": "Italia",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "Il Sole 24 ORE",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTWY2YW9xX0pyZUdYVy1VMWlZRExpYlFkVEk3QnZ6X0tRdGwxX1N2Y0RFNVdSUk5VdG5pUnVFUjdiRldUQkpHQmF4enRCdUhIOEdXRW95bEdEQjdKVHpVa1BWeGxvcUgxaTBnSlRGVmc5X3hueVRWcFpQaF94Umx3OG1vVzJqTFF2N3FTaWZNeU05NVJRY3pTOFVnMUhtV255RGpj?oc=5",
+   "title": "L’Antitrust autorizza Intesa all’acquisizione di Mps: ecco tutti i paletti"
+  },
+  {
+   "date": "2026-12-03",
+   "target": "Groma",
+   "buyer": null,
+   "seller": null,
+   "deal_type": "IPO",
+   "sector": "Ingegneria",
+   "country": "Italia",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "ANSA",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPanVFR2NUOVAwTkdlcmtMaVBUcGl2WkppSDFyYVFOamJ5UHZPSDJZcjFMbDZWQnk5R05CcE9fZ1VvcUJfQnJYeGI5eml0V05iLVdneEgyLTdQTThjTWVlV1l2UnZ0aUhHY3RITTBUalIzbFFDd29PaC1mWlFJQlRJNjZKVm1JRGMwUkdHZEpOZ1JVVzJJa3dBZ0lOU2JuZXJNNGRGcEtGd2dnd3JteVdwWmpNU2NkU2Rqd3B6UnE1TVNOSHd0czZhNw?oc=5",
+   "title": "Groma, la società casertana d’ingegneria avvia la quotazione su Euronext Growth Milan"
+  },
+  {
+   "date": "2026-12-02",
+   "target": "Virtu (unità brokerage)",
+   "buyer": null,
+   "seller": "Virtu",
+   "deal_type": "M&A",
+   "sector": "Brokerage",
+   "country": "USA",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVzkwU0J2emhZX0pWamxaS3F5cEdESElTY0FXbDV5b2RvNTJWa0xhUElTTDRqcFd6OXZ0Y042RFl1aFRLWUt1OGRSaU5aT3BxV1pFX283UF9JVjVXcm82ZXdhTnZ2MGIyaDU3QlZuNG1iZmlOZWxxUHlmMG0xdmdwTHBJY0NmTkVYejdybkpIdVdReGEzMmZ5MUVLaGNGaVBxWkR6TC1jcjhBWEZka2UtQjhQZzZZZElDQ0huLU1TYw?oc=5",
+   "title": "Virtu Scraps Sale of Brokerage Unit After Weighing Offers From Private Equity, Banks"
+  }
+ ],
+ "date": "2026-12-03"
+}
