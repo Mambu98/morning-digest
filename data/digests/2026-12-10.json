@@ -1,0 +1,577 @@
+{
+ "headline": "Somacis (Bain-Chequers) fa cassa con un bond da 1,03 mld, Iceye lancia l'OPA su Avio e la Fed alza i tassi mentre il PE italiano continua a fare M&A",
+ "top": [
+  {
+   "id": "2323de1a2a",
+   "title": "Somacis (Bain Capital-Chequers) colloca un maxi bond da 1,03 mld euro. Bain Capital, Chequers e coinvestitori si preparano a incassare extra-dividendo di 260 mln",
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-debt/somacis-bain-capital-chequers-colloca-un-maxi-bond-da-103-mld-euro-bain-capital-chequers-e-coinvestitori-si-preparano-a-incassare-extra-dividendo-di-260-mln/",
+   "published": "2026-12-10T06:58:10+00:00",
+   "category": "LevFin & Private credit",
+   "tags": [
+    "Somacis",
+    "Bain Capital",
+    "Chequers",
+    "bond",
+    "dividend recap"
+   ],
+   "summary": "Somacis (Bain Capital, con Chequers in minoranza) ha collocato tramite Castello (BC) Bidco un bond senior secured floating da 1,03 mld euro, scadenza 30 novembre 2033, prezzato alla pari a Euribor 3M (floor zero) + 350 pb contro i +450 pb dei bond 2031. I proventi rifinanziano integralmente i 760 mln di bond in circolazione e finanziano una distribuzione agli azionisti di 260 mln. Bookrunner: Morgan Stanley, BofA e Crédit Agricole CIB (physical), con ING, Mediobanca, Nomura e UBS; rating B2/B (Moody's/S&P). Il revolving super senior sale da 115 a max 135 mln.",
+   "why_it_matters": "È un dividend recap a due anni dal buyout (novembre 2024), con repricing di 100 pb: la leva netta passerebbe da 3,2x a circa 4,5x l'EBITDA adjusted pro-forma run-rate (212,7 mln). Dice che il mercato HY/floating europeo è aperto per credit story di qualità (EBITDA LTM adjusted pro-forma 208,8 mln, margine 38,6%, backlog a 454 mln) e che gli sponsor monetizzano presto senza exit.",
+   "for_you": "Caso da studiare per un colloquio LevFin: buy-and-build finanziato a bond, add-on (ACB, Dyconex, Airmedtec) e poi recap con repricing; utile per allenare il calcolo della leva pro-forma e delle sinergie run-rate.",
+   "verified": true,
+   "exploratory": false,
+   "original_url": null
+  },
+  {
+   "id": "1d74bf434c",
+   "title": "Avio, ICEYE deposita in Consob il documento dell’opa da 2,05 mld euro. Intanto spuntano ipotesi di cordate italiane con Xenon e Investindustrial",
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-equity/avio-iceye-deposita-in-consob-il-documento-dellopa-da-205-mld-euro-intanto-spuntano-ipotesi-di-cordate-italiane-con-xenon-e-investindustrial/",
+   "published": "2026-12-09T06:57:23+00:00",
+   "category": "Piazza Affari / EGM",
+   "tags": [
+    "Avio",
+    "ICEYE",
+    "OPA",
+    "delisting"
+   ],
+   "summary": "ICEYE ha depositato in Consob, tramite Iris 2, il documento dell'OPA volontaria totalitaria su Avio a 41 euro per azione in contanti, per un esborso massimo di 2,053 mld euro, con obiettivo delisting. L'offerta è condizionata a una soglia di almeno il 66,67% del capitale, compatibile con la permanenza di Leonardo come socio di minoranza, e al via libera del governo: Urso ha confermato che verrà esercitato il golden power. Circolano ipotesi di cordate italiane alternative, attorno a Leonardo e Xenon oppure a Investindustrial; il cda di Leonardo del 10 dicembre valuterà l'offerta. Avio ha chiuso a 40,12 euro.",
+   "why_it_matters": "Il titolo scambia a circa 1 euro sotto il prezzo d'offerta, segno di mercato che sconta un rischio golden power e la possibilità di un rilancio o di una contro-offerta. Il coinvolgimento di sponsor come Xenon e Investindustrial mostra come il private capital italiano possa fare da veicolo per soluzioni «di sistema» su asset strategici. Nel testo non ci sono dettagli sul finanziamento dell'OPA.",
+   "for_you": "Tema da seguire per il lato M&A su Piazza Affari: dinamiche di OPA con golden power, soglie di adesione e ruolo degli sponsor in cordate nazionali. Buon spunto per discutere di delisting e rischio regolatorio; da monitorare la titolo Avio come situazione speciale, senza trading di breve.",
+   "verified": true,
+   "exploratory": false,
+   "original_url": null
+  },
+  {
+   "id": "97c931484f",
+   "title": "Investindustrial acquisisce Colimatic e Saccardo. Via a un polo italiano delle macchine per packaging alimentare e med-tech",
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-equity/investindustrial-acquisisce-colimatic-e-saccardo-via-a-un-polo-italiano-delle-macchine-per-packaging-alimentare-e-med-tech/",
+   "published": "2026-12-09T06:52:54+00:00",
+   "category": "LBO / PE Italia",
+   "tags": [
+    "Investindustrial",
+    "Colimatic",
+    "Saccardo",
+    "buy-and-build"
+   ],
+   "summary": "Il fondo Lower Mid-Market IV di Investindustrial, tramite Advanced Packaging Technologies Investments, ha firmato il 4 dicembre 2026 l'acquisizione di Coligroup (Colimatic) e Saccardo Arturo Figli, produttori italiani di macchine per packaging alimentare e medtech. Le famiglie fondatrici reinvestono; Banca Akros è advisor finanziario di Investindustrial e il closing è soggetto alle autorizzazioni. Il nuovo polo avrà ricavi aggregati di circa 50 mln, due terzi all'estero, oltre 150 dipendenti e tre stabilimenti. Nel 2025 Colimatic ha fatturato 37,4 mln con EBITDA 6,1 mln e Saccardo 9,1 mln con EBITDA 2,5 mln.",
+   "why_it_matters": "È una nuova piattaforma buy-and-build in un comparto frammentato, tipica del mid-market: i dati aggregati 2025 indicano EBITDA di 8,6 mln e cassa netta positiva su entrambe, quindi un profilo che in teoria sostiene leva contenuta. Il testo non riporta prezzo, multipli né struttura di finanziamento: da seguire per eventuali add-on e per il debito a supporto.",
+   "for_you": "Esempio concreto di platform + add-on in cui le famiglie reinvestono: un tema utile per colloqui sia LevFin (financing di add-on su target piccoli, con cassa netta) sia buy side (tesi di consolidamento e aftermarket). Da seguire anche la serie di piattaforme Investindustrial.",
+   "verified": true,
+   "exploratory": false,
+   "original_url": null
+  }
+ ],
+ "market_pill": {
+  "what_is_happening": "La Fed ha alzato i tassi e segnala altri rialzi, con Warsh che parla di inflazione ancora troppo alta; Hong Kong ha seguito con un rialzo e Wall Street ha chiuso quasi invariata. Il sondaggio Reuters vede la BoJ in rialzo a dicembre e altre due volte per arrivare al 2% l'anno prossimo. L'oro scende dai massimi di tre settimane dopo la decisione della Fed.",
+  "for_you": "La stretta più dura della Fed e il rialzo atteso della BoJ confermano l'underweight USA, ma complicano la tesi sul Giappone (yen e tassi). Pesa a breve anche sulla piccola quota in oro, senza intaccare la tesi di lungo periodo.",
+  "watch": "Nessuna azione: il PAC resta invariato. Da monitorare la riunione BoJ di dicembre, il sentiero dei tassi Fed per il 2027 e il costo del debito sul mercato LevFin.",
+  "sources": [
+   {
+    "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5"
+   },
+   {
+    "title": "BOJ to raise rates in December and twice more to reach 2% next year - Reuters poll",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLXpVQkdtVmk4ZWpfU2l4c0dsTE52bG9vb3l3U3JTQzVMdW5BS1BnRnJrYWtrbmkzeEUydW1nRlJ5YkFhWUdoUWFLSDlwTUNjNVlQTlZsLWRpblRJaDM0MGFsYjNjdFp3SHRoX2w4aWswM3Q1UU9YYkJwSGpzQzNtaVRRLWRpeXU5dk9fQVJZVF9WcW5IaDhJcnFvUQ?oc=5"
+   },
+   {
+    "title": "Gold falls from 3-week high as markets assess Fed decision",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORldfMC1ycDBqODdPN3NQRTZYLVJnenY5YmxJcm1sUTN2aU50blFYUWxpSWRQUldWT0ZEWEJpMEI2eDBRSGxuc3k5NEx4TTFVTVZyNjhURHlaNmxZUjZxdnBUc3ppQ2tGTkpWWVVqNjFia2I4S0dmLWFBS3ZTM0V6QWtpcG92V29QV2lLTFhFZUtYWlJObWRJdXlNN3JCQTBuRmNR?oc=5"
+   },
+   {
+    "title": "Hong Kong Monetary Authority raises interest rate, major banks follow",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWDhuNTcwSnhPaEVGVWxUbjRUVlRPa3dZLWFrUDU1MDIyTGdLTXlSWDRGNHhxem9DUnlOSy0wZmpYeUVDemxnSlpOSUZEMEpSY0xWWFBZNEp1M3JEYjJQRHZabTVkdkYyaDVPVTZ0eTdvY25CVHZTeHppRGhCbW5rc3NrdG9QUEl5WVVaOWdZWDN6SHY3elhWZEhyLVo0OVg2eWNIS2kwb1pSQ2JfeHE1ZVFqVWtscDQ?oc=5"
+   }
+  ],
+  "stock_ideas": [
+   {
+    "name": "Avio",
+    "ticker": "AVIO",
+    "direction": "Da monitorare",
+    "rationale": "ICEYE ha depositato in Consob il documento dell'OPA con obiettivo delisting e circolano ipotesi di cordate italiane concorrenti (Xenon, Investindustrial). Il consiglio di Leonardo si riunisce per decidere.",
+    "risk": "Il ritiro dell'offerta o l'assenza di rilanci riporterebbe il titolo senza premio.",
+    "url": "https://bebeez.it/private-equity/avio-iceye-deposita-in-consob-il-documento-dellopa-da-205-mld-euro-intanto-spuntano-ipotesi-di-cordate-italiane-con-xenon-e-investindustrial/",
+    "source": "BeBeez"
+   },
+   {
+    "name": "Mps",
+    "ticker": "BMPS",
+    "direction": "Da monitorare",
+    "rationale": "Intesa ha alzato il prezzo dell'OPAS a 1,55 euro cash, subordinato al raggiungimento del 90%: il catalizzatore è la soglia di adesioni.",
+    "risk": "Una mancata soglia del 90% farebbe cadere il premio aggiuntivo.",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4xcjFGNnBHbS1xb24zbUpHWWtrbWRQdFJaaUpGbk9Gckd5dm80QXNRU1pJejRWdU5GeE1ydTJ4QVBwcmN0N1d4UWc3OWVpeG5NSGY5LTVWNlozcllRMjRQdkVrWjl5Z0hEMjRHekxnUUc3NGNSMWpNVQ?oc=5",
+    "source": "Capitalist.it"
+   }
+  ]
+ },
+ "briefs": [
+  {
+   "id": "ae3e978771",
+   "title": "Titan Group (AnaCap) sbarca a Roma con l’acquisizione di DMG & Partners. Terza aggregazione per il polo degli studi professionali",
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-equity/titan-group-anacap-sbarca-a-roma-con-lacquisizione-di-dmg-partners-terza-aggregazione-per-il-polo-degli-studi-professionali/",
+   "published": "2026-12-10T06:50:51+00:00",
+   "category": "LBO / PE Italia",
+   "tags": [
+    "AnaCap",
+    "Titan Group",
+    "add-on"
+   ],
+   "one_liner": "Titan Group (AnaCap) acquisisce a Roma lo studio DMG & Partners: è la terza aggregazione del polo degli studi professionali."
+  },
+  {
+   "id": "0819aea690",
+   "title": "Altea Federation (Chequers Capital), vale sino a 14,2 mln euro l’acquisizione della palermitana Elmi",
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-equity/altea-federation-chequers-capital-vale-sino-a-142-mln-euro-lacquisizione-della-palermitana-elmi/",
+   "published": "2026-12-10T06:53:46+00:00",
+   "category": "LBO / PE Italia",
+   "tags": [
+    "Chequers",
+    "Altea Federation",
+    "add-on"
+   ],
+   "one_liner": "Altea Federation (Chequers Capital) rileva la palermitana Elmi, per un valore fino a 14,2 mln euro."
+  },
+  {
+   "id": "9b5812156c",
+   "title": "La toscana Healtion (Agreen Capital) compra la tedesca Byodo e alza l’asticella dei ricavi a 500 mln euro entro il 2031",
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-equity/la-toscana-healtion-agreen-capital-compra-la-tedesca-byodo-e-alza-lasticella-dei-ricavi-a-500-mln-euro-entro-il-2031/",
+   "published": "2026-12-10T06:52:12+00:00",
+   "category": "LBO / PE Italia",
+   "tags": [
+    "Agreen Capital",
+    "Healtion",
+    "add-on"
+   ],
+   "one_liner": "Healtion (Agreen Capital) compra la tedesca Byodo e porta a 500 mln euro l'obiettivo di ricavi al 2031."
+  },
+  {
+   "id": "b0d56e1042",
+   "title": "Opas Mps, Intesa alza il cash a 1,55 euro con il 90%",
+   "source": "Capitalist.it",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4xcjFGNnBHbS1xb24zbUpHWWtrbWRQdFJaaUpGbk9Gckd5dm80QXNRU1pJejRWdU5GeE1ydTJ4QVBwcmN0N1d4UWc3OWVpeG5NSGY5LTVWNlozcllRMjRQdkVrWjl5Z0hEMjRHekxnUUc3NGNSMWpNVQ?oc=5",
+   "published": "2026-12-09T10:48:57+00:00",
+   "category": "Piazza Affari / EGM",
+   "tags": [
+    "Intesa Sanpaolo",
+    "Mps",
+    "OPAS"
+   ],
+   "one_liner": "Intesa alza a 1,55 euro cash il prezzo dell'OPAS su Mps, condizionato al raggiungimento del 90%."
+  },
+  {
+   "id": "15f51ff031",
+   "title": "Webuild sale al 100% di Trevi con lo squeeze-out: da oggi il titolo esce da Piazza Affari",
+   "source": "Teleborsa",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWGNKVUNCTVN2LUdQMlkta000M3RnM01WWldZMHFycWh0QTM0Qk5iUEJ0Y0h3cGczTGhrUFo5b2RkNENVeUxld0sxQjduQ1dhaUxyWXgwdHhYWEdPaUhNZklzQjMxUWtUMElpQS1EekRHZGttN0NCSmlBcWFwM0VZNVFSZUJFWHVrandabWMxRTVyWDA4TmIwYnVET01NaHhpSjBjQVNDV3dHRUdwYm5qNHl2LVBmOGdQVUdGQUZWVWhfNnpRdG5DM0pnU2lpcFQwZmlOeUlGMnZFcW9r?oc=5",
+   "published": "2026-12-09T15:56:34+00:00",
+   "category": "Piazza Affari / EGM",
+   "tags": [
+    "Webuild",
+    "Trevi",
+    "delisting"
+   ],
+   "one_liner": "Webuild sale al 100% di Trevi con lo squeeze-out: il titolo esce da Piazza Affari."
+  },
+  {
+   "id": "eab0e51adf",
+   "title": "Fieldfisher e Tremonti Partners con Fondo Italiano d’Investimento per la maggioranza di ABG Systems",
+   "source": "Legalcommunity",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTNUUVR5c0ZoZDd2dGdCR2dVdlpGUkxrVC1tMEIwYjdkb082bGdVbG5vdVpzX2JoVzNuQ2VSRl9mQXhtNDRaa1NTMkN5eDhGcWZXSXRwNDRDZ3ViQU8zWWxYZ1Btem1XVTBJbHBhX2pSSmt5Q2JpVkQ1bFJ0Rm52Nmt5V1hLTndjT2JZa3lPU2pRRk1hYkZQbkRRSXVUaUlVekZmSGFfbVpsWktkT1JIdDN1djI0eHozMFV6QkFPeGxkS2c?oc=5",
+   "published": "2026-12-09T10:28:10+00:00",
+   "category": "LBO / PE Italia",
+   "tags": [
+    "Fondo Italiano d'Investimento",
+    "ABG Systems"
+   ],
+   "one_liner": "Fondo Italiano d'Investimento e Tremonti Partners acquisiscono la maggioranza di ABG Systems, assistiti da Fieldfisher."
+  },
+  {
+   "id": "374e46fc5b",
+   "title": "Armen entra nel capitale di Argos. Obiettivo più che raddoppiare gli asset in gestione, anche attraverso acquisizioni",
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-equity-breakfast/armen-entra-nel-capitale-di-argos-obiettivo-piu-che-raddoppiare-gli-asset-in-gestione-anche-attraverso-acquisizioni/",
+   "published": "2026-12-10T06:38:22+00:00",
+   "category": "Fondi PE",
+   "tags": [
+    "Armen",
+    "Argos",
+    "GP stake"
+   ],
+   "one_liner": "Armen entra nel capitale di Argos con l'obiettivo di più che raddoppiare gli asset in gestione, anche tramite acquisizioni."
+  },
+  {
+   "id": "93d1c96064",
+   "title": "Triton Partners Closes Smaller Mid-Cap Fund III At €1.35 Billion Hard Cap Above €1 Billion Target",
+   "source": "Pulse 2.0",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWXpGMDYyWDV1cklqdXZlOEFOUmpGYUoxUGRBdjRwbXBCSUtxOHUybjBSbGpuMzFUUkpvdGUydXJyM04xYkRad0hyS0ZOWlpORHlUVXVQTXJWcVJnR2E5QkFTOTZueW9HeFdyVjNVWllkYU12cHdfRTh0RHE2bjVPTGZmLXREa01ldFZLVXBwVEk1eWlfU1g4VXNEcDkwUlFuSVRCX3kwSUlfaDBRNTlSaHlNamZSVFlJ?oc=5",
+   "published": "2026-12-09T20:45:34+00:00",
+   "category": "Fondi PE",
+   "tags": [
+    "Triton",
+    "fundraising",
+    "mid-market"
+   ],
+   "one_liner": "Triton Partners chiude il Mid-Cap Fund III a 1,35 mld euro, hard cap e sopra l'obiettivo di 1 mld."
+  }
+ ],
+ "international": [
+  {
+   "id": "7f54fbaf3b",
+   "title": "GKN Aerospace owner Melrose open to $11 billion buyout by Advent, Bain consortium",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQT0ctREZqVk1rSVhlQ3pJMGpLVVJkLWZxcWl0ZkJMZkdQNEd1Vi05WkNBWGVydFVsRFFwWWo1VkNtRWd6NGphY0VfWkltOWZFMmd0b2VYblBKdC1xYk9WRkt5SWwtZGp6b1JYTzNKSWZKUFY2bG4weEJsWWMwaHdhWmh3RlBJZkt3SGdVQmNiSVE3SmVfMi15NUtvckpiak51dWZsTTF3VDZNQmxUWWNsdXRCb0o2NGRJM1hjRHhXd1pKRVIyZktsZUFZeENZOWlxNkJ3?oc=5",
+   "published": "2026-12-09T17:38:59+00:00",
+   "category": "LBO / PE Italia",
+   "tags": [
+    "Melrose",
+    "Advent",
+    "Bain",
+    "take-private"
+   ],
+   "one_liner": "Melrose (GKN Aerospace) è aperta a un'offerta da circa 11 mld di dollari del consorzio Advent-Bain: grande take-private sponsor-backed nell'aerospace."
+  },
+  {
+   "id": "c45e932413",
+   "title": "ADT Deal Funding Shifts to Junk Bonds as Investor Demand Falters",
+   "source": "Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV0dlNU5EWG5qWEJQZllMSVVEUXpwenFaSjZfRVVrS0xNdDZnVm9uSVRjbVNrcS0xWExaVUo3bkozalpYelFqWm91OVFkakd2Q000am80NWI0UUFXcUJxbEZ1ZldGSEhvc3Jlck01RmJQWkJBNE5nME9DZWJldC1iVGdJU1NVMVZqXy15ZDhIZmRZSXNYcUtUREYtQ2Y1ak1jRDFjRE5YdXBiWXktQ1N3TGdTSQ?oc=5",
+   "published": "2026-12-09T18:48:16+00:00",
+   "category": "LevFin & Private credit",
+   "tags": [
+    "ADT",
+    "high yield",
+    "LevFin"
+   ],
+   "one_liner": "Il finanziamento del deal ADT si sposta sui bond high yield perché la domanda degli investitori si indebolisce: segnale di cautela sul mercato LevFin."
+  },
+  {
+   "id": "031e7f198f",
+   "title": "Exclusive | Goldman Sachs Raises $2.3 Billion for Inaugural Credit Secondary Fund",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQS1VDT0RqYjJVZ0xCZ0RQNjE1TzZsM0dRS29oWnFMOEtVMU5oWVllc1pPNGF5NndYTjVaUWR2SHR0Y3F1eE1FeFMzYi1jbGFYdEpHRGJ6ZXRZSFdVREt0S0h3dEtmMmdSTHlFRUd2M0dmd2NSSGlUbzFvZUY1TkVxWFRtMzFWZW9vWWs3VVIyNTkwaGVQanZONjRPWWFWQ2xENTVyOUJXdlZkbXBlX0w1MXg3eXdtVFk?oc=5",
+   "published": "2026-12-09T12:00:00+00:00",
+   "category": "Fondi PE",
+   "tags": [
+    "Goldman Sachs",
+    "credit secondaries",
+    "fundraising"
+   ],
+   "one_liner": "Goldman Sachs raccoglie 2,3 mld di dollari per il suo primo fondo di credit secondaries: cresce il mercato secondario del credito privato."
+  },
+  {
+   "id": "b877328703",
+   "title": "Alceon suspends redemptions amid ‘genuine pressure’ in private credit",
+   "source": "AFR",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVXR6TnhYMTM1RGhsaDBxbDVMR3JwWFlMcnpmMjVUbkZXQkoyNHBEd29FYmU4cHpoSDZ3M0tTc1hERkVTQ0c1YzlrZXpYQzJQZFFyTkhFbnpFR3hBd1BxMnVrWDFUUmo0VXFRcFBHQ2JjaUdyVmszclo0MW11ZXRwX0JDamdXcHJCRHBnczRPVzVVTmlBdm5rLWdwUFk5eDFTVjNfeXJYVy1MQnZHR0piTjNQdTdwbEZBZG9saVBZTmc1UQ?oc=5",
+   "published": "2026-12-09T05:18:00+00:00",
+   "category": "LevFin & Private credit",
+   "tags": [
+    "Alceon",
+    "redemptions",
+    "private credit"
+   ],
+   "one_liner": "Alceon sospende i rimborsi per una 'pressione genuina' sul private credit: un altro campanello d'allarme sulla liquidità dei veicoli retail."
+  }
+ ],
+ "deals": [
+  {
+   "date": "2026-12-10",
+   "target": "Somacis Group (Castello (BC) Bidco)",
+   "buyer": null,
+   "seller": null,
+   "deal_type": "Dividend recap / refinancing",
+   "sector": "Circuiti stampati (PCB) ad alta complessità",
+   "country": "Italia",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": 4.5,
+   "debt_package": "Senior secured floating rate notes 1,03 mld euro, scadenza 30/11/2033, Euribor 3M (floor 0) + 350 pb, prezzo alla pari; rating B2/B; revolving super senior da 115 a max 135 mln; rifinanzia 760 mln di bond 2031 e finanzia distribuzione di 260 mln",
+   "banks_advisors": "Morgan Stanley, Bank of America, Crédit Agricole CIB (physical bookrunner); ING, Mediobanca, Nomura, UBS (joint bookrunner); legali: Paul Weiss, Ropes & Gray (Bain), Milbank (banche)",
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-debt/somacis-bain-capital-chequers-colloca-un-maxi-bond-da-103-mld-euro-bain-capital-chequers-e-coinvestitori-si-preparano-a-incassare-extra-dividendo-di-260-mln/",
+   "title": "Somacis (Bain Capital-Chequers) colloca un maxi bond da 1,03 mld euro. Bain Capital, Chequers e coinvestitori si preparano a incassare extra-dividendo di 260 mln"
+  },
+  {
+   "date": "2026-12-09",
+   "target": "Avio",
+   "buyer": "ICEYE (tramite Iris 2)",
+   "seller": null,
+   "deal_type": "OPA totalitaria / delisting",
+   "sector": "Propulsione spaziale",
+   "country": "Italia",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-equity/avio-iceye-deposita-in-consob-il-documento-dellopa-da-205-mld-euro-intanto-spuntano-ipotesi-di-cordate-italiane-con-xenon-e-investindustrial/",
+   "title": "Avio, ICEYE deposita in Consob il documento dell’opa da 2,05 mld euro. Intanto spuntano ipotesi di cordate italiane con Xenon e Investindustrial"
+  },
+  {
+   "date": "2026-12-09",
+   "target": "Coligroup (Colimatic) e Saccardo Arturo Figli",
+   "buyer": "Investindustrial (Lower Mid-Market IV)",
+   "seller": "Famiglie fondatrici (reinvestono)",
+   "deal_type": "Acquisizione / platform",
+   "sector": "Macchine per packaging alimentare e medtech",
+   "country": "Italia",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": "Banca Akros (advisor finanziario di Investindustrial)",
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-equity/investindustrial-acquisisce-colimatic-e-saccardo-via-a-un-polo-italiano-delle-macchine-per-packaging-alimentare-e-med-tech/",
+   "title": "Investindustrial acquisisce Colimatic e Saccardo. Via a un polo italiano delle macchine per packaging alimentare e med-tech"
+  },
+  {
+   "date": "2026-12-09",
+   "target": "Navatta Group",
+   "buyer": "KKR (tramite Fortifi)",
+   "seller": "Famiglia Navatta",
+   "deal_type": "LBO",
+   "sector": "Food packaging",
+   "country": "Italia",
+   "ev_eur_m": 42.3,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-equity/kkr-attraverso-fortifi-compra-la-parmense-navatta-group-per-423-mln-euro-alla-famiglia-navatta-381-mln/",
+   "title": "KKR, attraverso Fortifi, compra la parmense Navatta Group per 42,3 mln euro. Alla famiglia Navatta 38,1 mln"
+  },
+  {
+   "date": "2026-12-10",
+   "target": "DMG & Partners",
+   "buyer": "Titan Group (AnaCap)",
+   "seller": null,
+   "deal_type": "Add-on",
+   "sector": "Studi professionali",
+   "country": "Italia",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-equity/titan-group-anacap-sbarca-a-roma-con-lacquisizione-di-dmg-partners-terza-aggregazione-per-il-polo-degli-studi-professionali/",
+   "title": "Titan Group (AnaCap) sbarca a Roma con l’acquisizione di DMG & Partners. Terza aggregazione per il polo degli studi professionali"
+  },
+  {
+   "date": "2026-12-10",
+   "target": "Elmi",
+   "buyer": "Altea Federation (Chequers Capital)",
+   "seller": null,
+   "deal_type": "Add-on",
+   "sector": null,
+   "country": "Italia",
+   "ev_eur_m": 14.2,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-equity/altea-federation-chequers-capital-vale-sino-a-142-mln-euro-lacquisizione-della-palermitana-elmi/",
+   "title": "Altea Federation (Chequers Capital), vale sino a 14,2 mln euro l’acquisizione della palermitana Elmi"
+  },
+  {
+   "date": "2026-12-10",
+   "target": "Byodo",
+   "buyer": "Healtion (Agreen Capital)",
+   "seller": null,
+   "deal_type": "Add-on",
+   "sector": null,
+   "country": "Germania",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-equity/la-toscana-healtion-agreen-capital-compra-la-tedesca-byodo-e-alza-lasticella-dei-ricavi-a-500-mln-euro-entro-il-2031/",
+   "title": "La toscana Healtion (Agreen Capital) compra la tedesca Byodo e alza l’asticella dei ricavi a 500 mln euro entro il 2031"
+  },
+  {
+   "date": "2026-12-10",
+   "target": "Argos",
+   "buyer": "Armen",
+   "seller": null,
+   "deal_type": "Minoranza",
+   "sector": "Asset management",
+   "country": null,
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-equity-breakfast/armen-entra-nel-capitale-di-argos-obiettivo-piu-che-raddoppiare-gli-asset-in-gestione-anche-attraverso-acquisizioni/",
+   "title": "Armen entra nel capitale di Argos. Obiettivo più che raddoppiare gli asset in gestione, anche attraverso acquisizioni"
+  },
+  {
+   "date": "2026-12-09",
+   "target": "Mps",
+   "buyer": "Intesa Sanpaolo",
+   "seller": null,
+   "deal_type": "OPA / Delisting",
+   "sector": "Banche",
+   "country": "Italia",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "Capitalist.it",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4xcjFGNnBHbS1xb24zbUpHWWtrbWRQdFJaaUpGbk9Gckd5dm80QXNRU1pJejRWdU5GeE1ydTJ4QVBwcmN0N1d4UWc3OWVpeG5NSGY5LTVWNlozcllRMjRQdkVrWjl5Z0hEMjRHekxnUUc3NGNSMWpNVQ?oc=5",
+   "title": "Opas Mps, Intesa alza il cash a 1,55 euro con il 90%"
+  },
+  {
+   "date": "2026-12-09",
+   "target": "Trevi",
+   "buyer": "Webuild",
+   "seller": null,
+   "deal_type": "OPA / Delisting",
+   "sector": "Costruzioni / fondazioni",
+   "country": "Italia",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "Teleborsa",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWGNKVUNCTVN2LUdQMlkta000M3RnM01WWldZMHFycWh0QTM0Qk5iUEJ0Y0h3cGczTGhrUFo5b2RkNENVeUxld0sxQjduQ1dhaUxyWXgwdHhYWEdPaUhNZklzQjMxUWtUMElpQS1EekRHZGttN0NCSmlBcWFwM0VZNVFSZUJFWHVrandabWMxRTVyWDA4TmIwYnVET01NaHhpSjBjQVNDV3dHRUdwYm5qNHl2LVBmOGdQVUdGQUZWVWhfNnpRdG5DM0pnU2lpcFQwZmlOeUlGMnZFcW9r?oc=5",
+   "title": "Webuild sale al 100% di Trevi con lo squeeze-out: da oggi il titolo esce da Piazza Affari"
+  },
+  {
+   "date": "2026-12-09",
+   "target": "ABG Systems",
+   "buyer": "Fondo Italiano d'Investimento, Tremonti Partners",
+   "seller": null,
+   "deal_type": "LBO",
+   "sector": null,
+   "country": "Italia",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": "Fieldfisher",
+   "source": "Legalcommunity",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTTNUUVR5c0ZoZDd2dGdCR2dVdlpGUkxrVC1tMEIwYjdkb082bGdVbG5vdVpzX2JoVzNuQ2VSRl9mQXhtNDRaa1NTMkN5eDhGcWZXSXRwNDRDZ3ViQU8zWWxYZ1Btem1XVTBJbHBhX2pSSmt5Q2JpVkQ1bFJ0Rm52Nmt5V1hLTndjT2JZa3lPU2pRRk1hYkZQbkRRSXVUaUlVekZmSGFfbVpsWktkT1JIdDN1djI0eHozMFV6QkFPeGxkS2c?oc=5",
+   "title": "Fieldfisher e Tremonti Partners con Fondo Italiano d’Investimento per la maggioranza di ABG Systems"
+  },
+  {
+   "date": "2026-12-09",
+   "target": "Caliqua",
+   "buyer": "Mago Equity",
+   "seller": null,
+   "deal_type": "M&A",
+   "sector": "Climatizzazione ospedaliera",
+   "country": "Italia",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "Demócrata",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNLUM0bXVaMkNsZEJlUlhjeG5POW56ZlJDUk1vRFpmLUtQaEJsOGFQSlNYRXExV3IzLVJOY1RSblcxV3E5ZUtMUU5ta0JTVGJfRDNXVHdBOU9wUGF6WndZMVEyWWVWM0dub20tMjh1VXhfTWhCb3VnX1p5RnFZdW90ZzVWYUNlVDRZanFDeTNZYmg4NmlUU2RUbC0xYUd5blVlZzl3QlVnQU1qcjVtU1JXT0ZoNjVWVDlhMEJFOV80OUMxeXhEU1Fj0gHMAUFVX3lxTFBWb2tNQkVsMU15OUJEc1lzeGhyQmMzaElDa3lNSWVlZkNWbzdCSFJDaTEybXN4NWJKU1Q0YU5vekJDY1RZNmd1ejdpb3QwZGhqWDB3Mi1yZEtVWnpBRGQ4X2RHR185UjdUaG5LaHpabEI4ZDhIRnhkVnBobzlqZVJacTBTNGM1U2V1R1EtRmt6aWs1WlpzMDJCYmVRemUycUVVeE9hS1EtdnNQcDhSR2ZOcUdaX01aenhqWWNUWWNsMmprWFIxM1phcWRGSg?oc=5",
+   "title": "Mago Equity acquista Caliqua e rafforza la sua scommessa sulla climatizzazione ospedaliera"
+  },
+  {
+   "date": "2026-12-09",
+   "target": "Melrose (GKN Aerospace)",
+   "buyer": "Advent, Bain Capital (consorzio)",
+   "seller": null,
+   "deal_type": "LBO",
+   "sector": "Aerospazio",
+   "country": "Regno Unito",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQT0ctREZqVk1rSVhlQ3pJMGpLVVJkLWZxcWl0ZkJMZkdQNEd1Vi05WkNBWGVydFVsRFFwWWo1VkNtRWd6NGphY0VfWkltOWZFMmd0b2VYblBKdC1xYk9WRkt5SWwtZGp6b1JYTzNKSWZKUFY2bG4weEJsWWMwaHdhWmh3RlBJZkt3SGdVQmNiSVE3SmVfMi15NUtvckpiak51dWZsTTF3VDZNQmxUWWNsdXRCb0o2NGRJM1hjRHhXd1pKRVIyZktsZUFZeENZOWlxNkJ3?oc=5",
+   "title": "GKN Aerospace owner Melrose open to $11 billion buyout by Advent, Bain consortium"
+  },
+  {
+   "date": "2026-12-09",
+   "target": "Triton Mid-Cap Fund III",
+   "buyer": null,
+   "seller": null,
+   "deal_type": "Fundraising",
+   "sector": "Private equity mid-cap",
+   "country": "Europa",
+   "ev_eur_m": 1350.0,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "Pulse 2.0",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWXpGMDYyWDV1cklqdXZlOEFOUmpGYUoxUGRBdjRwbXBCSUtxOHUybjBSbGpuMzFUUkpvdGUydXJyM04xYkRad0hyS0ZOWlpORHlUVXVQTXJWcVJnR2E5QkFTOTZueW9HeFdyVjNVWllkYU12cHdfRTh0RHE2bjVPTGZmLXREa01ldFZLVXBwVEk1eWlfU1g4VXNEcDkwUlFuSVRCX3kwSUlfaDBRNTlSaHlNamZSVFlJ?oc=5",
+   "title": "Triton Partners Closes Smaller Mid-Cap Fund III At €1.35 Billion Hard Cap Above €1 Billion Target"
+  },
+  {
+   "date": "2026-12-09",
+   "target": "Goldman Sachs Credit Secondary Fund",
+   "buyer": null,
+   "seller": null,
+   "deal_type": "Fundraising",
+   "sector": "Credit secondaries",
+   "country": "USA",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQS1VDT0RqYjJVZ0xCZ0RQNjE1TzZsM0dRS29oWnFMOEtVMU5oWVllc1pPNGF5NndYTjVaUWR2SHR0Y3F1eE1FeFMzYi1jbGFYdEpHRGJ6ZXRZSFdVREt0S0h3dEtmMmdSTHlFRUd2M0dmd2NSSGlUbzFvZUY1TkVxWFRtMzFWZW9vWWs3VVIyNTkwaGVQanZONjRPWWFWQ2xENTVyOUJXdlZkbXBlX0w1MXg3eXdtVFk?oc=5",
+   "title": "Exclusive | Goldman Sachs Raises $2.3 Billion for Inaugural Credit Secondary Fund"
+  },
+  {
+   "date": "2026-12-09",
+   "target": "Crown Impact II (LGT Capital Partners)",
+   "buyer": null,
+   "seller": null,
+   "deal_type": "Fundraising",
+   "sector": "Impact private equity",
+   "country": null,
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "Pulse 2.0",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQS3ZlMno5ZnlLeTNod200Ty1kVEJIeTljUXRWSV90cU90dWF6Yk1fWFBqQm1DMXJrVjBVT2FIeDR6S1VTLWowbXlDeU95aUpmUUNrMXdoelpVdVhmN1JwLXNyNVJaMXJ4Nl9Bd0NyNUVYQWljUEp4Zzc1eXlOX0lsWlcxX3A0bWF4U0JqTFMzdi1LZzZRQzVVaUo1U1VxZVFDQzJURmx6ZGtBbzJlOUE?oc=5",
+   "title": "LGT Capital Partners Raises More Than $600 Million For Crown Impact II Private Equity Fund"
+  },
+  {
+   "date": "2026-12-09",
+   "target": "Pantheon infrastructure secondaries fund",
+   "buyer": null,
+   "seller": null,
+   "deal_type": "Fundraising",
+   "sector": "Infrastructure secondaries",
+   "country": null,
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "Infrastructure Investor",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNS05tUk04d1Z0dnlIVWZ5aFhlTF9vY2cydU91S3JWSjRIQlp1Y0dwXzNSdVIzRThmS2paV1NqMlFYRFYzT0xOb29BNzVUcklKMzV4YmZKY28wclZ4OFRrelRWMGNpQ1NrRXJkMTduQURYUmg3MmdPdXFJUk40a295NEJZcHFWakpoQmFmZkRiYVpBM0FhdEk4S21nNV9XcENTVFdXajRkaTI1QkFaY2VubG02VUdBNWZkejFkNU16bGp0VzA?oc=5",
+   "title": "‘Early DPI a big factor in a starved market’ as Pantheon amasses $10.1bn for secondaries"
+  }
+ ],
+ "date": "2026-12-10"
+}
