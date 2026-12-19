@@ -1,0 +1,516 @@
+{
+ "headline": "Irca-CVC a parte, la giornata è dominata da buyout italiani con debito (Phenna/Oakley, Rina/Permira), dall'OPA su Inwit e da BCE e BoJ che alzano i tassi.",
+ "top": [
+  {
+   "id": "3de8913998",
+   "title": "INWIT verso il delisting. Ardian, Crédit Agricole, KKR e GIP preparano opa da 1,83 mld euro",
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-equity/inwit-verso-il-delisting-ardian-credit-agricole-kkr-e-gip-preparano-opa-da-183-mld-euro/",
+   "published": "2026-12-18T06:58:51+00:00",
+   "category": "Piazza Affari / EGM",
+   "tags": [
+    "Inwit",
+    "OPA",
+    "delisting",
+    "Ardian",
+    "KKR",
+    "GIP"
+   ],
+   "summary": "Ardian e Crédit Agricole Assurances (tramite Daphne 3) e Vantage Towers/CTHC (Vodafone, KKR, GIP) hanno firmato il 15 dicembre un accordo vincolante per conferire il 72,09% di INWIT in Ischia HoldCo, che lancerà un'opa obbligatoria totalitaria sul 27,74% residuo a 7,30 euro per azione cum dividend. L'esborso massimo è di 1,83 mld euro, per una valutazione del capitale di circa 6,6 mld. Il prezzo è inferiore del 5,1% rispetto alla chiusura del 15 dicembre (7,69 euro) e superiore del 4,6% rispetto al 9 ottobre, ultima seduta prima delle indiscrezioni; il 17 dicembre il titolo ha chiuso a 7,665 euro.",
+   "why_it_matters": "È un take-private di infrastrutture digitali con equity puro: l'offerta è finanziata con apporti di capitale proprio, esclusa Vodafone, e secondo gli investitori non aumenterà l'indebitamento netto di INWIT, con l'obiettivo di preservare i rating. Per un banker LevFin il tema è il mercato che quota sopra l'offerta (rischio di adesioni basse) e il ruolo del finanziamento: Kirkland & Ellis e Ashurst Perkins Coie seguono i lati legali del financing, mentre Intesa (IMI CIB) e Crédit Agricole CIB assistono Daphne 3. Il closing dipende da antitrust, golden power e FSR entro il 15 settembre 2027, e dalla conferma dei rating.",
+   "for_you": "Case study da portare a un colloquio: take-private di una tower company con infrastructure fund, sconto dell'opa rispetto al prezzo di mercato e vincolo di rating neutrality sul debito. Da seguire anche la disputa sui MSA con TIM e Fastweb, che incide sulla qualità dei flussi di cassa a servizio del debito.",
+   "verified": true,
+   "exploratory": false,
+   "original_url": null
+  },
+  {
+   "id": "ee31538b39",
+   "title": "Phenna Group (Oakley Capital) compra il 75% della toscana Elettra, che ha un ebitda margin del 58%. Intanto si assicura altri 240 mln euro di finanziamenti",
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-equity/phenna-group-oakley-capital-compra-il-75-della-toscana-elettra-che-ha-un-ebitda-margin-del-58-intanto-si-assicura-altri-240-mln-euro-di-finanziamenti/",
+   "published": "2026-12-18T06:53:09+00:00",
+   "category": "LBO / PE Italia",
+   "tags": [
+    "Phenna",
+    "Oakley Capital",
+    "add-on",
+    "finanziamenti"
+   ],
+   "summary": "Phenna Group, gruppo britannico di testing, ispezione e certificazione controllato da Oakley Capital (Fund V), ha rilevato il 75% di Elettra, laboratorio di Calenzano (Firenze); il fondatore Lorenzo Spinelli resta con il 25%. Il prezzo non è stato comunicato. Elettra ha chiuso il 2025 con ricavi di 1,91 mln euro (+3,6%), ebitda di 1,1 mln (margine 58%) e cassa netta di 1,01 mln. Il 10 dicembre Phenna ha annunciato altri 240 mln euro tramite incremento del term loan B esistente, con ordini oltre 700 mln, di cui oltre 200 mln da nuovi finanziatori.",
+   "why_it_matters": "È il tipico buy-and-build sponsor-backed finanziato con add-on di TLB: dopo l'incremento da 175 mln di maggio, il nuovo tap da 240 mln (Goldman Sachs e Morgan Stanley joint physical bookrunner) mostra che il mercato continua ad assorbire il debito per M&A seriale. Il target è molto piccolo rispetto al debito raccolto, quindi il valore sta nel consolidamento di nicchie TICC in Italia.",
+   "for_you": "Phenna è un esempio concreto di strategia buy-and-build con incrementali di TLB: utile per imparare come si strutturano le acquisition facilities e i tap, e per seguire il settore TICC in Italia (Sfera, IPI, AC&E, ITS Controlli, Studio Santi).",
+   "verified": true,
+   "exploratory": false,
+   "original_url": null
+  },
+  {
+   "id": "e3ff41d78d",
+   "title": "Be Closer (QuattroR e Gruppo SAE) compra Advice Group, che ha un ebitda margin del 28,6%. Exit per Metrika Tech e il club deal Aegida",
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-equity/be-closer-quattror-e-gruppo-sae-compra-advice-group-che-ha-un-ebitda-margin-del-286-exit-per-metrika-tech-e-il-club-deal-aegida/",
+   "published": "2026-12-18T06:52:48+00:00",
+   "category": "LBO / PE Italia",
+   "tags": [
+    "Be Closer",
+    "Advice Group",
+    "QuattroR",
+    "exit"
+   ],
+   "summary": "Be Closer (gruppo della comunicazione sostenuto da QuattroR e Gruppo SAE) acquisisce la torinese Advice Group, martech specializzata in loyalty. Escono il fondo Metrika Tech e il club deal Aegida, entrati nel 2021 rilevando il 43% da HAT; il fondatore Fulvio Furbatto reinveste integralmente in Be Closer. I termini economici non sono stati comunicati. Advice ha chiuso il 2025 con ricavi di 11,18 mln euro, ebitda di 3,19 mln (margine 28,6%) e indebitamento finanziario netto di 3,87 mln.",
+   "why_it_matters": "È un'exit di PE verso un aggregatore a sua volta sponsor-backed (QuattroR Mid Cap, con un aumento di capitale da 20 mln nel luglio 2025): conferma il consolidamento mid-market con reinvestimento del fondatore. Clearwater ha agito come debt advisor di Be Closer, segno di una componente di finanziamento, ma i dettagli non sono noti. Be Closer prevede per il 2026 pro forma ricavi per circa 138 mln e ebitda oltre 16,7 mln.",
+   "for_you": "Esempio di secondary/exit verso un buy-and-build con rollover del fondatore: utile per ragionare su come reinvestimento e target di ebitda pro forma incidano sul dimensionamento del debito, senza che qui i termini del finanziamento siano noti.",
+   "verified": true,
+   "exploratory": false,
+   "original_url": null
+  }
+ ],
+ "market_pill": {
+  "what_is_happening": "BCE e BoJ hanno alzato i tassi e le banche centrali entrano nel 2027 con ritmi di rialzo diversi. Le Borse europee salgono dopo la decisione BCE, mentre lo yen si rafforza brevemente dopo la mossa BoJ. L'oro è in calo settimanale per le attese di rialzi Fed.",
+  "for_you": "Il rialzo BoJ è coerente con la tesi sul Giappone, ma può rafforzare lo yen e muovere il comparto. L'oro in flessione per i tassi Fed mette alla prova la piccola quota in portafoglio senza cambiare l'orizzonte lungo.",
+  "watch": "Nessuna azione: proseguire il PAC. Monitorare la traiettoria dei tassi Fed e BoJ per il 2027 e l'effetto di tassi più alti sul debito del software e sul private credit.",
+  "sources": [
+   {
+    "title": "Charting the Global Economy: ECB, BOJ Raise Interest Rate",
+    "source": "Bloomberg",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdWEwMjRFNjFVUlVVWjNoZGxrVndiX2Q0YjJwZUFfVDN2QzNZbjJ1RzFDeXRGcUdROXVEbC05TUI2NkxidDN0SzhsUHdiN0hVRy1QRVNoNERSOFA0VTJTMlFLSXJUUmhBNUM4YUxFSnAtTWNvdzFiandCVGxJckFYYzZwaEhfRkdZT083cHducHlFUEJlcFV3Y1p1amFnQVJSZXNNaW1ZQjhYd0EwSVBWZU5TcFlvdw?oc=5"
+   },
+   {
+    "title": "European shares rise as markets digest ECB interest rate rise",
+    "source": "The Irish Times",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYlU0dWRfUXpkLU1WZU1jYmVBRTFoUERCM000MXRKUUtZM2JxV3E4S3UwRzk4UGIzdXpsWmZMZmNiYTJLUHNjc3czSEFxd1hNT0hWbDJpaHdjQXF2M1RneG40NUNkWmJTeUF3blJnRExQNWw1U2hkN1owcmRBVFdOd05hWGRGbldxRWxUVmFKaXgxTVhVLS11N3hoTm5HcmJ3WmE4S292ckJzc3Vt?oc=5"
+   },
+   {
+    "title": "Global central banks enter 2027 at different hike speeds",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUmZVdGhyQU9rUE94RkZRdjRaUGQ4MjRwSFlfcmVOMU82S24wVHdOTGRIbXc2YzY5T2gyRGhxd0JhejBaakJYUWE4elRaM2NoNzltUjhadXBIdnNrVDQ0NVFHenpBbkk0alZCMXRvUm9iUlpXcXlfOEtzRWIway1jLXAxbktsaUdQNlN1eF9vNW55T045X0tob1RlbTlDcXhNSGprVjUteEFpTTFCM0g4TllHM1dydw?oc=5"
+   },
+   {
+    "title": "Stock indexes up more than 1%; yen briefly strengthens after BoJ hike",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSW1rQW01YVFydjN3WE9fZHBiNGhCSE5qbXRLbDEtU0trYjFNU0pFM2xmSWY2U2xPQ1Iwd2N0Uk5qNWdnaHdkNzlXcmxuU2JTYUpuM1JsdklEbC1UcUVwUWhocGp4Nmc5am1uUG1vbVhvQW5ER0x0UWRIbmw0ZENqNzI4RQ?oc=5"
+   }
+  ],
+  "stock_ideas": [
+   {
+    "name": "Inwit",
+    "ticker": "INW",
+    "direction": "Da monitorare",
+    "rationale": "L'OPA dei grandi soci (Ardian, Crédit Agricole, KKR, GIP) mira al delisting, ma Milano Finanza segnala che il mercato non si scalda. Il catalizzatore è la definizione dei termini.",
+    "risk": "Termini poco generosi o condizioni che rendono l'offerta non appetibile smentirebbero lo spunto.",
+    "url": "https://bebeez.it/private-equity/inwit-verso-il-delisting-ardian-credit-agricole-kkr-e-gip-preparano-opa-da-183-mld-euro/",
+    "source": "BeBeez"
+   }
+  ]
+ },
+ "briefs": [
+  {
+   "id": "68d6462b0e",
+   "title": "Ardian in esclusiva per rilevare la maggioranza della piattaforma alberghiera di CHC Holding (Ciapparelli), valutata oltre 300 mln euro, secondo Green Street News",
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-equity/ardian-in-esclusiva-per-rilevare-la-maggioranza-della-piattaforma-alberghiera-di-chc-holding-ciapparelli-valutata-oltre-300-mln-euro-secondo-green-street-news/",
+   "published": "2026-12-18T06:55:37+00:00",
+   "category": "LBO / PE Italia",
+   "tags": [
+    "Ardian",
+    "hotel",
+    "esclusiva"
+   ],
+   "one_liner": "Ardian in esclusiva per rilevare la maggioranza della piattaforma alberghiera di CHC Holding (Ciapparelli), valutata oltre 300 mln euro, secondo Green Street News."
+  },
+  {
+   "id": "82af9554a5",
+   "title": "L'investitore in permanent capital Novaterra rileva la maggioranza dei sensori della milanese Tecnosoft",
+   "source": "BeBeez",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPS3o0dkh5cUUyVFpld2M0NG51bkswMnlxb1dyaWtOYUdnamVGdmNQdTJEUjZJNzdZUXpDNXA1Z05DMVR0REVJY0dXalNydlFueHpRT0t1aXpFRzRRTmRadDZ3d1dLUGF5WU1zYlprSVRKMjJnWWJ0MTVBRkNuTGE2NDhSZEJabElXN1EzaE9aSkFTVnlWTDFuWEs3QUZJSEFYYXNpOENac2JHUEFwUHA0NXJpbllmTGJDTFRjS3pRWUs2VGtER0ZwdmlheTFTWVdTdmc?oc=5",
+   "published": "2026-12-18T06:50:09+00:00",
+   "category": "LBO / PE Italia",
+   "tags": [
+    "Novaterra",
+    "Tecnosoft"
+   ],
+   "one_liner": "Novaterra, investitore in permanent capital, rileva la maggioranza di Tecnosoft, produttore milanese di sensori."
+  },
+  {
+   "id": "4b8499cb9f",
+   "title": "Gli studi al fianco di IGI Private Equity e BNP Paribas BNL Equity Investments nell’acquisizione di Sogeco",
+   "source": "Legalcommunity",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxON1ZxdW1IUTg2T0Y5N0xEaFJUeGdjd3ctMG9RZEZyX3UyaWVLRlYyNzRBc2huWEc2RWJwNTRxWWtTeUQzN3pSSXRNdlNGWE9KNzRkRUtjNS0yNmtGanlIWkxUX3RBeTZtdTdiVThMWHg5UGlpR0pFc1pxc0Y3UEc1Rld4QXJQSFkyTmk4MGhmNWhWdjJpUnFtaWpBdUhUR3YxUzlWVTUwUVB2aC11UFVpdllQLXdoNDZHaVZKb19kV3hackVqTXdweFNmMVU?oc=5",
+   "published": "2026-12-18T15:28:18+00:00",
+   "category": "LBO / PE Italia",
+   "tags": [
+    "IGI PE",
+    "Sogeco",
+    "BNL Equity"
+   ],
+   "one_liner": "IGI Private Equity e BNP Paribas BNL Equity Investments acquisiscono Sogeco: gli studi legali coinvolti nell'operazione."
+  },
+  {
+   "id": "d9f564e0ec",
+   "title": "Integritam esce dalla salentina Deghi. In sei anni i ricavi dello specialista dell'arredamento online sono passati da 35 a oltre 240 mln euro",
+   "source": "BeBeez",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQN1Vtd0RlT09tM3U0VDFwV09CMzVwYnZ3LUpQUE5oRmZycEJ0WHNieTh6QUE3WnprcURtYkpnTjhtS21IVG9ybkoyam13M2x2RmJ0RVBVTnpTRjRWdGpJSzV3dk1fUnpEQ1p3cjQ4Qi02ajVSXzFweGlkQUQ5QzlpUGU1dkpzOXdQTi1VS0N6SXBVenBpcnpnbE82QXFRbmFPY1JyeGNZSzM4RUsySW93MWxFWFgwVkRpME9sTmlBbGo0V3dTaFkzQVNYaXE4UlpWUWw5Nk1rMVBUMXd3d3BXOGx3aW5JMGdYTUJCTk1FV0RPeEdIY1BuM3RkOFU5ODVvSkpvVzlsQQ?oc=5",
+   "published": "2026-12-18T06:49:22+00:00",
+   "category": "LBO / PE Italia",
+   "tags": [
+    "Integritam",
+    "Deghi",
+    "exit"
+   ],
+   "one_liner": "Integritam esce da Deghi: in sei anni i ricavi dello specialista dell'arredamento online sono passati da 35 a oltre 240 milioni di euro."
+  },
+  {
+   "id": "88f7e166f1",
+   "title": "Hawksford (STAR Capital Partnership) compra il business italiano delle cartolarizzazioni di Wilmington Trust. Ma resta da chiarire il perimetro del deal",
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-debt/hawksford-star-capital-partnership-compra-il-business-italiano-delle-cartolarizzazioni-di-wilmington-trust-ma-resta-da-chiarire-il-perimetro-del-deal/",
+   "published": "2026-12-18T13:37:31+00:00",
+   "category": "M&A Italia",
+   "tags": [
+    "Hawksford",
+    "Wilmington Trust",
+    "cartolarizzazioni"
+   ],
+   "one_liner": "Hawksford (STAR Capital Partnership) compra il business italiano delle cartolarizzazioni di Wilmington Trust, ma il perimetro del deal resta da chiarire."
+  },
+  {
+   "id": "826fec2a85",
+   "title": "The Italian Sea Group, slitta la cessione a SRI Global. Firma attesa il 23 dicembre, ancora in sospeso stipendi e tredicesime",
+   "source": "BeBeez",
+   "url": "https://bebeez.it/crisi-rilanci/the-italian-sea-group-slitta-la-cessione-a-sri-global-firma-attesa-il-23-dicembre-ancora-in-sospeso-stipendi-e-tredicesime/",
+   "published": "2026-12-18T06:54:24+00:00",
+   "category": "M&A Italia",
+   "tags": [
+    "Italian Sea Group",
+    "SRI Global"
+   ],
+   "one_liner": "The Italian Sea Group: slitta la cessione a SRI Global, firma attesa il 23 dicembre con stipendi e tredicesime ancora in sospeso."
+  },
+  {
+   "id": "9b83b8e149",
+   "title": "Igd sale al 100% di Fondo Juice e riceve un’offerta da 109 milioni per quattro centri commerciali",
+   "source": "Il Sole 24 ORE",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNc25hbVI0TXQwRVBYUVZKZTg1cXE4UmF5ZlM4anN6T1VXUXNwV0Uwb1FiVXQzbk1pVG1VOHFUYzhudElOQTFyU2czMjg4X2xOZ21RVWhRbzRaeTRXUHVwUjdiY1RBLVpTaFdSRjBHc2VyZjN2T2I0UXJKMy1KdGpCUzVoS21KMFYtVEplektSWi11OHoyQWp0c0lQRUNlLTRmYlBZaVozSXltS1BndHBHcUd0bzllWUFJbmpYb2xXX3RDYVdGdXFXSkNha3Q?oc=5",
+   "published": "2026-12-18T07:12:21+00:00",
+   "category": "Piazza Affari / EGM",
+   "tags": [
+    "Igd",
+    "Fondo Juice",
+    "real estate"
+   ],
+   "one_liner": "Igd sale al 100% di Fondo Juice e riceve un'offerta da 109 milioni per quattro centri commerciali."
+  },
+  {
+   "id": "6f2945b4ad",
+   "title": "Nextalia, ecco chi c’è nel team merchant bank di Francesco Canzonieri",
+   "source": "Milano Finanza",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSDhEUi1iNVRZV01VLU45c3pxOWRhUVRzdGNaaGc3ekJvVzllOWpQaTgxUUJoMGpkSWd1cjFaYU5yYUNXRmlUMDZWUzE3dUZlZ2lwbWRlR2VUZjFfaUF4T3VRMzNhSC15bmVqdlFrcXlxSTJMMm1paERkZVkzMUNDYld5NnlyNGpoaU1BZTFqUHBVZWdKanFnUUd3dXN5eGxjd1YtLW9IbXphdkw5Y3hMTQ?oc=5",
+   "published": "2026-12-18T03:00:00+00:00",
+   "category": "Fondi PE",
+   "tags": [
+    "Nextalia",
+    "team",
+    "merchant bank"
+   ],
+   "one_liner": "Nextalia, ecco chi c'è nel team merchant bank guidato da Francesco Canzonieri."
+  }
+ ],
+ "international": [
+  {
+   "id": "fe9b554de9",
+   "title": "Private equity investor Hg explores selling software businesses",
+   "source": "Financial Times",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcUFQSFVQek1TblhtS1lwYTVzdU4zcGdOdEJXLWhKM1k5ejAzV2NwVFJ4bExDbFhmLWVURzRaODlkQUZiOVNuTGpvdktPSkR5RnhjOVhtUE9vSEt6em5oa3gyWlI3OHY5VTRlOW5zWm4tR25ieFNDX2RKVmppcFV2czRaR24?oc=5",
+   "published": "2026-12-18T05:02:20+00:00",
+   "category": "LBO / PE Italia",
+   "tags": [
+    "Hg",
+    "software",
+    "exit"
+   ],
+   "one_liner": "Il private equity Hg valuta la vendita di alcune delle sue società software, segnale sul fronte delle exit nel software."
+  },
+  {
+   "id": "17c3f4ed23",
+   "title": "SaaSpocalypse Risk Returns as Huge Debt Wall Meets Higher Rates",
+   "source": "Bloomberg",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSGFIb3dGZEFxVWFKdzQtWm10Z3V4MU1GRTZ3YUI1b3FMS05ISVFoSTFZdnlqZlQ0bkphVmtHNkxjUFlQSmRfMm9iRTFGcXV2dklzOGhXTFBKOFY4ZEEwalhkbHp5ODJoQWR5TVZxZU1YNHp3ckp3U1JiY2NRNFNIOHV4TkZfb29RNGZEb1RlZHhGbWNTT3V2V25vRDNMQ2NRRk5TWG9wMTVEOW02c0FlMjAwTno?oc=5",
+   "published": "2026-12-18T10:00:00+00:00",
+   "category": "LevFin & Private credit",
+   "tags": [
+    "software",
+    "debito",
+    "tassi"
+   ],
+   "one_liner": "Torna il rischio 'SaaSpocalypse': il grande muro di debito del software si scontra con tassi più alti."
+  },
+  {
+   "id": "5e1f6d6542",
+   "title": "Security group Verisure in talks with CVC over takeover approach",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcF9MLTZRUThHclViNjJHeHNBTnczdjBleFhBRnNueElyUjJOa2JjdVcybml4aFpPcEE3NW9fVVFuX3NyUmR3Q2RxXzV1cmM3T0QzaUgxMzQ2a01EZktDTlBFc1pVXzluMTZLbTNkOWF0VHBXVDkzSVNUcE52RmthQm5FV1ZPRXYxRDNoX20tR0VHRTF4SDJKWDFnb2x3d2o2cUVCdHNXWTdtc1I3UjJj?oc=5",
+   "published": "2026-12-18T19:11:10+00:00",
+   "category": "LBO / PE Italia",
+   "tags": [
+    "Verisure",
+    "CVC",
+    "take-private"
+   ],
+   "one_liner": "Verisure in trattative con CVC su un'offerta di acquisizione, secondo Reuters."
+  },
+  {
+   "id": "c994d99eec",
+   "title": "European private credit stages patchy recovery as auctions stall",
+   "source": "PitchBook",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZmlJdFNFOUhwMHRLV3QzMVFtemRBeVdhOE10Uk5wWnhwWjhQY3pIemI4NzVrTlVCN2gtN09vWXVvV1l6TEJLMVNRdzQxLTR4VnZvTzhEYVI1S3VpRmhUSUZQUzNCRGRhV2ZsbWp0UEZCempQLTBubmlTTVpyZjFQNjZhWHltNkp5T0xMdlVQMGlEZ290bm9ETmdidWp5WnB4VUE?oc=5",
+   "published": "2026-12-18T16:18:48+00:00",
+   "category": "LevFin & Private credit",
+   "tags": [
+    "private credit",
+    "Europa",
+    "aste"
+   ],
+   "one_liner": "Il private credit europeo mostra una ripresa a macchia di leopardo mentre le aste si bloccano, secondo PitchBook."
+  }
+ ],
+ "deals": [
+  {
+   "date": "2026-12-18",
+   "target": "INWIT",
+   "buyer": "Ischia HoldCo (Ardian/Crédit Agricole Assurances tramite Daphne 3; Vantage Towers/CTHC con Vodafone, KKR, GIP)",
+   "seller": "Azionisti di minoranza (27,74%)",
+   "deal_type": "Take-private / OPA totalitaria con delisting",
+   "sector": "Torri per telecomunicazioni",
+   "country": "Italia",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": "Opa finanziata con equity; nessun aumento previsto dell'indebitamento finanziario netto di INWIT",
+   "banks_advisors": "Evercore, JP Morgan, Mediobanca; Crédit Agricole CIB e Intesa Sanpaolo IMI CIB (Daphne 3); Chiomenti, Latham & Watkins, Gianni & Origoni; Kirkland & Ellis, Ashurst Perkins Coie (financing)",
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-equity/inwit-verso-il-delisting-ardian-credit-agricole-kkr-e-gip-preparano-opa-da-183-mld-euro/",
+   "title": "INWIT verso il delisting. Ardian, Crédit Agricole, KKR e GIP preparano opa da 1,83 mld euro"
+  },
+  {
+   "date": "2026-12-18",
+   "target": "Elettra",
+   "buyer": "Phenna Group (Oakley Capital)",
+   "seller": "Lorenzo Spinelli e Paola Carrani",
+   "deal_type": "Add-on",
+   "sector": "Testing, ispezione, certificazione",
+   "country": "Italia",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": "Incremento term loan B da 240 mln euro (10 dicembre) dopo quello da 175 mln di maggio",
+   "banks_advisors": "Goldman Sachs e Morgan Stanley (joint physical bookrunner); Paul, Weiss; RSM Studio Tax Legal & Advisory; Massimiliano Galli, Francesco Santarcangelo, LMS Studio Legale",
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-equity/phenna-group-oakley-capital-compra-il-75-della-toscana-elettra-che-ha-un-ebitda-margin-del-58-intanto-si-assicura-altri-240-mln-euro-di-finanziamenti/",
+   "title": "Phenna Group (Oakley Capital) compra il 75% della toscana Elettra, che ha un ebitda margin del 58%. Intanto si assicura altri 240 mln euro di finanziamenti"
+  },
+  {
+   "date": "2026-12-18",
+   "target": "Rina",
+   "buyer": "Permira con Cdp Equity",
+   "seller": "Fondo Italiano d'Investimento",
+   "deal_type": "Secondary buyout",
+   "sector": null,
+   "country": "Italia",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "Milano Finanza",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTjc3TUZpcExwYUphd1Fvd3J0allEMURJNmxaV3VUaUZKendhUEVQUjZjdjZSRm10TjRvUnVRY2Z6akFFUF9NcVZWUUVpODV6QVI2VDU4SmxOMEY1OFpEdVpHVWc2RkwtdzNveUxwaFVPVUxySVNHeU5Sd0Q3b1V1eENLZ2REVmlPaHd3c1JUOTN6QnRHWFhFV1puT3hZVlVrMjI3bzZnQi1HaC1xYmhKcFRZQ2R1Q3VEdld2YjUyMlVCQQ?oc=5",
+   "title": "Rina, entra Permira con Cdp Equity: esce il Fondo Italiano d'Investimento"
+  },
+  {
+   "date": "2026-12-18",
+   "target": "Advice Group",
+   "buyer": "Be Closer (QuattroR, Gruppo SAE)",
+   "seller": "Metrika Tech e Aegida Investments",
+   "deal_type": "Secondary buyout",
+   "sector": "Martech / loyalty",
+   "country": "Italia",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": "Ethica Group (M&A), Clearwater (debt advisor), LCA Studio Legale, Studio Spada, Deloitte; Berkida Venture, Belluzzo International Partners, Studio Elexia; ABC Capital Partners, PedersoliGattai; Gilberti Triscornia e Associati",
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-equity/be-closer-quattror-e-gruppo-sae-compra-advice-group-che-ha-un-ebitda-margin-del-286-exit-per-metrika-tech-e-il-club-deal-aegida/",
+   "title": "Be Closer (QuattroR e Gruppo SAE) compra Advice Group, che ha un ebitda margin del 28,6%. Exit per Metrika Tech e il club deal Aegida"
+  },
+  {
+   "date": "2026-12-18",
+   "target": "Piattaforma alberghiera di CHC Holding",
+   "buyer": "Ardian",
+   "seller": "CHC Holding (Ciapparelli)",
+   "deal_type": "LBO",
+   "sector": "Hospitality",
+   "country": "Italia",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-equity/ardian-in-esclusiva-per-rilevare-la-maggioranza-della-piattaforma-alberghiera-di-chc-holding-ciapparelli-valutata-oltre-300-mln-euro-secondo-green-street-news/",
+   "title": "Ardian in esclusiva per rilevare la maggioranza della piattaforma alberghiera di CHC Holding (Ciapparelli), valutata oltre 300 mln euro, secondo Green Street News"
+  },
+  {
+   "date": "2026-12-18",
+   "target": "Tecnosoft",
+   "buyer": "Novaterra",
+   "seller": null,
+   "deal_type": "M&A",
+   "sector": "Sensori",
+   "country": "Italia",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "BeBeez",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPS3o0dkh5cUUyVFpld2M0NG51bkswMnlxb1dyaWtOYUdnamVGdmNQdTJEUjZJNzdZUXpDNXA1Z05DMVR0REVJY0dXalNydlFueHpRT0t1aXpFRzRRTmRadDZ3d1dLUGF5WU1zYlprSVRKMjJnWWJ0MTVBRkNuTGE2NDhSZEJabElXN1EzaE9aSkFTVnlWTDFuWEs3QUZJSEFYYXNpOENac2JHUEFwUHA0NXJpbllmTGJDTFRjS3pRWUs2VGtER0ZwdmlheTFTWVdTdmc?oc=5",
+   "title": "L'investitore in permanent capital Novaterra rileva la maggioranza dei sensori della milanese Tecnosoft"
+  },
+  {
+   "date": "2026-12-18",
+   "target": "Sogeco",
+   "buyer": "IGI Private Equity e BNP Paribas BNL Equity Investments",
+   "seller": null,
+   "deal_type": "M&A",
+   "sector": null,
+   "country": "Italia",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "Legalcommunity",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxON1ZxdW1IUTg2T0Y5N0xEaFJUeGdjd3ctMG9RZEZyX3UyaWVLRlYyNzRBc2huWEc2RWJwNTRxWWtTeUQzN3pSSXRNdlNGWE9KNzRkRUtjNS0yNmtGanlIWkxUX3RBeTZtdTdiVThMWHg5UGlpR0pFc1pxc0Y3UEc1Rld4QXJQSFkyTmk4MGhmNWhWdjJpUnFtaWpBdUhUR3YxUzlWVTUwUVB2aC11UFVpdllQLXdoNDZHaVZKb19kV3hackVqTXdweFNmMVU?oc=5",
+   "title": "Gli studi al fianco di IGI Private Equity e BNP Paribas BNL Equity Investments nell’acquisizione di Sogeco"
+  },
+  {
+   "date": "2026-12-18",
+   "target": "Deghi",
+   "buyer": null,
+   "seller": "Integritam",
+   "deal_type": "Exit",
+   "sector": "Arredamento online",
+   "country": "Italia",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "BeBeez",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQN1Vtd0RlT09tM3U0VDFwV09CMzVwYnZ3LUpQUE5oRmZycEJ0WHNieTh6QUE3WnprcURtYkpnTjhtS21IVG9ybkoyam13M2x2RmJ0RVBVTnpTRjRWdGpJSzV3dk1fUnpEQ1p3cjQ4Qi02ajVSXzFweGlkQUQ5QzlpUGU1dkpzOXdQTi1VS0N6SXBVenBpcnpnbE82QXFRbmFPY1JyeGNZSzM4RUsySW93MWxFWFgwVkRpME9sTmlBbGo0V3dTaFkzQVNYaXE4UlpWUWw5Nk1rMVBUMXd3d3BXOGx3aW5JMGdYTUJCTk1FV0RPeEdIY1BuM3RkOFU5ODVvSkpvVzlsQQ?oc=5",
+   "title": "Integritam esce dalla salentina Deghi. In sei anni i ricavi dello specialista dell'arredamento online sono passati da 35 a oltre 240 mln euro"
+  },
+  {
+   "date": "2026-12-18",
+   "target": "Business italiano cartolarizzazioni di Wilmington Trust",
+   "buyer": "Hawksford (STAR Capital Partnership)",
+   "seller": "Wilmington Trust",
+   "deal_type": "M&A",
+   "sector": "Servizi finanziari",
+   "country": "Italia",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "BeBeez",
+   "url": "https://bebeez.it/private-debt/hawksford-star-capital-partnership-compra-il-business-italiano-delle-cartolarizzazioni-di-wilmington-trust-ma-resta-da-chiarire-il-perimetro-del-deal/",
+   "title": "Hawksford (STAR Capital Partnership) compra il business italiano delle cartolarizzazioni di Wilmington Trust. Ma resta da chiarire il perimetro del deal"
+  },
+  {
+   "date": "2026-12-18",
+   "target": "The Italian Sea Group",
+   "buyer": "SRI Global",
+   "seller": null,
+   "deal_type": "M&A",
+   "sector": "Nautica",
+   "country": "Italia",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "BeBeez",
+   "url": "https://bebeez.it/crisi-rilanci/the-italian-sea-group-slitta-la-cessione-a-sri-global-firma-attesa-il-23-dicembre-ancora-in-sospeso-stipendi-e-tredicesime/",
+   "title": "The Italian Sea Group, slitta la cessione a SRI Global. Firma attesa il 23 dicembre, ancora in sospeso stipendi e tredicesime"
+  },
+  {
+   "date": "2026-12-18",
+   "target": "Advent mid-market fund (debutto)",
+   "buyer": null,
+   "seller": null,
+   "deal_type": "Fundraising",
+   "sector": null,
+   "country": null,
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "Private Equity Wire",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRXQyZTR3cG9DMW9vOWhxREZFRjRzRENzaHFLSEp6MXNoSnRoZDE0TGEyRXY5dkQ0LXk1dHBpTlQ1NHVkTE0zaGVXd3laN0p2RHpFZG45WW1LLVlJaFowYUIwWEhRMUVBSEVrazRHVU9EX1ZxM0N0YVBqN2NJYlpRYmllNkdfLW8?oc=5",
+   "title": "Advent raises $3.5bn for debut mid-market fund"
+  },
+  {
+   "date": "2026-12-18",
+   "target": "Ultrasun",
+   "buyer": "ArchiMed",
+   "seller": "Lalique Group",
+   "deal_type": "M&A",
+   "sector": "Cosmetica solare",
+   "country": null,
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "Milano Finanza",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLXNTblI0RE1maEFOZGxyMko3QW1NSHlaaF9lVEVkSlhpaUhiSUFCdm5rNWVjak9LRkF4ekFTV1BrcFNNcTd4Sy1vRDJ6SllQQVd6TXJ2UEp1X1Bqcl80Nnk5alFHSnNKcXpGZ2ZZSTMzby04OHBsb3BGbElpSWh0U3lXd0xacXVHdTZkdmVjTkNic0hmaGgxWlVLMmRSaDVpRF9hbFJsTDMzOXNNM1JB?oc=5",
+   "title": "Lalique group cede la label Ultrasun al fondo ArchiMed"
+  },
+  {
+   "date": "2026-12-18",
+   "target": "Crestline NAV lending fund",
+   "buyer": null,
+   "seller": null,
+   "deal_type": "Fundraising",
+   "sector": null,
+   "country": null,
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "Alternatives Watch",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONC1YODBVakUtVUpXTHgybHhxNkh4bDhEcllRNGlFZ0dVUzdYQ3VDNFRpWEJEdlQxbVgzaU9SMVRYbEE0YWlUV1dtTW1yR2ptemxTbTEtaUNsNDlmUVNLdkFsYXZ4ZnFvTktFYmFOZ3hzVThyeFV6bmlWWEE4VlBJRnBJVWdHOG5nc1piN0cyTHZnUHB1WHVDbk9PWlQ0c3E5RzQ2SDBkRllfaklN?oc=5",
+   "title": "Crestline raises nearly $1.3bn for NAV lending fund"
+  },
+  {
+   "date": "2026-12-18",
+   "target": "Arcline Kings III continuation fund",
+   "buyer": "Iconiq",
+   "seller": null,
+   "deal_type": "Fundraising",
+   "sector": null,
+   "country": null,
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "PEI Private Equity",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNkFnNzM1MHhaMUY5S2JrT0h0VmQtUG5fSlJhOUFUM0lETThZT0FiQ01nR2syeHlsQ3pzNFFrblp5akhBM19Ra3gxamNsWFZiUzhxQWhUaUlIdjZfNFh0WEQ1UUpkeUdqSUN2SHRhVUFTQ05PWHhvUTJ2OGpuX1ViOE9VSFIzQldtOWtGcVRDZmxMSlFrZWw5ai1fNEVVeUdYQ0VzREZHWFc?oc=5",
+   "title": "Arcline closes $670m Kings III continuation fund led by Iconiq"
+  }
+ ],
+ "date": "2026-12-19"
+}
