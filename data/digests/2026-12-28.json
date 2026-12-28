@@ -1,0 +1,410 @@
+{
+ "headline": "Private credit ancora sotto pressione sui riscatti e costo record per assicurare il debito AI, mentre in Italia si muovono sponsor mid-market e Prysmian.",
+ "top": [
+  {
+   "id": "dbc7ee1eed",
+   "title": "Finanza e basilico genovese: Fondo Italiano d’Investimento rileva il 60% di Pesto di Prà",
+   "source": "Cronache di Gusto",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONTAtdnpYVUdieE12WFVEMXdfUFJJNU1KUllweGZnMG0zUlVoT1VZZHM4WS0wU0xCOVhMZ251RUZoRVhDN3h5eWx2US1weHZsbTd6SWotREhPWlY2cU9XWGNyX1ZsWG9MS044WGlyQklTVzJUT3F0OU9NZUdGMTVvRXBhenN3amRJRWtqN2piSXdpancxcmRCMTJaOTZ0SUI5cnZCQw?oc=5",
+   "published": "2026-12-28T12:06:56+00:00",
+   "category": "LBO / PE Italia",
+   "tags": [
+    "Fondo Italiano d'Investimento",
+    "food",
+    "mid-market"
+   ],
+   "summary": "Fondo Italiano d'Investimento, tramite il fondo Fondo Italiano Agri & Food, ha rilevato il 60% di Pesto di Prà, gruppo genovese che coltiva basilico e produce pesto fresco (75 dipendenti); le famiglie Bruzzone e Ferrari mantengono il 40%. Il piano prevede nuove serre hi-tech, un nuovo stabilimento, espansione estera e rafforzamento del management. Valutazione, ricavi, EBITDA e finanziatori non sono indicati.",
+   "why_it_matters": "È un'operazione di maggioranza con le famiglie reinvestite e un piano di capex, nel mid-market agroalimentare italiano. L'articolo non riporta un debito di acquisizione, quindi non si possono valutare leva né banche coinvolte.",
+   "for_you": "Da usare in colloquio per ragionare su come finanziare un buyout con forte capex: debito di acquisizione contenuto più una linea capex, con attenzione alla stagionalità e al rischio agricolo. Il background in project finance è utile per la parte serre e nuovo impianto.",
+   "verified": true,
+   "exploratory": false,
+   "original_url": "https://www.soldionline.it/notizie/economia-politica/fondo-italiano-entra-nel-pesto-di-pra-perche-punta-su-serre-hi-tech-ed-estero"
+  },
+  {
+   "id": "b87d5a62f8",
+   "title": "Ares Curbs Private Credit Fund Redemptions as 11.9% Request Exit",
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUDZUeW9CbmRCUjZ3c0IwT3ZFeGxmeDhySWRiS1g4c0lzNXdFek9OUXhSbVBEWmRIeXB2U0dVQXVZcFBfTjVvam5OR09QM21XVlMyNFdhSzJmTkRJVWJ6MGhuVHluZmRDZmR2ZVpHT1d1ZzdjeDdzUFhMZWV5Q2ZmSU5XVUdXUWluekt6QkI0LTZPT1JYTDg5X0NyQXI4WkZCR2dNTV9vSlJNMEp5aHR1Y25MZ1A?oc=5",
+   "published": "2026-12-28T14:19:51+00:00",
+   "category": "LevFin & Private credit",
+   "tags": [
+    "Ares",
+    "private credit",
+    "redemptions",
+    "retail"
+   ],
+   "summary": "Nell'Ares Strategic Income Fund, fondo di private credit da 22,2 miliardi di dollari, gli investitori hanno chiesto di riscattare l'11,9% delle quote, contro il 13,1% del trimestre precedente. Il limite trimestrale di riacquisto resta al 5%: secondo la stima di Finimize, viene soddisfatto circa il 42% delle richieste e il resto va ripresentato.",
+   "why_it_matters": "Le richieste calano ma restano oltre il doppio del limite: la pressione di liquidità sui veicoli di private credit distribuiti al retail non è rientrata. Se la raccolta si indebolisce, può ridursi la capacità di direct lending per LBO e refinancing, con più spazio per banche e mercato sindacato.",
+   "for_you": "Sostiene la tua tesi bearish, ma distingui tra liquidità del veicolo e qualità del credito: i riscatti da soli non dimostrano un aumento dei default. Da seguire non-accrual, PIK e raccolta netta dei BDC non quotati: è un buon tema da colloquio LevFin su private credit contro TLB.",
+   "verified": true,
+   "exploratory": false,
+   "original_url": "https://finimize.com/content/ares-sees-fewer-investors-seeking-private-credit-exits"
+  },
+  {
+   "id": "d3aebb2655",
+   "title": "AI debt insurance cost surges to record level",
+   "source": "Financial Times",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTy1fQTAxdWVwc0Q4Um10XzhwT1doYk03X2ZnRW5jU2NjQTN3MDV3Yk13ZkNKMEhwQmVVbzZmbXpPRE1rZHJYTXlWZVhEYXBqcTRZVUdublNYLS1QY1k1Yzd3ckc2ZGhrZW1kRjNmbW5DOVpHNENtbmE3MFBzTXVBdnNlVlg?oc=5",
+   "published": "2026-12-27T17:00:00+00:00",
+   "category": "Macro & Mercati",
+   "tags": [
+    "AI infrastructure",
+    "credito",
+    "CDS"
+   ],
+   "summary": "Secondo il titolo del Financial Times, il costo per assicurare contro il default il debito legato all'AI è salito a un livello record. Il testo dell'articolo non è stato letto, quindi emittenti e livelli degli spread non sono verificati.",
+   "why_it_matters": "Un costo di protezione più alto segnala che il mercato chiede un premio maggiore per il rischio di credito legato all'AI. Può riflettersi sul pricing e sull'appetito per il finanziamento di data center e infrastrutture AI.",
+   "for_you": "Tocca la tua tesi sulle infrastrutture AI: segui il credito (CDS, spread obbligazionari), non solo l'equity. Allena la lettura di un CDS spread e la differenza tra debito corporate degli hyperscaler e project finance dei data center.",
+   "verified": false,
+   "exploratory": true,
+   "original_url": null
+  }
+ ],
+ "market_pill": {
+  "what_is_happening": "L'attacco USA a Cuba rafforza il dollaro e ha provocato un rialzo del petrolio, poi stabilizzato, mentre i timori sui chip pesano sull'azionario. Le scommesse su rialzi Fed spingono l'oro giù di oltre l'1%, lo yen è osservato per possibili interventi e il costo per assicurare il debito AI è a livelli record.",
+  "for_you": "La tesi AI infrastructure è messa alla prova dal mercato del credito, mentre i riscatti dal fondo Ares vanno nella direzione della tua view bearish sul private credit. La debolezza dell'oro pesa poco su una quota piccola e di lungo periodo.",
+  "watch": "Nessuna azione sul PAC: monitora le minute Fed, l'eventuale intervento sullo yen e l'andamento del costo di protezione sul debito AI.",
+  "sources": [
+   {
+    "title": "Stocks dip on chip worries; US attack on Cuba boosts dollar",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5"
+   },
+   {
+    "title": "Oil futures stabilise after spike from US strike on Cuba",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5"
+   },
+   {
+    "title": "Gold drops over 1% as Fed rate-hike bets, firm dollar weigh",
+    "source": "The Business Times",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPT2t6b2lmR0ZwcUlPUkxQMVVoOHNJYW1pcjFMbWF4WmZHRExXcXREY0RKcjNxMnpFOU5rV0N4dGRvdDZ0ZkRweWsxTWx6V1lIZHFoWHlRM24tNmp6RGZjWUhUdE5hM1prM1EyaFQxX2RpZkJWUGtwaDhZdVVBeEZSQmhueEN6N2hZaTNEMW1yM2pOenpYQWVsSndyWnlDU05BdWZwVHZNRTh6NzJJQVRkX05rLTdteTNwX2ppRWd0cmt3UQ?oc=5"
+   },
+   {
+    "title": "Dollar strengthens amid shaky sentiment, yen on intervention watch",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3FoMk1ZNWRtR3lsVUs4eXZ5YzhrTmFfc3poR3NvaEViWlh2R3RGdE9LTjk1cVI3aGhtYzFyd1pWTmZpeTF6QlUwN2d3dW5LU1poZ1VoT0QzMmpRVWR4Mnk0T3F0OTdWMEZWVk5WRlJuQ0hzdUlxWG5tWHhKdUo5SW01Wklzd1pYTlNLcU1VVVhBZkVqd2kwVEduSmRib1JFMTVMVDd2bw?oc=5"
+   }
+  ],
+  "stock_ideas": [
+   {
+    "name": "Prysmian",
+    "ticker": "PRY",
+    "direction": "Da monitorare",
+    "rationale": "Acquisisce il business fibra di Tkh Group (enterprise value 225 mln euro) e il titolo reagisce in rialzo: il deal è coerente con il tema delle infrastrutture per l'AI.",
+    "risk": "Un raffreddamento degli investimenti in data center, segnalato anche dalle tensioni sul credito AI, indebolirebbe la tesi sulla domanda.",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVHZmZHpKR25RWlM1c3NwTjdLTjRSc1owbWRRTUx5TFB3MkZBa2dEeE1fRjRON2RZU2hEOVJzc2s2YllLdFJzUGpndkJIU2gxc0JuU3hHOFpoV2RpcURLbURzdjJ3dlFROGpydi1tSlBBS3NWUjF4LUwwRFEyRFNZblgxQUlyWlhFcjI0akwtcmxSWlRNMzgtNVp6cXNVYmVXelg5YUNLTVVtTnlza0E4TExNbw?oc=5",
+    "source": "Il Sole 24 ORE"
+   }
+  ]
+ },
+ "briefs": [
+  {
+   "id": "0132354307",
+   "title": "BV Tech buys healthcare IT firm DSC in first deal since PX3 investment",
+   "source": "Dealroom",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQnM1RDJKT2tQdTBoT1pGd3BoYmJ2RUJfWHZMMzE4WnFxWnhMRmpJUXdhcFlFZWFyR2RoUmtBOUotemFrNS1aWkw3LTVZLUN0c0xEOEtfekpIRm1JTUVBbkRRcDFUWmpKdC13WTZMeWpLSnZDNVcxWGRMc0Z6bjBCOERUSnNVVDJEbzA5OE9XQXpXaHZTNGZybmdhNDBla09uNlA4SmFnWQ?oc=5",
+   "published": "2026-12-27T11:25:11+00:00",
+   "category": "LBO / PE Italia",
+   "tags": [
+    "add-on",
+    "healthcare IT"
+   ],
+   "one_liner": "BV Tech compra DSC, IT per la sanità: è il primo deal dall'investimento di PX3."
+  },
+  {
+   "id": "6c152265b1",
+   "title": "Tecnologia farmaceutica, con l’acquisizione di Faster nasce un polo da 60 milioni",
+   "source": "Il Resto del Carlino",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdHhrYi1hdzVkSjZmVWVUUkNReDh5TVFja1NmaXhwRUNsdGVrQm1rbzFDb2R1WFQ3WDVqU2hpVjJ2cF9sMGFRbC1oamxyN0Z0ZlI3R0hUTFFvZzN2cVNmMjRNUXUtVzNVb1dmMFZVY3lNbzZvd3RocDRMeWQyR241cXhXUFRNNmdYUlEwRDBhOHptcFk4WTNwQVFqSkNwcWst?oc=5",
+   "published": "2026-12-27T05:52:02+00:00",
+   "category": "M&A Italia",
+   "tags": [
+    "pharma tech",
+    "aggregazione"
+   ],
+   "one_liner": "Tecnologia farmaceutica: con l'acquisizione di Faster nasce un polo da 60 milioni."
+  },
+  {
+   "id": "ce1800278c",
+   "title": "Ingegneria, la fiorentina Hydea acquisisce Crit di Sesto Fiorentino",
+   "source": "T24 Economia",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNnl4NHZxbmFJMDAwcHZ0U0FRYVRMLWZ0VEE2Q0JzWmRhRzFGZGo2a0VzUVg3RkJ1V2U5X18zWDF4MmJvZmUwVlUtR0RzemJsWHFfdW9Zd0FXUVh1OHV6YXlNYW1EZllJRVFpY3c1eGt5VEhDelFaMmNkaWhPQ1pvelVQWm5hREtGRjg2Ykg0QncyOVpIRENpanFkU29LUDh2NHBSYlU3RTgyeWlhc19vS2FDd3ZlQQ?oc=5",
+   "published": "2026-12-28T12:50:05+00:00",
+   "category": "M&A Italia",
+   "tags": [
+    "ingegneria",
+    "consolidamento"
+   ],
+   "one_liner": "Ingegneria: la fiorentina Hydea acquisisce Crit di Sesto Fiorentino."
+  },
+  {
+   "id": "24b3586b10",
+   "title": "Piazza Affari, quotarsi costa sempre di più: le pmi spendono fino al 28% del capitale raccolto",
+   "source": "Milano Finanza",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM2Fob2FhZ2Zhc1VKTlJoSnlzTkVmN0lDSFVVYlZDNWgzV1BIQUVuMldVQjlQbEU0OGJ1eE5uaWV3QkEtZEpEU09ldjdWRUFiV09hdFpRVUc0T2t6b2JTUEZJaEdScEpFazVJalZpRVR2SWd2MG5Bc3k0S0xMYzN1U2MweHNqTl9wZUY3XzVySzZvd3htd3V4ekd6eGpKYlF0Q3U0UHRR?oc=5",
+   "published": "2026-12-28T11:11:00+00:00",
+   "category": "Piazza Affari / EGM",
+   "tags": [
+    "EGM",
+    "IPO",
+    "PMI"
+   ],
+   "one_liner": "Quotarsi costa sempre di più: per le PMI i costi arrivano fino al 28% del capitale raccolto."
+  },
+  {
+   "id": "3d2007b50a",
+   "title": "Asset management, 2026 da record in m&a",
+   "source": "Advisor Online",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUjQ4RTlBTXJYS2YtYWswbTFOZmRnU19Ld09qWnR4dmRBTHlQdENYakh4ZXdZXzR6bHVBSFMyMVctTnNabHUtV2pabHpLeDNxa0FZVG5JOUZTckJ5aGV4aXNVdk5MMVp5bVZHSXV0QjByVm1WQVJUbVg2VDF0Rk5Pa1UtdjBqcnBzUHl5bU9wT05YN3hjTHJfeDZNNGxrWngzZDJXTzRESXdFMTJBeE4xME5fOF9TM1ZlWnZqRVF0QXhlcktBcW9oSTMtaEtVM3M5R1owRTdwQTc4YzhsYnc?oc=5",
+   "published": "2026-12-28T09:39:44+00:00",
+   "category": "M&A Italia",
+   "tags": [
+    "asset management",
+    "M&A"
+   ],
+   "one_liner": "Asset management: il 2026 si chiude come anno record per l'M&A."
+  },
+  {
+   "id": "1e00ce023d",
+   "title": "Ecco come i super ricchi investiranno nel 2027: la rotazione dei portafogli tra AI, azioni e private credit",
+   "source": "Milano Finanza",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQTh3MVhHZkxfY2U0SWJzODA4NG8xMk1nWGRiX1c3QXUtYlY1OHV2bmdETW5KY1V4bmktS2U5RVhTanc1NGRYTVdmX1ExakxmdWUtdkE1NzVYWHBNd2s2aGlxaFdENlZ4OVNBQWFJVnFFWUJmVXFjaWdUNnFmTXZHOVk5dWlrVXg5TFRrZXpINTNpMktzYUhsZXdnSFFJdG9ydGFNalY5VGp1SUQtdUtfeVBwb29TX3JGUXB6M1lUVXpDcmlFdlRkLW1iOGVweDRpT1JMRmFNa0FVU2FOcEFn?oc=5",
+   "published": "2026-12-28T11:59:00+00:00",
+   "category": "Macro & Mercati",
+   "tags": [
+    "UHNW",
+    "family office",
+    "asset allocation"
+   ],
+   "one_liner": "Le scelte dei grandi patrimoni per il 2027: rotazione dei portafogli tra AI, azioni e private credit."
+  },
+  {
+   "id": "b5fd40d40e",
+   "title": "Execus, aumento di capitale a 0,75 euro. Quanto resta a chi aveva l’1% prima del collocamento",
+   "source": "Borsa Magazine",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMWhqYjd1R2xjMHZqaGZ5eko0ZmlIM3I4ZGoyT3lBbXNBNjNxZ3BmVFpLTGxXY0Rhb1E1MFBGRy1VUUhVdUVKQlNmY1BjWGJlNE03WWFTTzZXZHNQOHhWcEQtUkhnVUl3Sk9XUjVCSHZSODRmRnJZaE1BTGZpcWZsZmhMeHhWRjZ1MFNJOGRLNURqMEN4T3pscVdKNnAxTF92dmE1NFh3SlZNNFJ2NDh0TWh4WTM?oc=5",
+   "published": "2026-12-27T18:10:00+00:00",
+   "category": "Piazza Affari / EGM",
+   "tags": [
+    "EGM",
+    "aumento di capitale"
+   ],
+   "one_liner": "Execus, aumento di capitale a 0,75 euro: l'effetto diluitivo per chi era azionista prima del collocamento."
+  }
+ ],
+ "international": [
+  {
+   "id": "81e1778036",
+   "title": "Goldman CEO Told PE to Stop Blaming the Market and Sell Already",
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVnlyZ0xLQnFmUzBtTEJNVGF6R3duNUxBUWlqcGp4ZDg1ZUFMMXhiRWFZQ1M2bl92bV95Ny0tdkJLLThlaElkemo0aDBZQnZlZXlPal82ZjBoU1lYcjJSSmJST1RTTFJ5Q0h4dVh5VHR5MmtnTTBwSlN1dVMxU2lRWFAydFpwRVNaS09mOTN4bUVLU1NMSnd4X3BOUnh3Y3c5NzBub2M2alBpU25GMS1EbFlMWWYtS3c2aW5NQm5mejF3dw?oc=5",
+   "published": "2026-12-27T22:00:29+00:00",
+   "category": "Fondi PE",
+   "tags": [
+    "exit",
+    "private equity"
+   ],
+   "one_liner": "Il CEO di Goldman ai fondi di private equity: basta dare la colpa al mercato, è ora di vendere."
+  },
+  {
+   "id": "53a41412c3",
+   "title": "EQT Lifts Kakaku Offer Again, Prolonging Battle With Bain, Oasis",
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNU09DNFZzZnNGY2lkRE1WWmlxNlMwOGZ6YTlEMENLYUVjb1R5Z3VhM0hvUWQ5TzRScjVpb0JyRUk2Sk5kQUNSWGE2dXZyeFZSMkdVcnR2OEI5LUwzbzJtcWp5d3g1NC1GRC01OVNOdUdMN0tBWWl0RWFEcXR5Tmp3aEJLN2wyODlzdzN5MlBSTFByUGZOWjkzaFloWHA0VjJCU0pDRTQ4TWZTcG9IQ3d6YzEwTQ?oc=5",
+   "published": "2026-12-28T08:01:43+00:00",
+   "category": "Fondi PE",
+   "tags": [
+    "Giappone",
+    "take-private",
+    "EQT",
+    "Bain"
+   ],
+   "one_liner": "Giappone: EQT alza ancora l'offerta per Kakaku e prolunga la battaglia con Bain e Oasis."
+  },
+  {
+   "id": "2d58667019",
+   "title": "Bank of Japan debated inflationary impact of weak yen, December summary shows",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdTM2TEZzNWpBaDE1bkJ0azZRUDNrUzJ1QkxVVGQwcVFVeU5QcDFnQU5LcmlhbFJsZlVVa2oyemQ0SG15TXA4NXlEQUNXMHBKS09rVE1ZbzJIbmQ5bFk5WHZKT0FhZEx1YW1leXZ4SThQbDk0eDJuZ2gxdUtjSmtfYV9uQ0MzWkU1T2p5VUxMaU91X0VhdzN1N1ZPVWNEQ25Xdmd0MC1IMGZZek5rdzZ1U1dYcGdDWjA?oc=5",
+   "published": "2026-12-28T02:13:44+00:00",
+   "category": "Macro & Mercati",
+   "tags": [
+    "BoJ",
+    "yen",
+    "Giappone"
+   ],
+   "one_liner": "Bank of Japan: nel summary di dicembre il dibattito sull'impatto inflazionistico dello yen debole."
+  },
+  {
+   "id": "c6daa6a473",
+   "title": "Private equity is coming for your pension pot",
+   "source": "Financial Times",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeTZ4eXZWSFJpdjNCZFNrc2RYWS1PTjZBaDJBa1NYU1lnVW42YzFFMzZGWnFQRjkyWFJadTJ0SHRLSkRLb2FuR01uX0RZbzRzMTNfVFF1ZjhobHJPMmN5ajUwWERUaU1TcEFNSnVEMWJxaGt0WVhHNzVTaUJCd3I1YXA0ZjU?oc=5",
+   "published": "2026-12-28T05:46:01+00:00",
+   "category": "Fondi PE",
+   "tags": [
+    "pensioni",
+    "retail",
+    "private markets"
+   ],
+   "one_liner": "Financial Times: il private equity punta ora ai risparmi previdenziali."
+  }
+ ],
+ "deals": [
+  {
+   "date": "2026-12-28",
+   "target": "Pesto di Prà",
+   "buyer": "Fondo Italiano d'Investimento (Fondo Italiano Agri & Food)",
+   "seller": null,
+   "deal_type": "Acquisizione di maggioranza (60%)",
+   "sector": "Agroalimentare / agritech",
+   "country": "Italia",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "Cronache di Gusto",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONTAtdnpYVUdieE12WFVEMXdfUFJJNU1KUllweGZnMG0zUlVoT1VZZHM4WS0wU0xCOVhMZ251RUZoRVhDN3h5eWx2US1weHZsbTd6SWotREhPWlY2cU9XWGNyX1ZsWG9MS044WGlyQklTVzJUT3F0OU9NZUdGMTVvRXBhenN3amRJRWtqN2piSXdpancxcmRCMTJaOTZ0SUI5cnZCQw?oc=5",
+   "title": "Finanza e basilico genovese: Fondo Italiano d’Investimento rileva il 60% di Pesto di Prà"
+  },
+  {
+   "date": "2026-12-28",
+   "target": "Conall",
+   "buyer": "Alto Partners, EF Group",
+   "seller": null,
+   "deal_type": "LBO",
+   "sector": null,
+   "country": "Italia",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": "Ropes & Gray",
+   "source": "Legalcommunity",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLUNNVmd1a0wwZmdIbVJHNURaQmVEaHV1NDhhNTUxaThFQk9IbVhtVk9GdEZ6QWRqT0ZmS0RRWkZYVlI4TzVXTXRYTlREanNkZ25nTUZodGJ1dXljc3g0cGlTTWN5ci13M0x2LVRqWEhET0NPbjZnc1Q4SnFFLW1uZFJOV2hiNmsyOWVQZnFPc3BJWktOX19yY2k2OVdpYWM?oc=5",
+   "title": "Ropes & Gray assiste Alto Partners ed EF Group nell’acquisizione di Conall"
+  },
+  {
+   "date": "2026-12-28",
+   "target": "Business fibra di Tkh Group",
+   "buyer": "Prysmian",
+   "seller": "Tkh Group",
+   "deal_type": "M&A",
+   "sector": "Cavi e fibra",
+   "country": null,
+   "ev_eur_m": 225.0,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "Il Sole 24 ORE",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVHZmZHpKR25RWlM1c3NwTjdLTjRSc1owbWRRTUx5TFB3MkZBa2dEeE1fRjRON2RZU2hEOVJzc2s2YllLdFJzUGpndkJIU2gxc0JuU3hHOFpoV2RpcURLbURzdjJ3dlFROGpydi1tSlBBS3NWUjF4LUwwRFEyRFNZblgxQUlyWlhFcjI0akwtcmxSWlRNMzgtNVp6cXNVYmVXelg5YUNLTVVtTnlza0E4TExNbw?oc=5",
+   "title": "Prysmian: acquista business fibra di Tkh Group, enterprise value 225 mln euro"
+  },
+  {
+   "date": "2026-12-27",
+   "target": "DSC",
+   "buyer": "BV Tech",
+   "seller": null,
+   "deal_type": "Add-on",
+   "sector": "Healthcare IT",
+   "country": "Italia",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "Dealroom",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQnM1RDJKT2tQdTBoT1pGd3BoYmJ2RUJfWHZMMzE4WnFxWnhMRmpJUXdhcFlFZWFyR2RoUmtBOUotemFrNS1aWkw3LTVZLUN0c0xEOEtfekpIRm1JTUVBbkRRcDFUWmpKdC13WTZMeWpLSnZDNVcxWGRMc0Z6bjBCOERUSnNVVDJEbzA5OE9XQXpXaHZTNGZybmdhNDBla09uNlA4SmFnWQ?oc=5",
+   "title": "BV Tech buys healthcare IT firm DSC in first deal since PX3 investment"
+  },
+  {
+   "date": "2026-12-27",
+   "target": "Faster",
+   "buyer": null,
+   "seller": null,
+   "deal_type": "M&A",
+   "sector": "Tecnologia farmaceutica",
+   "country": "Italia",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "Il Resto del Carlino",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdHhrYi1hdzVkSjZmVWVUUkNReDh5TVFja1NmaXhwRUNsdGVrQm1rbzFDb2R1WFQ3WDVqU2hpVjJ2cF9sMGFRbC1oamxyN0Z0ZlI3R0hUTFFvZzN2cVNmMjRNUXUtVzNVb1dmMFZVY3lNbzZvd3RocDRMeWQyR241cXhXUFRNNmdYUlEwRDBhOHptcFk4WTNwQVFqSkNwcWst?oc=5",
+   "title": "Tecnologia farmaceutica, con l’acquisizione di Faster nasce un polo da 60 milioni"
+  },
+  {
+   "date": "2026-12-28",
+   "target": "Crit",
+   "buyer": "Hydea",
+   "seller": null,
+   "deal_type": "M&A",
+   "sector": "Ingegneria",
+   "country": "Italia",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "T24 Economia",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNnl4NHZxbmFJMDAwcHZ0U0FRYVRMLWZ0VEE2Q0JzWmRhRzFGZGo2a0VzUVg3RkJ1V2U5X18zWDF4MmJvZmUwVlUtR0RzemJsWHFfdW9Zd0FXUVh1OHV6YXlNYW1EZllJRVFpY3c1eGt5VEhDelFaMmNkaWhPQ1pvelVQWm5hREtGRjg2Ykg0QncyOVpIRENpanFkU29LUDh2NHBSYlU3RTgyeWlhc19vS2FDd3ZlQQ?oc=5",
+   "title": "Ingegneria, la fiorentina Hydea acquisisce Crit di Sesto Fiorentino"
+  },
+  {
+   "date": "2026-12-28",
+   "target": "CMFS",
+   "buyer": null,
+   "seller": null,
+   "deal_type": "M&A",
+   "sector": null,
+   "country": null,
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "Legalcommunity",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5yN1dwZVdnVTBoamFEMHNDeUU4VXRnQV9lbWkwa3Q4RmNvZ2Jqel9mZkZ5UUlvaWNxZXRHQVlfQXBwaHpUSHd1NGpMcDF4UVh5cUJva1RKUk9CYzdHYy11UkhsLVB2NFhxU3dGOEdWRjc?oc=5",
+   "title": "Gli studi dietro la cessione di CMFS"
+  },
+  {
+   "date": "2026-12-28",
+   "target": "Kakaku",
+   "buyer": "EQT",
+   "seller": null,
+   "deal_type": "OPA / Delisting",
+   "sector": null,
+   "country": "Giappone",
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": null,
+   "banks_advisors": null,
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNU09DNFZzZnNGY2lkRE1WWmlxNlMwOGZ6YTlEMENLYUVjb1R5Z3VhM0hvUWQ5TzRScjVpb0JyRUk2Sk5kQUNSWGE2dXZyeFZSMkdVcnR2OEI5LUwzbzJtcWp5d3g1NC1GRC01OVNOdUdMN0tBWWl0RWFEcXR5Tmp3aEJLN2wyODlzdzN5MlBSTFByUGZOWjkzaFloWHA0VjJCU0pDRTQ4TWZTcG9IQ3d6YzEwTQ?oc=5",
+   "title": "EQT Lifts Kakaku Offer Again, Prolonging Battle With Bain, Oasis"
+  },
+  {
+   "date": "2026-12-28",
+   "target": "Winamp Group",
+   "buyer": "Hexagon Capital Fund",
+   "seller": null,
+   "deal_type": "Financing",
+   "sector": null,
+   "country": null,
+   "ev_eur_m": null,
+   "ev_ebitda": null,
+   "leverage_x": null,
+   "debt_package": "Obbligazioni fino a 3 mln euro",
+   "banks_advisors": null,
+   "source": "www.marketscreener.com",
+   "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxON3AtZmVNUEFmNkZKbXRWSHA1TkNSZ2tneWk2WnlxdElmOVI4UEltazhQOEgyS01vRmdxaXhWMXdMZEx4ci10NDhvRGlaWm96NHJIeHpta3hKV3RTdk40NU94TlhlcGlkWjZtc0V0M09KcnFONEJwc292MGF5Qy1JdjBscGhBUGVtQU5Dc2pIX2FKME1Uel9FeVUyNUVJMXEzdGpvdXRjUkRCSUNtYU9zTGtRSFQ3VlZCWUVTTVpxYzd5QXdjUzFDZTJUMzNNcVVtbTdiUzBPdVE3dzhYbThGWkRtU0dnZ0FRVXRPMjdoR3JiSFQxRFYyYjRhZ3B1MnltT2FmMEx6TWxwU3V0RW1oWUU0VlUyd2VWNnE3QnBaS3FLVTEzS0FRek43STVqVk80djA3cmhB?oc=5",
+   "title": "Winamp Group raises bond financing with Hexagon Capital Fund to €3m"
+  }
+ ],
+ "date": "2026-12-28"
+}
