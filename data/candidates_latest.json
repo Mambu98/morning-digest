@@ -1,11 +1,483 @@
 [
  {
+  "id": "b981ce8ca8",
+  "title": "Wall Street Bosses Wring $3.2 Billion Payday from Talent Wars",
+  "source": "Bloomberg.com",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVG52c29YWTRYQXZnOE45c0JOS2RMUDNoakQxdEFpWmI5Z1A1NlFidUdNajJmYi1xMFNxLUFwbFF2NnhqNXRIWkZWUEFRV0tJMnpzMDR5cVRGeXpRdWgzNTdOUlllR25yZGtpWEpCMmdhUGc2RjNSdkV6Vmd0TExxMlFMSlNwR3JwZVUtbGRra1AxU1hLeV9OMi1iT1FTbjFiZVdET2VkU1V5RXFja3JLcg?oc=5",
+  "published": "2027-01-01T12:00:00+00:00",
+  "topic": "Internazionale: Bloomberg"
+ },
+ {
+  "id": "f487839e5b",
+  "title": "AI-Related RWI Claims",
+  "source": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY2laWFdZT0VxNjVITFRqenYwX1RySnR4dEluTk5QLXdsQVJRXzMzOFdVWS1feDFQc2JKeTN0RXV1TWpNZ3pXdXBiZmZwQzE3aU1sVG9WMWR2VVdTMEtYZWM4ekxqal9raXljaTJ4TnhPdU55aWRPd2o3bG5TaDg2VGg1SldLWHptLXVDdWZJRU9PSjVRLUM5U3RkWXR0UQ?oc=5",
+  "published": "2027-01-01T11:56:59+00:00",
+  "topic": "Internazionale: Reuters"
+ },
+ {
+  "id": "bb8311be4d",
+  "title": "Eversheds Sutherland Hires Jean-Baptiste Cornic To Lead Paris Private Equity Practice",
+  "source": "Pulse 2.0",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQd2l5aXhEN0I3YzFlM3lXdUstaHVXeS1xd0lXNDdHSF9pMmt2LTRxS0RsYUNhNkR5Mk9YOWdvNFJfREtabGM3blBsUGVrZ3V6LWo5dzB6X01DNW1JQVdnVDdlQThySk0zODczcHFjOWVjY3p0SnQ0OTBGTG5HZ1R5ZHNsUzBBWk04dVhXS1h4b2N4Tm1xMHNBREQtQV9KazlNdlVFWTlvYnU?oc=5",
+  "published": "2027-01-01T11:44:25+00:00",
+  "topic": "PE Italy (EN)"
+ },
+ {
+  "id": "f8ab262ed0",
+  "title": "Indian shares end the week little changed; oil, Fed dent risk appetite",
+  "source": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRERGX1U2UE5qZkpJWW0yQVRLTU93STBCcm9tcy0xQy1uMGhEa0JwT01yUVpfTWk4UlBISHNFWm1SakNiTTVjWTAybkNwcTVISHlVVGNRU1NCQVJORzhUU2dNXzB0SnRUNzFOa1hrcDhoOGY5V0RlMjdoMUx1ZjMxX3pEUndaZFIzczVidFh2Q3JlTmdsYy1CVEZZeFh0WWtwTmtWcnkxeWVUUQ?oc=5",
+  "published": "2027-01-01T10:28:34+00:00",
+  "topic": "Mercati globali"
+ },
+ {
+  "id": "9fe4507613",
+  "title": "Rupee starts 2027 on the defensive, slips on oil and dollar worries",
+  "source": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVFlLbzBYa2V1a25GSjNMR21EeXdaVHRkMkFnQnRfYTdWd1Z4YmZlWGlFWUtLemF4QXNrTFg2dmh5U08wNHljejd4eUw4aGhHRjBlQTRTZW94SlFqRGR4WUFqT0FKRmI1Z3FRRm0tcENQVUg2VF9HQ3c1a1JGX1ZCMlNGa1ltQlI2aDh3QTFiZ3kwV3BuZUdrSUg3dlJiLTFnZHFjNVlzdVZ2VUdzaE13akQ3ek8?oc=5",
+  "published": "2027-01-01T10:05:23+00:00",
+  "topic": "Mercati globali"
+ },
+ {
+  "id": "fd90038f8c",
+  "title": "IP and IT Due Diligence Issues in M&A Transactions",
+  "source": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdFJHRl9Ra3hFTW5pSVdBU18zSjZsV09Fc3QxWllJZXQzcG5VYUJ1Um5LZ2E0eVlsY3N5LXdiMnFXdEN4THNvd3FTZnVodUlGMFhtMjdZb1JlRnJENk1kRnZEdVhEY1ZGcGNwSDA4MzY2RXlNV3FHQko3REk5VTZpXzNEdmpTdFZ5aENOVG5rR0xYbWY0dU5BbTFCb20wYmtFSFMxeHVWbElESzN3QnRiclFRMWNtSjNaSHc?oc=5",
+  "published": "2027-01-01T08:55:47+00:00",
+  "topic": "Internazionale: Reuters"
+ },
+ {
+  "id": "6127bf7cd0",
+  "title": "Chinese court declares Evergrande onshore unit bankrupt",
+  "source": "Financial Times",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTkc5WVdVNE1aSFI2ZVJkR3JtRW1yLXMyanJqZk9DcUVsSXk0WWFUS3JEalBCd3ZSS3N6QnFVMHhtb2ttWGc2VVQxWFZTWmRIMmk5ZkdZaTFqb3BUNlBVbG1vV2JjSTNJNV9Yd1RRaUtEcHZJdEktUU1Cb2Vwd3NleHlocDU?oc=5",
+  "published": "2027-01-01T08:16:17+00:00",
+  "topic": "Internazionale: Financial Times"
+ },
+ {
+  "id": "f413a48ac3",
+  "title": "Some loyal Gucci customers shun brand as company stands by CEO",
+  "source": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdmE3eGRpZHFvWXVoNVUwam1mc0pyLTlyVjdjQ1FBbkJudXNZMHdHOG5SaVNyUlh1ZWcyQnJWT0QyTDdlVUVkRW5iSndTV25razdHOXY5TU5zcm1ZUHRNdld2Ym54UzMtRnBRUDRsaWZld3VhYnNUS3RCS25vUTdmR2tHcEN5T0NYN3FuWkV6R3U3bEFOZjB4VkdQNm8xSXk5NFlUZ0ZhemtSWDdMTW80UUYwd2Foc0Fjal9hSw?oc=5",
+  "published": "2027-01-01T08:01:25+00:00",
+  "topic": "Internazionale: Reuters"
+ },
+ {
+  "id": "590d0ade59",
+  "title": "Interest Rate Forecast 2027: Two Fed Hikes Could Lift the US Dollar",
+  "source": "FXEmpire",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdWdycVNDWEsyTzlweFlXcjZHenY1OXN0NjI1cE9qU080R3BzNU93bnRNQ1FVZ3RhUUp5dUhiTEl5VHVIYm5WdEo4X2hUTnFHWFpfelJ5UC1IVDdBWld6cDFlbjdNZXljTFJZa2otZGZkLVFFd0pJTi1FeWpIQmxoZ3E3NkZZSktvOFVMSEdSTER4dXVKbGJYN04wWEFDNE50NXltTC1jUEhNeDdOR0tKZ2Z4d2wtaFZU?oc=5",
+  "published": "2027-01-01T07:02:29+00:00",
+  "topic": "Macro / banche centrali"
+ },
+ {
+  "id": "9d18b3956a",
+  "title": "Practical Law The Journal",
+  "source": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5VSi02VGVfczVCZnVRQmQ2QnBNZ3lYQ2g4SU5tWVJtQ25Jc1dVWml5UEdTM05sLVhJcVotdi1ENllxRkdJbmxMLWdiRkFvWFJ5TUQtUm5xNE8zZjRMVHpCbWFja2dpNTZNU0p0VkdpWQ?oc=5",
+  "published": "2027-01-01T07:01:16+00:00",
+  "topic": "Internazionale: Reuters"
+ },
+ {
+  "id": "7b56acba98",
+  "title": "Fed rate hikes likely in early 2027 as oil surge fuels inflation concerns",
+  "source": "The Economic Times",
+  "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQd2RZSDBwQVU5bUlEMU9MNG15a1FnTExTZ3M2eXNoZGxYM3hNYVRsMmtudUVXWExsMTlVVW0xMzcwRUsyM2ViWmlQR3NIYkRKajRsaWY2VTBGUlBnM3NvM1N0b2duamVDM1k2eVNwa3MtV2dndS1jeE1pM2w4NmNzS1g0Ml9nX0VMU1pxcGNaVUh4VUY3Vkt6M1Nsek51QmptRmgxaVZSd2lIR2xmWXpCRE9XdGhfcEliNkhGdkQtUmxlbzdSOUhFODdUWnZrOW5Ha2tzOU9weTlhaWpjUktkZ3U3cnrSAeoBQVVfeXFMUFpPNTdIM3U3dXZNS1ljeEJxS0I0TWVSdXZlUlZRWWsyTHJaUTQxMHU2WGFRdWpFamRjcklYNGlwYVUtRWxsX2V1RFZFY3l4OXBiVkpVZXZCeUJINV9DVUtpMF95dUdNT0VjLW1meFY4Y0FnVjRSY1pVQ2p5a2JkcnVmN0dCN0tsS2VUVFdlMl8zNmhWblpzOGlLdElzbHN2bHhrYmJlWjh1SmhYNERUaUdUODMxeVVDakR6bHdXNHF1S0RFcnVOUTZyVXFYY3N3QW9WZHhXcWNmVEtWVzRva0lFYlZqaVJCRmJ3?oc=5",
+  "published": "2027-01-01T06:05:36+00:00",
+  "topic": "Macro / banche centrali"
+ },
+ {
+  "id": "1f1f5ac202",
+  "title": "Mercato NBA, Porzingis rinuncia a quasi 20 milioni per il buyout con i Wizards",
+  "source": "nbareligion.com",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMU8zb2ttNm15TXRHV01iYUN4cTJib3MxOEx6aUlfV1I5ZGVqUEswOURydmpxbElkM092Y19HSVhZcjVrMEJIVjFpemtDc1NhWFhzelNCUk1wMFBNUzNQRW0temFuRmVrOWQxaHdvVTVrOTdrWUppbjl0ZUloMWdKbTB30gGHAUFVX3lxTE9sNW1yTkh6M0dzUjFibGlkQzY4RDV6dnh1YUx3U2JKMFBzLVJzUjUzVHo2cHpHT0RzZlI0OVdBNUFxNVc1QlNLbGhCYWsxT1lXZDF3WFJkNlVlTTVZVVJTeHQ4UzJhbzRHa3pTYlRLV0FXR0N5UnFWZ1ZVc012dmdmamV2XzBKQQ?oc=5",
+  "published": "2027-01-01T05:29:26+00:00",
+  "topic": "LBO Italia"
+ },
+ {
+  "id": "cc69488232",
+  "title": "Blackstone Group LP",
+  "source": "Financial Times",
+  "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQS21HZTkwLWcwWWhlRnV5bS1HMWFDRmN3c2FXVnd3Y2s4bFJTYjZhWWlrc3UxN25tMmQxOWtDZ1JxZXBVc0NsZkg3OFpkXzY3cjI3OWpGLU1nWm5qa05BaXBnM3dtYkJiUEtlQklSSnpsZmJBNDRsM0NHMFhydTRSaEFwa3pIYnluRTg1ZlluQU0wR2dTc3luWHZtZVJqV0F1MlN0dlhhbE1iZjN3NFdfLS1KbHByeXNZTEpJNzVIT0psUGVFOW5VLVptZW4zVkdXcEFadHRnUGZBRVc4MzB5VEo5QVNWSXg5QmlYdVhPaE5UYzY0?oc=5",
+  "published": "2027-01-01T05:07:54+00:00",
+  "topic": "Internazionale: Financial Times"
+ },
+ {
+  "id": "eba16b73e9",
+  "title": "The world in business for 2027",
+  "source": "Financial Times",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOck5fRkR2c0YwZkpDMWNyTHdWc0Fra3RfNllUbFdnSmdVN0tLVWJkeFRwenVhdmZsMGZNX2U1NGlHTjF0bVBSd0hCUEpRQ1R2aXBLamFCLTktdjhVV0V5UG11RC1kRndId21pQjYwampxLVU4UG9lNUp4T2pQbmhod1k0c0Q?oc=5",
+  "published": "2027-01-01T05:01:04+00:00",
+  "topic": "Internazionale: Financial Times"
+ },
+ {
+  "id": "f03c947f2c",
+  "title": "Manovra 2027, cosa cambia per i malati di tumore in Italia",
+  "source": "Il Sole 24 ORE",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMWhiZjVzcWJpdUR2MDMyc2R5X2tLS0JxbkdlWXhjazR3WXN0b2FpRmU5c2FhUEh3bW9NUkd2d0VVNWxDaHBVS3ZTNEZZUUo1VXJFYWdaTTc5MFJodUs5NHZMYUdiT2xvMExZSDZZc2t4WGhEeDNqQm1WNnEzUE51bW84dlJCMGNueDU4RElTZ0JGQQ?oc=5",
+  "published": "2027-01-01T03:39:34+00:00",
+  "topic": "Il Sole 24 Ore"
+ },
+ {
+  "id": "1fe38132d2",
+  "title": "Report: Kristaps Porzingis to give up nearly $20M in Wizards buyout",
+  "source": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRGZLZVVJUVU3Ynh6bmU5ci1xMmd6dUZHVFAySGRzTy1nWVJZeldPcWF4a0txdFBtRVhNd05yakEwcWdHV0ZjTHhQRmpmYmJUNlJrNmVkSzUwUmUtNmJ3cmdTN3c0dzdoejFubGJhSjgwTlN2ZFI4RS1LNU52ME5WNXB2ZGJpU3pYdGM2M0ZNWlNWOWo1UFlDNTlJS0ZDX2hQQ0gwVWZIdGljWEE?oc=5",
+  "published": "2027-01-01T02:47:43+00:00",
+  "topic": "Internazionale: Reuters"
+ },
+ {
+  "id": "2203b66196",
+  "title": "Senato approva manovra 2027, restano dubbi su condoni e stipendi",
+  "source": "Milano Finanza",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZWpYZmJ1NllqeExPbUdNY1daZUYwWDhNUXEwMndWX2dtT2pUSzBuQnpWM1JNWFNlLUZ0ZjRORFV6NkZYeGFNaFJJeVY5R2l4REJNWkdwZjhBYm9nRURvMGp0Tms3dzdPYlN3c1BpRm94SzNzSTJzV1E1cmVXdDJtd0F2bXZPQ0owQjNTMXZYMXRmeHpkZGctSVhtUzd3Smo4R09wTFZEOWI2Z1hP?oc=5",
+  "published": "2027-01-01T02:25:14+00:00",
+  "topic": "Milano Finanza"
+ },
+ {
+  "id": "f1a20fa765",
+  "title": "Humanitarian Funding for NGOs in 2027: A Complete Beginner’s Guide",
+  "source": "fundsforNGOs",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZlYtLWxzUFpTVlU3dDlhVGNNLTU2YlZaNzZyeXNmajcwZDRMZ2M2SENFSTFEdEJGMW12VFNfWXJtY09oZ0ZqbXF2azJUZHFyMGI3UE93azNQbHlEVUxBRkVGWWhDaVBKeTd4dTZPMzZjUEZ3TmdlRjlMS2NDVDRCTnU0ejdpQVh5VTg1VmFuRGZYckVTUVREOWJ5UE9PLUtWNW5MRDJ0QTd4aGxvV283alNIVnYycjhzQmtTd1R2VWs4dlJLUDB2QW9ZVDLSAdIBQVVfeXFMTlhmaVZzQWNMSVEyRlNZbXJZZ1RDM2FIbm83RW5yN0JMLVBwUVFoZnMyZThwZFY0Sk13RTJWTUM2TGJDMUFfSjV5cU1UdzRRbWxmQ0F4R2xnMHZIZWlucngxUUgyT05DQkFpVXp3cW5pamlXTVlUbUd0NmhMSk1qeWhsMFliWk1XTHc0a2tVMU5XWnd1WmlHU1ppdWd0akZIYUF1dDkxYXhHdERFQzl3ZlVvTmRwemVmWlVlT2d1TUZGTktZdkFKVlRGQWx4RTNLNTF3?oc=5",
+  "published": "2027-01-01T01:51:25+00:00",
+  "topic": "PE fundraising"
+ },
+ {
+  "id": "536296cf01",
+  "title": "How to Develop a 12-Month Fundraising Strategy for Programmes Supporting Conflict-Affected Children",
+  "source": "fundsforNGOs",
+  "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQbFdqNDBtbVNRLTdJdjhRdF9lU0ZsTjFXaWdtdm5uVHBqQjhMRmozeHJvYnBmVGU1OEVLSkdhSkY0Qlp4eDBwRERZR3RWWjdNdm9fd2xoMEJOSnE0ajJFSTlGSTRJV21ydUZlVkRVZUNqUndPTjIyWi1yWjl6S01Fa1JUMTZwSWJ3TU5GRVI5dEJRRXYxbWxqY3hjT1ppS1VGb3Y1TzA0Z2ZPMW9RWXlrZjJGeEszU2hjemthMUM3bmU5eHdrTEcxUHBYeWpmbWxhZXZnb2NkRWJnMEI4ZGNITHZ2aWV0aFJ0aTZwV2hieUVRQldXRTAtcTlNTdIBgAJBVV95cUxNak84dE1YUkpyeUs1V0JFdEtHQ21lS1BDbGt4SG4weEIzYnJHcUYzMkUzVU9pVVFsbjZ6TUFQclV5YnpldGlKRlRpTktNRXRkSDJOcWcta1FMNFZJUmhHeWlseXZ0M0N2cGc4SHNZdk1RNGREZ1NzZElhSzlRbi1ZbVZPYW5wSkpMYkdoZm94dWNhUGxHdFdjYXl3MVloR2pMbHo3UG8xR25YNjQ2OTdMMEFuUWZwNlRxa0Y4c0tyRkE5VVhmcHhBWkp1VzlCNWVGTFpOdFRNYUI1RXlJME43TC0yUkc3a19TVEJfNlc3RG53NV9PT1NHUFVicTJMRlFq?oc=5",
+  "published": "2027-01-01T01:24:08+00:00",
+  "topic": "PE fundraising"
+ },
+ {
+  "id": "a70391ea8d",
+  "title": "Sovereign funds cut US investments as Asia and AI attract more capital",
+  "source": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUnRtOUMwSzJHNVBoLUU0ZVVzdUt6c0psNmpGVGNBTjdJbDRqajNWWlVrc2NJMTFYT3VxTTBCSndFT1NXZkU4a0ZhbDNySjVfcTlNRWZvNm5nOTFsV004M3N3MzlzNnFiVUpScXU2VG9YN3oyX29JTDdKdGh5TU1abzZ1ZXVYd1BkTUlwV3Y2Z1BJTzlacGVwalFBVnNDVE81bEsxdzExeGlGcXZSMmpFeQ?oc=5",
+  "published": "2027-01-01T00:05:03+00:00",
+  "topic": "Mercati globali"
+ },
+ {
+  "id": "5cfe88861c",
+  "title": "Patrick George, iBasis IoT Europe BV: Profile and Biography",
+  "source": "Bloomberg",
+  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5CYVRXZ3g1UlZ5TDExWFB0RW12UVN3ZFpYR2VETXdzRzAzWmhDQ0JIS2V0aWlvUlVmN19ZOHRsRHpfT1R6cldqWUlsa0wtbVJFU2Y4VnJWTUVQZEVlLWc?oc=5",
+  "published": "2027-01-01T00:00:18+00:00",
+  "topic": "Internazionale: Bloomberg"
+ },
+ {
+  "id": "258bcb3039",
+  "title": "S&P 500 advances for 2026 despite losses in final four months",
+  "source": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU3ZyTDhjSXQ3UmVoR01JcjA0SXBLdVNrd0FrSWtTQUpCUU1qWHpBV05vT1ZpZlpjQUM3aDNkYUdfVUl2Q0lOcldSVU5PLXdHeVpWVFA5NWh6bWUtQl9mUUxwUGJKN1R5eE5DbUQ3M1A1NE4wa0ctQTNDcjRWUUxYX1dOTEV6Ml92TUUxaWdXb2lGN2ZXSHpiYS1rUDVudzQ?oc=5",
+  "published": "2026-12-31T23:47:38+00:00",
+  "topic": "Mercati globali"
+ },
+ {
+  "id": "64857539e8",
+  "title": "Canada Advised Stashing Emergency Cash. Then Came a Record Dash to the Bank.",
+  "source": "WSJ",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ2xEU2dycVZyc1lXVTJCekx4UVFITFRoRFV1ZUpoZ3FIdGU3UHNFSDZ3d051aEFycVVibmpZdzNjakNDMUFZd1RXb0p1YWJmNG1hT2lOajRJSFNJZWV6S0c1eHdnbkNud0M2WG5rY1AyMXU1TDVxMHJ2THJLOUdfbmQ5bk9mdFpkakJsQ1lrQ0RwRlVNSktlb2xnaXNCNWxac19aeTl1eDBleWpIMlFfSHBGVnJUVk5VelFB?oc=5",
+  "published": "2026-12-31T22:14:00+00:00",
+  "topic": "Internazionale: WSJ"
+ },
+ {
+  "id": "aae8d3cce4",
+  "title": "Spread-Your-Bets Investing Again Trails Stocks in Volatile Year",
+  "source": "Bloomberg.com",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdDk4bGR1X01QaXVfc2NSbS1JVHB1TGFwSzAyZGN3c0ZjUzlwZGVZSC1ZYlJqbmd4dkVXSzctNGFXeU1ndzY0VFZ6UWFybEVSLTkwYWVxdVJmM2p5a2g1emFPdFJsLUZHcXFZcmd6ZmhraEM1Zko2ODVvd3daM08zQ3k0bGVTMEUxUXl6ckpIdk1sMjJnb0Vua2RidnBtMVZsaVZLYld3RmJSMHJCYWptZGRDOHg?oc=5",
+  "published": "2026-12-31T21:44:04+00:00",
+  "topic": "Internazionale: Bloomberg"
+ },
+ {
+  "id": "3e7becc3bc",
+  "title": "Carlyle Backs €435 Million Italian Healthcare Tech Buyout",
+  "source": "Serrari Group",
+  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPS0FaVmdGOW4tREFlZTByc0t1c3JBUmJJWndYekRDelVTMjRtODhjSjFFb0RYUUpKZXBKSmUzSlVLa3pkcWRXVXRkRGN1ZWxMcU4tWjVBVDhUWFNiaWdQSnl4WUZ2d0tSLVB6eDJMYk5uanJOZ3F3MkJ3alp2TTVTR0psd2hVOVNhNFRV?oc=5",
+  "published": "2026-12-31T21:15:59+00:00",
+  "topic": "PE Italy (EN)"
+ },
+ {
+  "id": "bbe5031dce",
+  "title": "US Dollar Posts Best Annual Gain in a Decade as Fed Hikes Loom",
+  "source": "Global Banking & Finance Review",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NVmJHckk5amF5VmpYZkhCSHloQlZCN3BFcXlYRms0YXJaTXJuNXVrM0QtYkF1UHl0RlQ1ZlVFU2ZodkhzRDRNV1h3TmpuNEExcGpVRnVFaVFiaG9MR2xqMUNDN19PLWpYRGdQQ0o4blZSVXc5Z25hMDlRb3FBdEE?oc=5",
+  "published": "2026-12-31T20:29:47+00:00",
+  "topic": "Macro / banche centrali"
+ },
+ {
+  "id": "a92025a742",
+  "title": "Oil top gainer among commodities in 2026, precious metals take a beating",
+  "source": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaDNYbTN4T2VVNXAwOGlXdFZGVDY3Vnd3NlRjTGIydzN2QWN4Mkh5Yjc3OTVMT2QzOFN5SHc4OU1nUXdCLWNHSEY1WWY3Zm9teC1hSktqeURkekcyNENuUkxCVFhoMEVIZk5POVRGNHFwQjNqQ3RNdnQzbE5KM203TVltVHFjWTRMWEZmMzNFRWRwRTdzZmhxZHVEanNRODc4V1JPZXNNQmFkdDRrMjRCUVpUQ1piQ2duZUE?oc=5",
+  "published": "2026-12-31T20:21:17+00:00",
+  "topic": "Mercati globali"
+ },
+ {
+  "id": "3cdfa5f49c",
+  "title": "Oil surges 7% as Trump weighs resuming Iran strikes",
+  "source": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
+  "published": "2026-12-31T20:03:15+00:00",
+  "topic": "Mercati globali"
+ },
+ {
+  "id": "94e2fc30c0",
+  "title": "‘The Rockford Files’ Review: A Private Eye’s New Guise on NBC",
+  "source": "WSJ",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWW90NGxRVVJHaEFvU1pTQ0FEQl9aczdEVEluZkt5QVhaTldTR1p0cmJYVmJjbC1WNWoyNG14QThEVThURlV5U0ZMSDcxWElRRjk5TUU0Y2lzYi15WDNGTjV2aElscDFTMVFjeWJNX1JGMXg2VHdyWEpjVWF5cEZtS2ZhbzUzZDRZc0dNcmRpNUE4NVVmczZHenE5OVpKUVRNQlJwQzJnNnY5N1VQVlJV?oc=5",
+  "published": "2026-12-31T20:03:00+00:00",
+  "topic": "Internazionale: WSJ"
+ },
+ {
+  "id": "414943fec7",
+  "title": "Dollar posts best year in a decade",
+  "source": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xYkRGMk0zUFF1WFROX2QxZzVQeWRtSmtIMnoyRkRVU2FQWHBwVnU1MG5TMm0ybkdfM05aM3R4VlRienJzNWMwRnE1ZV9vbVJGVFMxZjdaWDM1LTJ0elI0VDJ3NVFQTU9zSDdNV2ctazNPeDBRbFBRRVJB?oc=5",
+  "published": "2026-12-31T19:52:41+00:00",
+  "topic": "Mercati globali"
+ },
+ {
+  "id": "86355f7895",
+  "title": "Copper Jumps After U.S. Imposes New Tariff",
+  "source": "WSJ",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRHlzWElvc0l5TGJVazRlM2tYdHpQWEtGdUppNUFTWWVFMU1ibzlJd3REMVRsczhsYXgxaFlpX2psdExZc2pWR1gySmw1NzZzRXJEai1pR1BURy13VUJiUVAtMUxJN3JuVEpxUHI5eVdkdGI2NHJnT0Joa0FYMUNUOG1VYWZiOHV6RWJYSFNucWFZQnNxNjctUkhid2tjcWs?oc=5",
+  "published": "2026-12-31T19:26:14+00:00",
+  "topic": "Internazionale: WSJ"
+ },
+ {
+  "id": "aa0f43b23b",
+  "title": "Gold and Silver Suffer Worst Years on Record",
+  "source": "WSJ",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUmFrY2dTU3VjMXBfbkZpdVNwM0toS0M0NW9TVk9URjJZd1BIYk85V3RlZ3pyb0RaREtNd3ZqMDZGcDVJZU4xSjZiSTh4Z1VoNU9vWDhCZVRubi1lZzZUWjUwV3U5b2dxNkZYVUtxdG5fTEd3YnFmcnFRRE5jTERMN3hKWTktNUlZa2tvYlBqYldXUzFUdDNMV1M0RmZraFlkLWh5VEJRdF8wSzZwb0JhUg?oc=5",
+  "published": "2026-12-31T19:20:00+00:00",
+  "topic": "Internazionale: WSJ"
+ },
+ {
+  "id": "d4924e6dba",
+  "title": "Bitcoin Pares Gains From Year-End Quantum Rally",
+  "source": "WSJ",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeUtERE1yV3ZvWE42Q2tHeml6NWNfbVFxSjJOWXBQb1RkU21QVTdKcnMycE9UeThTMm9SVHBPeG9ULVNDVkNuVWVWbThoMDV1Nk53S2V5cGk3OG9NbjZvNGR0eEE1WmMyeGZ2amxwTnAzTUR2MWJmbEtvU3dGY04yVjhwUDhFQlFDeGdhWHNrcktBRkdBY3dVbXNJVkZOLTJYM0xSRW16bw?oc=5",
+  "published": "2026-12-31T19:17:00+00:00",
+  "topic": "Internazionale: WSJ"
+ },
+ {
+  "id": "468b4b123f",
+  "title": "US yields surge in 2026 as the Fed/Markets gets it wrong",
+  "source": "investingLive",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTGVidmt5RzZ2WXlFS2JzQ215WDVuSU5mYW85RDdwbWV1dFBTNlNxaUY1WGVNTTdxdF80VnI5OVE5Rm56QlVXOXBYWUJONVF3OGg4NzFtWGJrMjVEMU5laVpmYkRMRnRJRUh1RFZJMzBmX2lSWnhTVUZqT2JkdzdQdElzOExNWkl1UjRKaWczZkF3Zw?oc=5",
+  "published": "2026-12-31T19:10:53+00:00",
+  "topic": "Macro / banche centrali"
+ },
+ {
+  "id": "00285145aa",
+  "title": "Traders expect three Fed rate hikes by June as oil surge adds to inflation risks",
+  "source": "PrimeXBT",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPb2hNbHZGcEhQRzhPU0NZd2huTWY3cDlmdENKWGFCdlhweGh1SzlSMUZEaTlRb2ZjMW1tdW4xX0FnaVE4dTZfZnRYNlE0UmR6WHE1RkhZWjItYWEydTNrRHAwWm56UkVkTmJHc2prR2Z1TDdXeHUyXzBYTWFab3czS3hna0dwZUlPRmpjTUxLMWZBM3Q2Z1VyTTdTREMweVlUOXVJS3RUV0ZQdw?oc=5",
+  "published": "2026-12-31T19:03:14+00:00",
+  "topic": "Macro / banche centrali"
+ },
+ {
+  "id": "445467967a",
+  "title": "Australian private credit turmoil puts NPS under pressure as Metrics curbs redemptions",
+  "source": "KED Global",
+  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6RWJhdEVuMUJ3VzFzczVnU2E3SUJQSWRRV0JpM28xcXZDUDFiZUlrOEFCbE9MSkozWDZ6RmhTVUJpRTBHalhVMGxfZzhJZmpYQUlQNm1RbGZDbDdOM2ZzNk9KMUxfX3hTLW8teQ?oc=5",
+  "published": "2026-12-31T18:59:24+00:00",
+  "topic": "Private credit Europe"
+ },
+ {
+  "id": "ff3fa88978",
+  "title": "Dogs of the Dow: 10 High-Yield Stocks With Dividends Up to 5.1% for 2027",
+  "source": "NewsBreak: Local News & Alerts",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWG5tdlV4WmROVVY2cFl5dzUwWTRxakJ0NVEtdW9DWXl1VHFPYmxwN3UxU0NmZXFHUmVBMVV4S1htTlplOU54WnFsQ1JCOHpKV3ZjTlNHM1VBdkdSOHpnejZYX1M2VnZlU19CcXFScko5RmRac0szNmh1ODBFU3VqbFloWnJpWHpvcEY3VWJod1VxUlQzSHRwcEpKYUxNVm9rU1hWUThncFBMU1REMUN6U3d3eFl1SU5IbFA2RnRfVkUzRXpj?oc=5",
+  "published": "2026-12-31T18:35:32+00:00",
+  "topic": "LevFin Europe"
+ },
+ {
+  "id": "b8b1fb8031",
+  "title": "18 Books We Read This Week",
+  "source": "WSJ",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHSXB4THdRaUdkMWh0MFpDLWpoWHU5bjkycThZaUpjTjVpeXotX2NKVDY0ZldzcU9SdHR0Q2xlMFo3aDhVOHI2VHJNSnhOS2hCU1RXaXRya2l6RXo0T2toaEtPWDgwLUItSnptY3hOdl9zUWFXc3FaeGtqOEk0Mlk?oc=5",
+  "published": "2026-12-31T18:24:00+00:00",
+  "topic": "Internazionale: WSJ"
+ },
+ {
+  "id": "a9efaba3c8",
+  "title": "Private Credit Finds Opportunity in the AI Boom That Rattled It",
+  "source": "Bloomberg.com",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSVpPLTF6RXlQT24yQ0taN3JFa3RDaHVjMTU3V3NKQ3ktcExRNm1KUDlxbFYwaXdlSFRwNnBDc250YU9GTUU5eTVxY0YwV3NJc3dRVWNiOU9TUzRidWtQV2hVOV95eEZiaVRYNlZfaTYwdUtrRllta2ZHNHFrZ1NBZVIzcEkxQkVkd2lqc2R5Qk02aXJOOTFMUkd4WVJZVVFkVTBEbFRDMmw3Z19BQ29GSmZZM20?oc=5",
+  "published": "2026-12-31T18:04:00+00:00",
+  "topic": "Internazionale: Bloomberg"
+ },
+ {
+  "id": "a99bc6e7d6",
+  "title": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist",
+  "source": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMUtqc3J1d0VHZlZDOFFQdnI1WVVqODNwa2tNR3l3ZkU2Uk01LV9GXzdLX3MyV19xRGliN1N0emZSMHpkUUNRN2g5NmZaX2xGdGNfcXdoTEFHbG9WTDV2U0IyUTl1NXN4bmdScU8tbUJqYTA3QzcyVVVyamotSHhETUhVdTFlU09GOU5Na3lnZG5qWnBCVGNveEttYnB3TnB3dTJlcmpDdzZQc1JTZWJhd1JBMA?oc=5",
+  "published": "2026-12-31T17:40:49+00:00",
+  "topic": "Mercati globali"
+ },
+ {
+  "id": "7c1179b546",
+  "title": "Oil and copper jump as Trump imposes tariffs, US stocks pull back",
+  "source": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
+  "published": "2026-12-31T17:38:19+00:00",
+  "topic": "Mercati globali"
+ },
+ {
+  "id": "bc3ea7c32c",
+  "title": "Groq seeks to dismiss employee lawsuit over $20bn Nvidia licensing deal",
+  "source": "Financial Times",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRzdfWWRxRUgzLVllcHF5Qkh5eUdPYXlONGxXcF9xTEZZUFpONGVScGRuMmFwamdvNE9GYkJCYkw1UVl6aGp3T25lOWd4UjlDaTVLcURQOXY5N2djMnpybWN4VHRvZmJPbVhLUGdja0wzQXR4OGZTWlpUeUh6bGV0T2dDSG0?oc=5",
+  "published": "2026-12-31T17:32:38+00:00",
+  "topic": "Internazionale: Financial Times"
+ },
+ {
+  "id": "fe7a8019b4",
+  "title": "GPI verso il delisting da Piazza Affari: OPA totalitaria di Holding FM e Carlyle a 15,05 euro",
+  "source": "SHIFTS! Magazine",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdEQ1MFJkcTE0UnhoVm5YcXhkMjI0eWF5dE9rM0M5bXJqZUdMSDVLVUdkTGdmZ2ZHdFV3REs4VjVpYTEzX3ZULVdtQUZCaEcwZ2NxSkFRc3hJSFR1U3VSWmFZN2cyRjNvZlhfa0t0dkxXRDcwUlpoY0tKd0tLS05zR3NvRFBsQ0xDRjEtUWgxVQ?oc=5",
+  "published": "2026-12-31T17:19:28+00:00",
+  "topic": "Piazza Affari / EGM"
+ },
+ {
+  "id": "80b8d80c85",
+  "title": "Gucci-owner Kering discarded 157,000 bags, shoes worth tens of millions in 2025",
+  "source": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcW5uejZWYXFHcEhuaTZyaGZSQmxfeEVST0dtNjVJLTNxa0dSdW1JZUJMLW8yaEo4QWVnZ1lqMjNWdmducnhjYllzQXpwOWFzellVVVNnbGlMUmJKNzVod05Xa2tsczBCLXJOSzBIQWxsNks4MW12NEgtNm93dnFZOE1VZEZZYUowblBPekliQ253YzBsZ0RsdmIwTVlQbWxSRFAyYS05U0U3NEtKMTBtN2RmSlU3U2RDN3BCemFSOHN1amFxQmhCZDZIVlY?oc=5",
+  "published": "2026-12-31T16:58:15+00:00",
+  "topic": "Mercati globali"
+ },
+ {
+  "id": "da8a37c2c2",
+  "title": "Dollar may wrong-foot bears again in 2027, investors say",
+  "source": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR0I3LUk4SE5nVlZ0SmdUQjExQjh6LTZpdnl0c0tldzIyRkFMNE5fQnR2SGg0bXN3LXdaeTFFSG5WZWl4SzhPZ0lGOF9GU1B5UHYta3NPRHRiRjZNeU1oblJNeTEwRGcwdzV0UDJXbHNjUjVOMU94VHZuZ290bXNVMzhkMHNFRVhmY1FzdTRvU1BoTnFhWUZZN0NIb21UZw?oc=5",
+  "published": "2026-12-31T16:51:35+00:00",
+  "topic": "Mercati globali"
+ },
+ {
+  "id": "d7a4bd00c9",
+  "title": "Fed rate hike fears drag gold price towards worst annual loss since 2013",
+  "source": "Mining.com",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONl9xRHR4SkJ6VGU2T3dkaUFKdmk3SHpoZU1PVzdELUZJU3Z5WkNYSE1VUmx0M01NQlhkem5CN3RUbjNhWEJTc2NHSHN6TkJpeDAxOU51dmNRT09rQzkwTHluYnNHMUxkcXV6R25taDc3YmlLbks0cXcyU0gxUXQyQXVqVWRwaVkxRXVvS3cwRGYybmh2eG1oWkNING5ITTM3LWc?oc=5",
+  "published": "2026-12-31T16:50:19+00:00",
+  "topic": "Macro / banche centrali"
+ },
+ {
+  "id": "2ea25317c7",
+  "title": "EQT portfolio company Cerba HealthCare to change ownership",
+  "source": "BeBeez International",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQT0xETzU2aV9jM2RPeFVDeE5nNGpOS09NVHNBUkZ4RDRQNGxqeURTcE11SDZXX3NIX3lheXBNZkVyb21qN1pMVTE5X3JrSE9ueVhKT0F1c1h6X2hSLU5iUjM0d3ozekFBUUd5VVhsakJCdmFUVl9yQjhLbG0wZmRDa2J5anh4UG5sR0dYUG4tVW9jQQ?oc=5",
+  "published": "2026-12-31T16:10:32+00:00",
+  "topic": "PE Italy (EN)"
+ },
+ {
+  "id": "5757fec270",
+  "title": "Markets",
+  "source": "Bloomberg.com",
+  "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9pNktuQlgwVHhZeDU2dy1rU1VSOVhXNzlOZlJlbmxhTHJISGc4bW44c3p5elhUaG1iRnlMTFE1VXgtRmtGM0JlTA?oc=5",
+  "published": "2026-12-31T15:46:16+00:00",
+  "topic": "Internazionale: Bloomberg"
+ },
+ {
+  "id": "02ad3df89c",
+  "title": "Carlyle, GPI founder launch €434.8M bid to take Italian firm private",
+  "source": "Dealroom",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUzExbWxrT181RG9JblRLdFlmWkt4VEphUkR3Z3FvcmdOQ1JjemtTSWRwOFppSHVSOTNrejNWbjV2SElrcE1obkVfQ2F3aWxlUVZ5M2NKR083SHczZjdHVW4yYzhLVUdqUUdMdTJKdlhoZzcyNlhheUtQdmNPc2g3WURxTEZQOWl3VG9icnVEbS1JSVlvMjBnbXIzVVVYMmpHclE?oc=5",
+  "published": "2026-12-31T15:38:58+00:00",
+  "topic": "PE Italy (EN)"
+ },
+ {
+  "id": "21399679c9",
+  "title": "Finance",
+  "source": "Bloomberg.com",
+  "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5tRXBVWWtKVXBfSUQ2OXg0MlpITjZRWXN5TUkyalNDdVEtUnVmNDVROWljc251SzRYb3ZDMllIVkhkajZvbzFVQ3RxQlFtT3d0Z3ZoWmwtaGpjN05N?oc=5",
+  "published": "2026-12-31T15:10:00+00:00",
+  "topic": "Internazionale: Bloomberg"
+ },
+ {
+  "id": "d8dd63732a",
+  "title": "Carlyle-BASF deal shows EU watchdog on guard for private-equity overlaps",
+  "source": "MLex",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSkVLN3FVWU1DaUVJSFllaXY4eVJRdnhxVzJnTHF0TmVfOVpoc1poMDhuVThDWGw4Mkk5d1F6UWFaTGQwdDBoTGdsYmp0NGlYN2t4aG5kRW5IMGJJNi00UEw5aWdWYmdSUWQ5LXJjOEtpdi1DQ0VOeHA1b2NXREI1VHczRng4VlJYREhBTW15T2QwTzl5anE4ZVJoRWdIYU04N2tXaUlHb19UZElscUJmTkRuQjBVZ9IBWkFVX3lxTE94YlhuUWRqNGtCRkk1UHg1amFYVlBFek5WcklLYWFwRkpJM09ETURqdEJXdFNwb2x6cDYzd3owT0RBUEdtYUhVR0pMQUhVREw4S1RuWnVJV0psUQ?oc=5",
+  "published": "2026-12-31T15:02:48+00:00",
+  "topic": "PE Italy (EN)"
+ },
+ {
+  "id": "657b853608",
+  "title": "MS&AD Seeks 30-Fold Increase in Japan Private Credit Investment",
+  "source": "Bloomberg.com",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSk5VX1FpaG9KV01kd2YyWm9hZVcxaVhCUUplUlM1QUhTZ3RDTVFZbEhaMEhiaWE4aWQ3VmgzVDVRUHhxNFZLTDBUZTlGOEhiU3QtTU0zNV9ZV0JidV9zX0lOMUVFWWd0SUtxVE1VbVlURk9rWXRNeThYTEpvUlVxbVJPb2RBMXRzeDU5S1RZYzFSY1o4MjRoZWxNTTVZTF9aRFd2dERGSVpRVzhpWVc0OEl3Z0M?oc=5",
+  "published": "2026-12-31T15:00:01+00:00",
+  "topic": "Internazionale: Bloomberg"
+ },
+ {
+  "id": "d860c42f49",
+  "title": "Goldman Chief Offers Tough Love to Private Equity Managers",
+  "source": "Bloomberg.com",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNN1RJTU9XQ05xTXlsQ2hrZEE2TVQ0cVhuU0xCSDdEQUxFNG9sMEMtZmFfS0ZBSHRqZ0pNR01YWUl1ZU5wSmVhVHJvVVkwR3lnczR4NXJmMUVkUGItNlJkeUo2cGtZbURfNnRzeHdEV3R3Z3ZSdng3cGlWWFFibXZnU2VPSWFKcjJORm9vLVJUQ290S2d4TlRZbVFSb05UNEk1N0U0czVSdUY3M2dTMjhTS09yV1ZMQ2dRQjlVQ0F2SEtsR2kwTFdIbHFuS28?oc=5",
+  "published": "2026-12-31T14:05:15+00:00",
+  "topic": "Internazionale: Bloomberg"
+ },
+ {
+  "id": "2b4cbafcfa",
+  "title": "Standard Investment Research Hedged Equity Fund reports $921.1M sold to 101 investors in a Reg D 506(b) update",
+  "source": "Crowdfund Insider",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOd0NZVlBWdGtKbXFzV000cVliTUEzcmQ0U3poajBhb1RROHZEVjdMRHFFanNLWXJzMXBOWTF5dGI3THlNdk9RSWJDUXJiYThHZXRsejc2Z1h3NHZjbXhuRUdEYVhNRjFIZ3N5eVYwY0lycVFFMjVxXzZEY0xfSlVxbVdUUThYNmd4VThzUzdWNFpLVXFyc05FNE5JeUV1OVlyUHpj?oc=5",
+  "published": "2026-12-31T14:00:53+00:00",
+  "topic": "PE fundraising"
+ },
+ {
+  "id": "4ffe8ee755",
+  "title": "Banca Ifis: Fitch taglia rating a \"BB\", outlook negativo",
+  "source": "Il Sole 24 ORE",
+  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLVZQZU56LWgxc2lLcVo4ZGFTcGRhRFZva1RaQ1cyeDVrc1EzQVVpQVBqaXlXQVctYmh3dldQNWJabmJUNDZ0TDF5aHBNVmFCR1BGS1hoTEpJWXgyVDVqVUpnRWNuQll4TG9mNXF3dk5WNkpmcVNEMVVkNHJ2eEpaeGF6bkx0UE1ad1FVU0dVbTBKcXVVOVE?oc=5",
+  "published": "2026-12-31T13:51:29+00:00",
+  "topic": "Il Sole 24 Ore"
+ },
+ {
+  "id": "cba43d3162",
+  "title": "3 High-Yield Real Estate Dividend Stocks to Buy in January Including One Yielding Nearly 8%",
+  "source": "24/7 Wall St.",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcW9FbFZNZzVCeGdKNTFoR0xoUF84WktGQU9sNGFLdzJ2UDJNaVg4b2laTGg1WUY5XzJTMFk1alJNMW5RMllQb2J6b0I5bEtYT0pYYmFxSDhWSzNtOEtVaGxHcE4zU3gzdmpLTTJVQXZlNmh1TzJwdGt4eU5aUmJfemYxMUVncW96SHBZU211MGhGeFpMNXBfbkI1amVfbUgwYTh4RG1USFgyLWtxVFlhU1V2TVpyMW1jNkt0MzV0ZXJRQWN0cE5WMVo3Zm9NWHc?oc=5",
+  "published": "2026-12-31T13:47:00+00:00",
+  "topic": "LevFin Europe"
+ },
+ {
+  "id": "4f50aacac1",
+  "title": "London's FTSE 100 ends 2026 over 10% up, setting longest win streak in 37 years",
+  "source": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONGJQT1gwNHV4b1g4MzllbGlQUVlmb3VsZ0tHam1CVjFxOGhLR2d3UFVKN0pRWExrdnJnUW1KOWp4amhvNktMbmhVdUxvaGFad3dfX0FCZXFBazlLV3AzUUVYSmVGQlczaUg1cmhnVDNBTXJ5U1V5YjZRdmV4ZUtYUmktMlNNSHA3S0s1MTRaY1k0Rzl5ZjltVGZnajZQM1RrZmJyS2dadWRsZnVlZGZwN0lQZWhvcV9jY1N3?oc=5",
+  "published": "2026-12-31T13:46:49+00:00",
+  "topic": "Mercati globali"
+ },
+ {
+  "id": "2a6f405f78",
+  "title": "Usa: richieste sussidi disoccupazione +6.000 a 188.000, stime a 190.000",
+  "source": "Il Sole 24 ORE",
+  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQR212QXVLaElMRlVSVlpIblliM1BkdzhaUVREYTJLaWlPS0lxRTJzbVVPMGY5b19EZ3ZpZXJPWk90X1dCWU9QV01MUEc2LVQ5cGhZVEhGNGtEdkJyTklvQzlGa0FxQnNVNFZVTUh6bGdYNWtoMGZBSWtyYTVhZThLWGgwbmZ0MzRWZUZBNFUtNzc0YTd0TDVlc2NmQWhJLWZ5ZmM2dQ?oc=5",
+  "published": "2026-12-31T13:37:26+00:00",
+  "topic": "Il Sole 24 Ore"
+ },
+ {
   "id": "13cca4ea3c",
   "title": "Yen Weakness Keeps Expectations of Possible BOJ Intervention Alive",
   "source": "WSJ",
   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR2VtXzZNam1lYU1IT2U5MjR1ejhHMXd2X2ZnUlJaVExNYmUzd1Vwd1hvd2dHWHJUWWZDNGdzckdaRE1qM2tWRmVrZTdLdnhjYm5ueGVCZTF3MEpIU2Z6M2xwRnFaYnFmOE1MZHlvUG5wYVhnY2tmaWxIUjVnS09SUUVLdldMUjlSYU5telZzNUwtV1VISTJDMzVzQTNPVEk?oc=5",
   "published": "2026-12-31T13:05:00+00:00",
   "topic": "Internazionale: WSJ"
+ },
+ {
+  "id": "5e585678b6",
+  "title": "My top 10 investing ‘duhs’ of 2026",
+  "source": "Financial Times",
+  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5V29DUl8wbTZ0WWZLN2JPRVFlS3pud2NMNUYzZVBMbVNTQ1RpaFRjQUJLTEUwVHBXZnBHSFlCZ2gzejViTDhKWkdFQ01heFNsOGxocXdGR2Q4el9KVFJGcHhLNS1Bal9MYTZibS1tODk?oc=5",
+  "published": "2026-12-31T13:00:07+00:00",
+  "topic": "Internazionale: Financial Times"
  },
  {
   "id": "f5e5186e6f",
@@ -16,52 +488,44 @@
   "topic": "Internazionale: WSJ"
  },
  {
-  "id": "f03c947f2c",
-  "title": "Manovra 2027: cosa cambia per i malati di tumore in Italia",
+  "id": "49c4628a36",
+  "title": "Cina: Xi, crescita nel 2026 prevista al 4,6%",
   "source": "Il Sole 24 ORE",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMWhiZjVzcWJpdUR2MDMyc2R5X2tLS0JxbkdlWXhjazR3WXN0b2FpRmU5c2FhUEh3bW9NUkd2d0VVNWxDaHBVS3ZTNEZZUUo1VXJFYWdaTTc5MFJodUs5NHZMYUdiT2xvMExZSDZZc2t4WGhEeDNqQm1WNnEzUE51bW84dlJCMGNueDU4RElTZ0JGQQ?oc=5",
-  "published": "2026-12-31T12:19:28+00:00",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOd0V2LUhCSmJ3U3laOEgyZmZQMkxtNTNOUXlKcmFzX1lTU3ZaTFNydmJLR2lscGpwRzJKcmlkYlVFbGRaMnRhQWtqYTFhNG81SnlMNHJYMGF0V3BRdG93VUlHaWp2UGNWUWF1amc3UVNyZVRiRWFER3JPZlIyeVlMbWJHX2pCU0kyTXc?oc=5",
+  "published": "2026-12-31T12:04:24+00:00",
   "topic": "Il Sole 24 Ore"
  },
  {
-  "id": "7c1179b546",
-  "title": "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran",
-  "source": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
-  "published": "2026-12-31T12:16:31+00:00",
-  "topic": "Mercati globali"
- },
- {
-  "id": "67c73c3470",
+  "id": "3d35dcf592",
   "title": "The Bond Market Is Warning That the Fed Is Behind the Curve",
-  "source": "Investing.com",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeTdqcTB6aEVwU0lTU0xRbDVKMkp4YV92MWVTQ0UxWU9yeG16NnFUTlZWaXRPU292aUZLMkJ0Uk1JaGEyS2VDTnhUZEt4VHNpVVBkd3pld1d5WVpld2pwVERJekVxOTR2TjNaTHF1WjV3c1dQOXR4OHFWYXN0OThLOUZOeG85dW9BaXVkYkJJUlJycDZZT0VUcnFBOHlWQ2Z4Wi16bW5DYw?oc=5",
-  "published": "2026-12-31T11:44:45+00:00",
+  "source": "Investing.com UK",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQWNMOFRtVXo2cnBFQ2tXMXd0b3VMekFaLVFNMk10T09fUnBCTzJQUmlUUHZveVE2ejhsZ1BoMDJGZ0RvTHo1X1VHZjF3NktTbFEzYjJjOUhQYnA2b1h3YVZ3Q2tQZW93aVdRVWVtVy1WUl9GZEV6M1RObjJ1WVJLd01sc1NSSUNJNDRiTVRRWUVIenRwQWRDUjBRV29vdUxTSjBpWmx3?oc=5",
+  "published": "2026-12-31T11:41:00+00:00",
   "topic": "Macro / banche centrali"
- },
- {
-  "id": "3cdfa5f49c",
-  "title": "Oil prices up 6% after report that US is weighing new Iran strikes",
-  "source": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
-  "published": "2026-12-31T11:37:34+00:00",
-  "topic": "Mercati globali"
  },
  {
   "id": "80042dc1c4",
   "title": "Webidoo rileva Bee Local. Tutti gli advisor",
   "source": "Financecommunity",
   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9qcnFVcjRPVzJzcVpWLWpoenh5OWw4YnlCUXhrenVUOFRYcExSenBfLXVhcEdzamdRUFVzRHk5dk5DT3JLWEtzOUpkVFVBOHVGX0w3S3ZKVHRfQXdMTE9ybEhpOUxlT2VLOVFzSmhwSEdvLTlRNzExWl9TNA?oc=5",
-  "published": "2026-12-31T11:30:11+00:00",
+  "published": "2026-12-31T11:32:09+00:00",
   "topic": "PE Italia"
  },
  {
-  "id": "d4924e6dba",
-  "title": "Bitcoin Stages Year-End Rally on Quantum Consensus Hopes",
-  "source": "WSJ",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeUtERE1yV3ZvWE42Q2tHeml6NWNfbVFxSjJOWXBQb1RkU21QVTdKcnMycE9UeThTMm9SVHBPeG9ULVNDVkNuVWVWbThoMDV1Nk53S2V5cGk3OG9NbjZvNGR0eEE1WmMyeGZ2amxwTnAzTUR2MWJmbEtvU3dGY04yVjhwUDhFQlFDeGdhWHNrcktBRkdBY3dVbXNJVkZOLTJYM0xSRW16bw?oc=5",
-  "published": "2026-12-31T11:26:00+00:00",
-  "topic": "Internazionale: WSJ"
+  "id": "58a71b44c8",
+  "title": "Oil prices seen easing in 2027 as supply set to grow",
+  "source": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQanJmdWdaYkN0eWdpN3duRG1hSUZkSGl5QzRpNkZ2OTJkQmVFOWdFTzI0WUhlLXBZNGRPOFhGSW42bWV3al9jZzJMYXdwQWttSjhhVkM5ZVgwemlOVFIwN0xFR3l0cHlwTUpqTm8wM2tXQm9vQzFSaFYtRWwwdUxLZ0VLdzVzaTVLc2lxR2pNLVR3SE9kb2t2eS0tVQ?oc=5",
+  "published": "2026-12-31T11:31:00+00:00",
+  "topic": "Mercati globali"
+ },
+ {
+  "id": "51ba315297",
+  "title": "Pensioni, nel 2027 si lavora un mese in più. E arriva il salvadanaio di Stato per i neonati",
+  "source": "Milano Finanza",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVzZpcE5YTERQQmV5dDZCVWc3STc1c3I1LUZ1MjVVdEZlMjVTd05Ud3JxTDFQRDB5ZzlEVmVsblg4WU11SS0tVnRMa05Ob1FXMHllQXBMamtuZlROMjM3dHk3VE1wTkR6bGZ2YTZHNFotRWlzQnNWR0NzeUctSE1jSWI5c3JzRkFyQzNfSXhOZjJEdzZvTWJVNkNsRHZhdU54SThteWhIOGxKRUhyZi1PbnJuSHZvOWlRZG1VODVEX0FnZ3E1a3JONkx2SnZyWllqSmNVUUdLbmdUZw?oc=5",
+  "published": "2026-12-31T11:20:00+00:00",
+  "topic": "Milano Finanza"
  },
  {
   "id": "00b1a8c302",
@@ -72,27 +536,19 @@
   "topic": "Piazza Affari / EGM"
  },
  {
-  "id": "86355f7895",
-  "title": "Copper Jumps After U.S. Imposes New Tariff",
-  "source": "WSJ",
-  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRHlzWElvc0l5TGJVazRlM2tYdHpQWEtGdUppNUFTWWVFMU1ibzlJd3REMVRsczhsYXgxaFlpX2psdExZc2pWR1gySmw1NzZzRXJEai1pR1BURy13VUJiUVAtMUxJN3JuVEpxUHI5eVdkdGI2NHJnT0Joa0FYMUNUOG1VYWZiOHV6RWJYSFNucWFZQnNxNjctUkhid2tjcWs?oc=5",
-  "published": "2026-12-31T11:15:00+00:00",
-  "topic": "Internazionale: WSJ"
+  "id": "91d4ba2d7c",
+  "title": "Missing the cut: how Wall Street’s bid to revive LIV Golf unravelled",
+  "source": "Financial Times",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSTNSQVNHX3pzYnZITExwTm83bUttQm9rMlhCem16ZHpGbHF3ak1oOUFZYXVDQ0tpZVU3bTdCOUVsaDVQbjQwWkRhSGtJckxpMzZxWFVjSHhVc3REekQxQ2Y0WGYxbl9JN3dPMGVMekdiaDZUZmR6bkI3M29TVXBVV2NHZDk?oc=5",
+  "published": "2026-12-31T11:00:07+00:00",
+  "topic": "Internazionale: Financial Times"
  },
  {
-  "id": "7e9c38d0f9",
-  "title": "Fed tightening sets gold for worst year since 2013",
-  "source": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
-  "published": "2026-12-31T11:08:16+00:00",
-  "topic": "Macro / banche centrali"
- },
- {
-  "id": "51ba315297",
-  "title": "Pensioni, nel 2027 si lavora un mese in più. E arriva il salvadanaio di Stato per i neonati",
+  "id": "fb5c0045d6",
+  "title": "Ecco tutte le misure per le donne nelle 5 manovre di Giorgia Meloni: bonus mamme e sgravi, ma parità lontana",
   "source": "Milano Finanza",
-  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVzZpcE5YTERQQmV5dDZCVWc3STc1c3I1LUZ1MjVVdEZlMjVTd05Ud3JxTDFQRDB5ZzlEVmVsblg4WU11SS0tVnRMa05Ob1FXMHllQXBMamtuZlROMjM3dHk3VE1wTkR6bGZ2YTZHNFotRWlzQnNWR0NzeUctSE1jSWI5c3JzRkFyQzNfSXhOZjJEdzZvTWJVNkNsRHZhdU54SThteWhIOGxKRUhyZi1PbnJuSHZvOWlRZG1VODVEX0FnZ3E1a3JONkx2SnZyWllqSmNVUUdLbmdUZw?oc=5",
-  "published": "2026-12-31T11:01:00+00:00",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRmlWNGVRY2tPZG5OdVktNXVNcVZacHRIYzFKdzYxbWZVZ3RRWE1NR2tYRUI4LTVDSFFrQWZmS0thY3VLR20yVFlUSHUzdnlZQ2ZyYXRrcnMyZGxpVkRKdVk5Vl9MZ3NveFNwbExkWnRXdkUtdkZBRXc1LWFKZjF6UzN3ME5TbDFSS1cwNmNqdU51SU03MTJzbUlxX1RYTHR1RnBXOVRVTTJvX0J2Sy1rQnotazN4dWJ5M3BKVV9OZWZGdUItYWV0ZXh1TmJtUDN3XzdzdzAtWFlOZXFZNFExWEpmMzJYdw?oc=5",
+  "published": "2026-12-31T11:00:00+00:00",
   "topic": "Milano Finanza"
  },
  {
@@ -102,14 +558,6 @@
   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPY1VVdEtDNDlkS1ZfSmtSamVhQ1RwemRGODAxbDlWSmVzQXdPODhBZzJ5N3RzeXhla2FiaFNhVl9yYmR2N3JFbllYMkxNMUg2YXBfM2wxQmNYTjhSbDRPTWltTGVubWJVaXFqUzc0bnNkODBuanJyVE5uRmFNUjhtYS1iT1I?oc=5",
   "published": "2026-12-31T10:30:00+00:00",
   "topic": "Internazionale: WSJ"
- },
- {
-  "id": "aaf917879f",
-  "title": "Indian shares rise in year's last session; register first annual loss since 2015",
-  "source": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeF9pdHRsVEVKLTJxdFEtWU1KVlFqWk8yOThNV1hXQVNZbXRvYzJiMGZsMnA0UllUTGtUV2JZNmkwa1FjamVWNXVMejRXRzhBRnhLbzQxOGhxUmM4UWNfOWFpN0U3dXFoMDRjc0FWVUZVR19lZHFTUHBld2JFaTJDZkwxcThjOEZtaGc4VklpUk9OSW9BS2Faal9hOW9hR0lPalM3a2JQdnFKZw?oc=5",
-  "published": "2026-12-31T10:27:35+00:00",
-  "topic": "Mercati globali"
  },
  {
   "id": "c44a17d18d",
@@ -128,6 +576,22 @@
   "topic": "Piazza Affari / EGM"
  },
  {
+  "id": "3e4648a819",
+  "title": "10 Surprises That Could Sneak Up on Investors in 2027",
+  "source": "Bloomberg.com",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWWlwbmdlbFJiNXdIbEotQnhlU1pfOFJjS0JkWTBDeXFjcHhvUzlTeHdkN3JQazBCN25OUXBVaG91UlFVaG1PMk9tbmQwdUVwTkZhOGN3dDJCbXY4UUJLZGJHLS1vamo0VS03QTBhNTJGMmkzREtmaFlQTkZIV2dZMGo3NkVCdWRRTnU0S0tLSVNjVzhiMGVTOVdzM3FoNm95OGJpbjkzN3ZoZlU?oc=5",
+  "published": "2026-12-31T10:00:25+00:00",
+  "topic": "Internazionale: Bloomberg"
+ },
+ {
+  "id": "d4661d54c7",
+  "title": "Blume seals $260m fifth fund after extending fundraising to secure Indian government backing",
+  "source": "AltAssets Private Equity News",
+  "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQSml1WDZmUEhIVFFQUjRod3ZyRy1jYWZraW1QQVZObl9xS0JCbHRjQjQ4ZkVqMEJpYXg2T0tvTXZIQ1V5NWRLN3R2Zm5JZ2IxWU5OYjRxYmd3OE9XN1BLdW51U0F6R29TU3poRGRfcE9VSHJ6M3lPNEp4dFlZMGJYZjctNUpBRHRyYmRhaTFBLXNFcU5haldoYUpHUUd4OEZzZlF4b2NtSC1MZG8wczhnbHBvQ0pYMjhOTnZmNnF5Y293MmRiSTg5Z1dXMzVYbEktMUc1blBIMERrMy1aTWdGcVRkRXF0RnFDQmNLdkZLUWRLc2lac2hiOXYyZTZLWktkcmhHdjV3c01CR3Foai1ZcHJzeHBMd1E?oc=5",
+  "published": "2026-12-31T10:00:05+00:00",
+  "topic": "PE fundraising"
+ },
+ {
   "id": "03055aac7e",
   "title": "GPI, la famiglia Manzana si allea con Carlyle per l’OPA e il delisting",
   "source": "Euroborsa",
@@ -136,20 +600,44 @@
   "topic": "Piazza Affari / EGM"
  },
  {
-  "id": "662c27cbe3",
-  "title": "Markets in 2026: Bombs, bonds and bots",
-  "source": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54Z0pIOVdzYjJmaVJvVWxDUmdvSjRBbDhkR0MzQ0Z0dnJnNlE5MW9NajhHYUNPOTJXaTl0YjhyU3NnbmNjd3JxRmkxTXJGRURVWXRYRUFrdEc2Y2pHa0x6aWFxdkJVem5XUHFkYkhLVV9CcjVNNVBmdEtEWQ?oc=5",
-  "published": "2026-12-31T09:46:50+00:00",
-  "topic": "Mercati globali"
+  "id": "e1eebb14b1",
+  "title": "Oxane Partners Closes Defining 2026 & Enters its Next Phase of Growth",
+  "source": "ABF Journal",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdFBOMnNNY1ZhdzNTRklXeHRoVlF0bWMxMGpuRkszNXViYzk1Y3BROGd6STctX3IwbU1zc05rYzA0VVFpSTRBQ09zWnl5WWFVY1dLZGI0TUZtTzQ4Z0JZdnh5bkNJNUd6QlhkZXdqUVFoTlk5N0ZVOWtMOEFfX1JseXJPbFpSSVdXZUR5ZUJCTjlWMnRWXzl3aTVVUQ?oc=5",
+  "published": "2026-12-31T09:49:28+00:00",
+  "topic": "Private credit Europe"
  },
  {
-  "id": "1ae6d4fe7d",
-  "title": "Turkey says US must lift sanctions, restrictions after removal of S-400 systems",
-  "source": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQ3pzcnhVYWh0QWFrMkd1eURKUk9qdFNiSVBCekpCN3FrRURQZWVuZXZadHJYbFpZWllBamNYWTl1eFFCWk5vWWkweDBjMXkwSjJPeGRnZzBYTENleDJkNXFkLURjVGNKTW5BLVZMTUh4cy0xRjRvMlBaLUtkbEFGcEx5eWtRZUlSMDNTdGJkVWpLTDZ0VmhNTkxsY0FlYnJVdm1JNk9JYThIUlFraEpHLVo3bUVfV01SbkpuNVZRNjNzUzNwUDJWQ0l6dDE5anJtRnJ0aA?oc=5",
-  "published": "2026-12-31T09:20:04+00:00",
-  "topic": "Internazionale: Reuters"
+  "id": "581e0d29a6",
+  "title": "Orbit Capital triples growth debt fund size with €120m hard-cap close",
+  "source": "AltAssets Private Equity News",
+  "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxONjI3dVVjZUR3RkowUkZvR3NHYlpfN2UtTVdsOHNVSHZJbXBEMFR1eDN4VHJLaG1KVjNvOElEcE5OeE9IQ3Vqdl9NMFpiWGJhWTMtUmlEVFJoQ1ByOTlWWk1JdVJOb1d3VURjaURkQXh3VmE5NlJGTkR2bjlubVYxUzR4Rm4xenQ2WFViZ0NMaDhTMFpHalpkR0J4YTBQS0lBU1NWZE1wM2FvUTBjR3NvUVNHTGJTRjBNRlhNcXgxTUNIX0FEc2ZZNmxtcXEtM1JGVzV0VzgwV2UydmVUU2c3d3BuNDg2WTM0RzdGb3ZUV3Y2NHpnM1VRLXRUQ2lkajB0cm1ObnpUMV95WG1zWk40akhobG9xRFoxMW4xU3V2MzZ6aWU0UGZEV2xKWW5MTlNha1BDcHdGNXdVbVgxM09V?oc=5",
+  "published": "2026-12-31T09:39:53+00:00",
+  "topic": "PE fundraising"
+ },
+ {
+  "id": "0bda74d495",
+  "title": "Anthropic: Amodei, abbiamo resistito a serie di attacchi hacker",
+  "source": "Il Sole 24 ORE",
+  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeVRPckRGV1o0RkVGZm9TdlFUREhFUWxPQ0JHQXlvSHA2Qzh1Y1VRMTQydzJiMTl5d2YtWWowVVhFODhsNG5mTk54UkdPdDZ0RHhhSEV5QTNXRXAwT0U0bDM3MXF5UFhra010MnB2QWxPNXVJMjVpQWtvTVpzRDJMUFNBcUVHVTdSbHBndDFSX240eGhVTUNZVzRfQlp6dw?oc=5",
+  "published": "2026-12-31T09:37:31+00:00",
+  "topic": "Il Sole 24 Ore"
+ },
+ {
+  "id": "47f6a38da9",
+  "title": "Euro sotto 1,06 dollari: perché il biglietto verde continuerà a correre nel 2027",
+  "source": "Milano Finanza",
+  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUmhnV0RsTnNNRUJYZ0hwVU9PbkgxRU0tNEp5d3Z6M2d6bU5lbURFVUFGT1hPT3dRaVA1NGNtMkNBWkNKdmNGZ0VoYzY5cU1oSGFmYjVGQ3VycWhibkhNR2xGSHdZenJJQXh4bTM3aGlYQjZaVnU3NUFPYjMzM0MyVmszMVRZQlBMaE5xR0gwX0VuSGFPYmxMT0VMN2s0Uk91bU1mMWV4RlVpaXVmQnVEUGR4UE04Q0N4N0ZlckczZTZTZGpYMlA2SENldDI?oc=5",
+  "published": "2026-12-31T09:20:00+00:00",
+  "topic": "Milano Finanza"
+ },
+ {
+  "id": "074432d0ac",
+  "title": "SEBI tightens governance rules for AIFs, stock exchanges; raises investor approval threshold to 75%",
+  "source": "ANI News",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUC1vYUlxRmQ0U0I4aXhjYTBIeDIybE5nUGVrbVpjNjlmc0xyVklQRmhGYUZ6RmNYWm9DclRTRzFhX3VwTEJGM0NjcXgxbC1DLVMyaDllQzNIU204OWJkNm1GVFdTaDRoSU51WnlPbzh2UllxbERaZVROelJ6d05HMENxRHVUMFpNbkdTRkNOd1RHaWNRSGNLb1BlNnNYcmtHUDJaRk1wMU5ua1A1bnVPNG5mN1N2aGlINWlDbzA1OWpmWnFHb0VTbkQwUWtGU0EyYUJpdzZNSWNxREhOZnp3U193?oc=5",
+  "published": "2026-12-31T09:12:00+00:00",
+  "topic": "PE fundraising"
  },
  {
   "id": "65b919e905",
@@ -160,14 +648,6 @@
   "topic": "Internazionale: Reuters"
  },
  {
-  "id": "aa0f43b23b",
-  "title": "Gold Drops as Fed Minutes Boost Rate Hike Expectations",
-  "source": "WSJ",
-  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUmFrY2dTU3VjMXBfbkZpdVNwM0toS0M0NW9TVk9URjJZd1BIYk85V3RlZ3pyb0RaREtNd3ZqMDZGcDVJZU4xSjZiSTh4Z1VoNU9vWDhCZVRubi1lZzZUWjUwV3U5b2dxNkZYVUtxdG5fTEd3YnFmcnFRRE5jTERMN3hKWTktNUlZa2tvYlBqYldXUzFUdDNMV1M0RmZraFlkLWh5VEJRdF8wSzZwb0JhUg?oc=5",
-  "published": "2026-12-31T09:05:41+00:00",
-  "topic": "Internazionale: WSJ"
- },
- {
   "id": "f0f61c75a8",
   "title": "M&a: da Recordati a Iveco, operazioni per 74 miliardi in Italia nel 2026. I big deal pesano il 70%",
   "source": "Milano Finanza",
@@ -176,20 +656,20 @@
   "topic": "Milano Finanza"
  },
  {
-  "id": "2f5b673ba1",
+  "id": "ea317286d4",
   "title": "Global markets struggle for direction on final trading day of 2026 amid rate hike fears, geopolitical tensions",
   "source": "Anadolu Ajansı",
-  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNzVMNmVmeGNOcDFkdFZBYnZteGVuQTFNZUFYV2ppcUxWellZbXpxcHFON3hhMy1nZXQ0MnpIaWNrdzNXQmxPSlJKc2VIa2duLVBTN2RTd1lYZmcxVkVFemRQeGptYjNDM0FFUlNUYWhLMXBEdy1Dczhfb05lc1gxOVg2NFktb2Y1RS1wUWxMLWw2d3FKZndBZndKYU82YndiSEJoYWdnb0g0Szh3QW4teHBMenNSMjJUWHlyT2x5cEZoS2JBV25LT2FtQUJvTVIzVGdRRnYzd2NicWdHTk1F?oc=5",
-  "published": "2026-12-31T08:46:50+00:00",
+  "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZHJ3WFJXVDZnenFVOTRvTzNNMS1LenljSXNqQVBJTldWX2RTSktGcDFSSlh5YVBIQUFmWW4wR00tUlUzTkNBcWV6V0lfSWxHd1hWRmgtbVFOeXgzTzFHdGdZSGlib1hGTzY3SEV3aWE4c2dsM2dvZnJMR09rYVFFelBhZGMxMXo5MVRjazladGM1SjdvQldNdGtEYU15NjB1eW9CTFZrLWYxT3NFeUR2ZXl6Q0RhT3F3endmU0RHaXduUHJTQW1SMmxMaEc2bzl4NkU2WjJHWXRoOEJkNDdtaWM1Vko?oc=5",
+  "published": "2026-12-31T08:46:55+00:00",
   "topic": "Macro / banche centrali"
  },
  {
-  "id": "a99bc6e7d6",
-  "title": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist",
-  "source": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMUtqc3J1d0VHZlZDOFFQdnI1WVVqODNwa2tNR3l3ZkU2Uk01LV9GXzdLX3MyV19xRGliN1N0emZSMHpkUUNRN2g5NmZaX2xGdGNfcXdoTEFHbG9WTDV2U0IyUTl1NXN4bmdScU8tbUJqYTA3QzcyVVVyamotSHhETUhVdTFlU09GOU5Na3lnZG5qWnBCVGNveEttYnB3TnB3dTJlcmpDdzZQc1JTZWJhd1JBMA?oc=5",
-  "published": "2026-12-31T08:23:09+00:00",
-  "topic": "Mercati globali"
+  "id": "6401bdb66a",
+  "title": "Nessun scambio in una seduta su tre: Eprcomunicazione verso il delisting. Occhio al prezzo di recesso",
+  "source": "MSN",
+  "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPeTlUMnIzdFMtN0ZKRDJlbFRBWVdGc1pSamN6TlBsaFZVbFJPLVJOMWMtR21HSkpFOGdrazRHVzl1Rml4NkVzalc2WXNuTVRBOGRhc0JuVzZKdE1WX1Q1c1N0eExRcnRXbllvY2ZMa0tBblAxSHdIX29EZndJLTlSV3lfM094bmpCc2h3MTlhU01CX1pXcFpDS1poNEUxRUVtZHVYZksyWW10eXNFb0FYcUhxbTFmNDJFSUhJbzNWWjMtbW5nd3oxcjNMNlhEaVE1dWlXRGs2VHZLLXVlSEE3VGd5TERSTU1oWGVDcjdIT1ZWSExwTnRpU2IweC1mX0FlRDkxcVlaYXlGQQ?oc=5",
+  "published": "2026-12-31T08:23:32+00:00",
+  "topic": "Piazza Affari / EGM"
  },
  {
   "id": "ed891301a9",
@@ -200,19 +680,11 @@
   "topic": "Piazza Affari / EGM"
  },
  {
-  "id": "445467967a",
-  "title": "Australian private credit turmoil puts NPS under pressure as Metrics curbs redemptions",
-  "source": "KED Global",
-  "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6RWJhdEVuMUJ3VzFzczVnU2E3SUJQSWRRV0JpM28xcXZDUDFiZUlrOEFCbE9MSkozWDZ6RmhTVUJpRTBHalhVMGxfZzhJZmpYQUlQNm1RbGZDbDdOM2ZzNk9KMUxfX3hTLW8teQ?oc=5",
-  "published": "2026-12-31T07:44:53+00:00",
-  "topic": "Private credit Europe"
- },
- {
-  "id": "269c55b8bd",
-  "title": "Nessun scambio in una seduta su tre: Eprcomunicazione verso il delisting. Occhio al prezzo di recesso",
-  "source": "Milano Finanza",
-  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOV1RGWFptaTMySGZZeHJadm85aElzbkxQSjRJbC0zaUJyeUZBQUdmdW5UMXNleF9hZ0cyTEl1TVdib0JMOUZrNzRJUTNSVE5CeDVJU2dETVRPREYyd1VCS2F4c1dxWEQ5dWhOMHhkWE5vbHFWaDRUQmQtTjd4QnFCTmVVaDk5TUZQOEtYQWJNYlFhR0lGd3pKaWUwc3FsdkZubDNYWkhIRy0tUkVoU3I0YmhvOVdvUEJ3MDRneW9OXzY5aHg4aG9acUlxSG9XeTg2SGx2dEU0VEZGbVNZTFNzb2xSVjZKTU0?oc=5",
-  "published": "2026-12-31T07:40:00+00:00",
+  "id": "2ff8bc4fd4",
+  "title": "Piazza Affari in rialzo2026: Ftsea +14,8%, scambi amiliardi",
+  "source": "Advisor Online",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUUVqYUR0QjNCY2RWRUVGR2laOGlHR0otSGs5a0RDT0steS02b1pkVE92Z0cxSFN1bjdORmRZMk1MTFVzRk12eUNOcnp3Q2RqT0cwQ1NybndKb0lreE9qOFdVRmpETVJmNXZqNVF3Mm5KdDJBUnI4WEhrLWtPNXZ0SkRyQ2cwUXZPcWoxY2JtcWhGdUtIRXBsZ3lHMFZkalB4LVc5Q0xKd3hoN2FVSDczRFF1NUNaSnNRN0V0aVB1emh6a2dBUnMzTFpnWmpIWlVrUFE?oc=5",
+  "published": "2026-12-31T07:31:26+00:00",
   "topic": "Piazza Affari / EGM"
  },
  {
@@ -228,31 +700,47 @@
   "title": "Breakingviews - COMMENTARY: Private equity will become the face of AI backlash",
   "source": "Reuters",
   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc2E1Z2pRM0lqREFpM1ptWEZLVTM4a2F1MUxYNGdsSHpwUE1ZUkpUZTRJVEUwR01mNW1CR3NsY1gxVjlMQUtCMlk5a1pxa2gxZ0JsMVhCUHpvcG5ET2h2bXY2YWlzcG9BU3l2WnIzLVJMblloSlpZTzlZYnR5U2VpTlFsYkJpaWs4ajhCSkxkV096QTI3cHBiWEpRWE9SQ0VfbGNoSHRYWQ?oc=5",
-  "published": "2026-12-31T07:05:11+00:00",
+  "published": "2026-12-31T07:01:17+00:00",
   "topic": "Internazionale: Reuters"
+ },
+ {
+  "id": "c783f16555",
+  "title": "Waystone ETF ICAV - Net Asset Value(s) – Company Announcement",
+  "source": "Financial Times",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdjF4aHNmd0tfdjlNd2lSeE9HWVlzSTR4NXlQWnVnRUFobklQdGtpUWtiRGN2M0NoUFpFNGlpUEplTmlSRHJuWUIxM0NEY0c3Wms0SGJpX2xrWDF1Q0tydzZlRmwwRFpJRGpTWEJ4aXBBOG1UMFI2X201Q00ycHVrWXV6NWY0STZfZVhXdTNWa2I3TTdU?oc=5",
+  "published": "2026-12-31T07:00:00+00:00",
+  "topic": "Internazionale: Financial Times"
  },
  {
   "id": "82e516e50b",
   "title": "Japan’s SMFG to Get Control of Yes Bank in $5.7 Billion Deal",
-  "source": "Bloomberg",
+  "source": "Bloomberg.com",
   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZEdYakdkcVd1Z3hDRC1yNWxQajdKTmdTR2ZDQ25kZGQycl9rN3BqWnFreG5GRTZhcE1iaER0ak9wOEtaWDR5cmpoVmVVQjVKS2NwdC1lQmtZWGFJSUFXYTgzSVJwS1V0TXRWRDFpM2pzNVB0MVdiZGtHdmdqSXFRdlhpeWxzVWZjRVJJY1RYXzRBZXM3TE9IQmhvNk5zRWI4M3NIclBObUUtV2VJdXBF?oc=5",
   "published": "2026-12-31T06:25:00+00:00",
   "topic": "Internazionale: Bloomberg"
  },
  {
-  "id": "547183e99f",
-  "title": "Kering CEO de Meo apologises after calling Gucci's top clients 'crazies'",
-  "source": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVURXZkZ3RkJwUGtyaGR5cGpDVGQ0OTlLYmpVWG1kYXRkQjJ1eDltTFZsdlNHVTFPZnk4VHBsbk9tZGJPMG5vaDlfRHBrd2l3MWt1VktkRXlIdnctTmM5NEdQWnJ6T0s0cjUtZkVkdU8yRkJzbHJMai1rMEh3SUJ4U3o3NHVZTkMzT3pvUzVKdHJ2eXd6UTRvSlk0VDVBWHF5QXUzWkhwUzRZSkxMb3p2Zm1taldjWmx5WDhOZGxhNS1WSUJrRE5DZVV1UHZwcUxn?oc=5",
-  "published": "2026-12-31T06:20:52+00:00",
-  "topic": "Internazionale: Reuters"
+  "id": "8f63e57236",
+  "title": "Why India’s Business Dynasties Are Fighting in Court",
+  "source": "Bloomberg",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOY2dPc3haR0VRQTZBczVseXZIMjIzU1VIZ0VoOEd6UnZxd3Z6XzFHZVRneVJ6bEFWRzlTU3pUeW50R0VWUUNQN25TckRFWEU5NEZEX3dWcWZhZVVBeFBhMjFCY1IyYUxHOXRBazJkRE1Qdm9jOTF1Sk14UHZ0WUpVUkM2cEZZMm4xdHRhRnRZOW5KVkZubDMtUzljREdjLXlsSHEzWFZncw?oc=5",
+  "published": "2026-12-31T06:17:56+00:00",
+  "topic": "Internazionale: Bloomberg"
  },
  {
   "id": "b07d8bedff",
   "title": "Il fondo sovrano della ricostruzione siriana: gli Emirati in pole position",
   "source": "Il Sole 24 ORE",
   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPY3NCcjhITFJJNk9KYlFITTFLT0dZMlFNZFBzZmVYSDRIdDVtRi1rbWVuZXZrTDFTMVdzaW9uQ1lOMlROc2xzUzBLNUtsdl85RHN4ODBNcnlnQ3hqRklRX0YwcUs5azBTMXZhckNMZXhtRzF2QW9YWGpNV2hwZGFCcC1YUjhRdUYxSmpFZy0zY0ctN2NjVEJJNWFHdXpHQURCekxj?oc=5",
-  "published": "2026-12-31T06:14:36+00:00",
+  "published": "2026-12-31T06:12:58+00:00",
+  "topic": "Il Sole 24 Ore"
+ },
+ {
+  "id": "7d5ce8a806",
+  "title": "Morning note: l’agenda di giovedì 31 dicembre",
+  "source": "Il Sole 24 ORE",
+  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaENDT0JYN3d2eUdvR18ySVVLeWpiMHl6QWc0bWowT3hBWlNwemQ4b3BJVGlYYWhzY3BPYXFwd3pVejZkaXdaMGNoblM3SFFyWFBiWFhOa0NiYjczOUxwUWNQU3dJbUFseEhvUTJibDU3MEtxMS1MVnY3eVp2Yy0yZTRqcWVraWlsbmc?oc=5",
+  "published": "2026-12-31T06:05:30+00:00",
   "topic": "Il Sole 24 Ore"
  },
  {
@@ -264,6 +752,22 @@
   "topic": "Private credit Europe"
  },
  {
+  "id": "b2d6f59130",
+  "title": "It’s time to give maverick climate technologies a chance",
+  "source": "Financial Times",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLTFoa1pjUUZNZDhBb3ZWX2tJWTNoMk9ZWTdrc3hfXzJwVk5DaU1qR0I4T28xQVBwenliYnVLdVlqaFM3LUNKOFdJUThpOEtIeE1WU1hCT0VsSVljYk5GSEpIa3BoQVgyZlZPTVRJWWNraWEyNFRQRzFyRC1KUU0wcVZvWHo?oc=5",
+  "published": "2026-12-31T05:02:14+00:00",
+  "topic": "Internazionale: Financial Times"
+ },
+ {
+  "id": "7cce33a27d",
+  "title": "UK stocks’ biggest winners and losers of 2026",
+  "source": "Financial Times",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcTFKcHJnaTJrWTRzYUtqOFNubUJteDRxcUNuV3dJN1ZvSWtHR3RPaElGWHh2dVRFbUw1OUUxVlE4V0F0RlNqZlRBYnl2MWF6Y1ZqaDlWcVJZWUl0UUV0N2V1SVZaLUlBRG1OaS1mcGthbFpmYmkzN01HMzVLU3luNWZyVEk?oc=5",
+  "published": "2026-12-31T05:02:09+00:00",
+  "topic": "Internazionale: Financial Times"
+ },
+ {
   "id": "fbff06ee9e",
   "title": "Predictions for the world in 2027",
   "source": "Financial Times",
@@ -272,43 +776,43 @@
   "topic": "Internazionale: Financial Times"
  },
  {
+  "id": "83674a3239",
+  "title": "Should we marry for tax and legal reasons?",
+  "source": "Financial Times",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPY1NJZ2lfNF9mT25GbVE4d1hMY1VLaTctVzNjM0tDSWVOMUtBMTZzd0lfY1dobXFZeUVGWFNxZkl0cGd6RWRpWHJJbU5ORGJVVTNKa3BSS2hmSk9kdE9SVWhzemw3bl9ld0RqTUdveVFfU3BaMjhKSUZ2ZnEwXzhOMGx5ZUQ?oc=5",
+  "published": "2026-12-31T05:02:09+00:00",
+  "topic": "Internazionale: Financial Times"
+ },
+ {
   "id": "7779a82483",
   "title": "Sixth Street and Bayview frontrunners for Aldermore acquisition",
   "source": "Financial Times",
   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbzlKSzljQnc0d1JERllrN3g0S1k1SS00SGFReTF0bFFWQmxpTzhfWWtvdDMtN2pVb3FxN2dEMHFYdzRFeG5SWnhpQ3JDclFXUGZTTHRtUkhHb0VaM2RqeXlWRzNfeEhCYzhxbzQ2Wmt1bU16TDlyV09BSzBzc3FSWkRJMmM?oc=5",
-  "published": "2026-12-31T05:00:36+00:00",
+  "published": "2026-12-31T05:01:13+00:00",
   "topic": "Internazionale: Financial Times"
  },
  {
-  "id": "7cce33a27d",
-  "title": "UK stocks’ biggest winners and losers of 2026",
-  "source": "Financial Times",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcTFKcHJnaTJrWTRzYUtqOFNubUJteDRxcUNuV3dJN1ZvSWtHR3RPaElGWHh2dVRFbUw1OUUxVlE4V0F0RlNqZlRBYnl2MWF6Y1ZqaDlWcVJZWUl0UUV0N2V1SVZaLUlBRG1OaS1mcGthbFpmYmkzN01HMzVLU3luNWZyVEk?oc=5",
-  "published": "2026-12-31T05:00:28+00:00",
-  "topic": "Internazionale: Financial Times"
+  "id": "687be103ce",
+  "title": "‘The Day’ Review: Minnie Driver Faces a Bank Heist on Paramount+",
+  "source": "WSJ",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQjNnWFlDVWx1akNEZF9XUGhpTzJ2VkV2akRmS0NiTVhrNUQ0WUYxSmlQdXNMS2EyNjd1LU9OQ2g3WnhMVVZLTTlVaFc5RENxazBMeE1BZWFfSmN4UWh2NjNoLVVhMlFvelNTNVJjOGJsMGoxUGEzQXNqLW96SWhkV2hBM1BfQWFSY01OX3UyaXdFeVk4Uks3N1Q1OG9KWFBPMHhoOWZnZUJJaW1ja3ltV21uNA?oc=5",
+  "published": "2026-12-31T05:00:00+00:00",
+  "topic": "Internazionale: WSJ"
  },
  {
-  "id": "b2d6f59130",
-  "title": "It’s time to give maverick climate technologies a chance",
-  "source": "Financial Times",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLTFoa1pjUUZNZDhBb3ZWX2tJWTNoMk9ZWTdrc3hfXzJwVk5DaU1qR0I4T28xQVBwenliYnVLdVlqaFM3LUNKOFdJUThpOEtIeE1WU1hCT0VsSVljYk5GSEpIa3BoQVgyZlZPTVRJWWNraWEyNFRQRzFyRC1KUU0wcVZvWHo?oc=5",
-  "published": "2026-12-31T05:00:28+00:00",
-  "topic": "Internazionale: Financial Times"
- },
- {
-  "id": "c74a948223",
-  "title": "Ares leads $121.8bn December as fundraising more than doubles from 2025",
-  "source": "Alternatives Watch",
-  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZkdXVFA5MkN6TjVZT1NBem12aU9hSS1xZlpVdmxkYW1sYm45SEc4d2RzMTlWa0F2a3ZyZTRRdnZLYmRyNl9PY0wyTlVKZEpCWDhWdjBzUEpKZkxVcU1jM05xNVdIN1F5UGctaXd3amMtR2x4R2hpbi11SGVGblhPbUZvc251OEREUzBPZGFMd1NSYUY1aENYNFpSNlU?oc=5",
-  "published": "2026-12-31T04:44:41+00:00",
-  "topic": "PE fundraising"
- },
- {
-  "id": "41ee2e02fb",
-  "title": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
+  "id": "3257898660",
+  "title": "China's yuan poised for best year since 2020 as exports, FX inflows fuel gains",
   "source": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSTBJX2ZXMGRDYXhKYzdJbGZqUHYxdDlpb083cVZNVWlSRzlObWltOVRjam5wVW1NYmZiWTRlZFRUUnRkQ1E0S3dCalJOa3c2M0R0VnhsSlJ5YWloeTFBSnNFd2JsSnFrUUNGczJuNjhkN01fSDNfN0JMU1hpZGQwbmZPYWoxOEVfWWF4dGlKYWFZQjlSekRrT3J0LWdaaTBqSklEWHBKdDB4WEJ0WW9pNWZ6VlVKU3IzQ3pFQUJSMUxIelQ2R1E?oc=5",
-  "published": "2026-12-31T04:06:17+00:00",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcXd1VWJlOE8taDV4YlVJMTZ3ZzVOMy1uMDZFYkhFSUU2Nldza2VXNFprckQ2QnhxWkJNT1MyWDBOTlFOVVFCUFczX0t6aGUxVHZMOG1UWmlJX3NiRG1Ea1RqWGt1N0Q0VXFwUVc2dHI1WUs2R2dsWldXc3ZHbm8tY2hDN1AzVEw3WXBWVGdhTEN0QU15TWZBc1FIRnhjSlNGVURPNmJWNzdMZkRiam5Ta2FQeUFTT1o3anc?oc=5",
+  "published": "2026-12-31T04:12:28+00:00",
+  "topic": "Mercati globali"
+ },
+ {
+  "id": "897e4e583d",
+  "title": "Large cross-border deals in India's financial sector in last two years",
+  "source": "Reuters",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWXVxcWN3Q2U4bXhPcGVMaGFTSVZFMjhjYkN3MmdiM20xSzhnUEJLWU1tbEU1enZKWGVLTVdHeUVzbmM1aUhZR3kwakVHRlh4U0p5X0QzU2ZzUjlBUXh5ZW1tR0tJNHN1YnUwdEdYbF9xNy1TT3NoLWV6U1lEQktoNmM5NE8xcng2eXlWN1ExNXM2QmxLZDhEdzhRcUZsV2FoZFY2cUNqWGwtZw?oc=5",
+  "published": "2026-12-31T04:08:12+00:00",
   "topic": "Internazionale: Reuters"
  },
  {
@@ -336,763 +840,11 @@
   "topic": "Piazza Affari / EGM"
  },
  {
-  "id": "4bf74aeecb",
-  "title": "China state investment firms pledge to help stabilise stock market",
-  "source": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT29JRmhxUlMtOEx5bUlMMkxyTmhRTjNhRVlPc2VHUnZibEV6cHg3REh2OENIN0JSMWtUZDl3dEk1YWpCODJaV05HZnNVNlVSS3ZqOTZVSjJUaTJKYUp1d2xCMGNqMW5UaVBmVTRzUE9JRzVrTHNldWc2VTFwNmpQRTFZQmRMbVdpeEJKZ1dhSklDa2M5cGFuT2hGLW54cW5EWjBOZFdoRmZLZG1MQlJxUDZsZEM?oc=5",
-  "published": "2026-12-31T02:16:50+00:00",
-  "topic": "Mercati globali"
- },
- {
-  "id": "fa2a59a564",
-  "title": "Jay Peter Weir, Captain Goddard Private Equity Co Inc: Profile and Biography",
-  "source": "Bloomberg.com",
-  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJeTZ6RVRnM1ZzcXZFZHpZR2pmOFBOSGVVZ3dKSmRoTGlBMjEzNmd5R0RnUmNNajR3ZlZ4YnlFOUtKYkI1a0lmSFV5WC14bm9BdnF0cHlfMWRKRFVrN1E?oc=5",
-  "published": "2026-12-31T01:26:35+00:00",
-  "topic": "Internazionale: Bloomberg"
- },
- {
-  "id": "114f7f7714",
-  "title": "TCDRS commits $176m to European PE funds",
-  "source": "Alternatives Watch",
-  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcDVBYkljaWs0Qkdpc0FuNk9Ed05ZdWF1UTZvZGx6MVR6OUNqTW9jTy03QTJlczg5bzVJSmdwXzAyMkw4WTFzZlhrNmNKbGdMdGYwV2xKWDVEUzlrb3htbDdkOWpqMlJTRlZXZ3VSQnQ3ZG1HcWhUTnB3MG9BWm9pcWwwNkk2bGFVSGlUeXBaN0t5UzFrYzRz?oc=5",
-  "published": "2026-12-31T01:17:42+00:00",
-  "topic": "PE fundraising"
- },
- {
-  "id": "427a9552ca",
-  "title": "Look Ahead 2027: Large investors will return to commingled funds",
-  "source": "PEI PERE",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRnNnTmdVdkxQb05YUEhwRW52VU5ZNmJyWmRkYWJQOGRLYjIzOGZ0YkgycVN6QnhfckZpSnFsUTFtSVZlTFl4TWZSTE9OUG1KQXlOOS1HakR1YkJrcnRpZkJSOHBfcUVBQWVXWHFxaWNRSXFKRC1DYm5LcFROSDB6MFBoRXVpamZmTFZpQnVJLXZpbDNSZUU0aFJ6OVFyUEdacFRmVFBwWXlBMjM5SWc?oc=5",
-  "published": "2026-12-31T00:15:18+00:00",
-  "topic": "PE fundraising"
- },
- {
-  "id": "f38d2c55a3",
-  "title": "Private Capital Players Await the Quake after Tremors in 2026",
-  "source": "Bloomberg.com",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQy1HNHFhVmk3TFBjNEVoZmROMWJ4Sk1idEJfSDUzVDI2TXNMOG5KTS1CTUl3M1pHVUJWZkU1SEFUMzN1cE1zTmdYMzlFb1BDYmNtSFdfaktEUHNocjd3YVFoTUNPLXpXeW8xQWRoUWlKQzNJZG5IMUJBdXNVZ0xKbXpPQzRiMUV6aXhJaEJHTmk5cGJMa3Vmb0RmdVkxUGVFR2g5WmpneWw3bHZJVlUzaXBKTENkZw?oc=5",
-  "published": "2026-12-31T00:01:59+00:00",
-  "topic": "Internazionale: Bloomberg"
- },
- {
-  "id": "76fce79a0b",
-  "title": "Alfred Schreuder back at Club Brugge with 350,000-euro buyout",
-  "source": "Tu Futbolero",
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYlBHcUE3cElnVHlPYUF1Y3BDM2l2dGc4dFJBNTZMdjhEOUtZaVRoVlVCMzFhZVRfdVItMnJZdDN6TGZEX0g3WEYtQVZsdnhXcFZ1UGNVQ2Z3YU15V3hnRXZVT0hCOWMtQmk3UmxQTl9UMEJiN1VPYmdHMWlyWXM4QzZCS2lfUlB5aWQ2cWFuQWF4dDYtQm8yVkFvQzg2QQ?oc=5",
-  "published": "2026-12-30T23:27:20+00:00",
-  "topic": "PE Italy (EN)"
- },
- {
-  "id": "c15122d61c",
-  "title": "ABL Texcell Diagnostics Raises €2M in Private Placement",
-  "source": "GenomeWeb",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTnprY1ZCb2Z1dWxxcWFpZjRSYXBrbm5WS3l6UnNXR3hNQVBCcEFQS0tpQk1Bai1aSzNSR0VKSHM1cURsUTBqSzU0NUM3UjZqNE5wY0Nfck5OU2FoMUNFZkttVk5NVlkxTVp5WVl2NU5oa1dwS2pWbkJGRHVvZ3RFWjlqQ3VHLVJRZi1VZWZFN1JJUFJ4MExHUFR5UzB6ZlVLM21FU1lnN2xkeC1tMG9jZmNRU1I0UQ?oc=5",
-  "published": "2026-12-30T22:40:00+00:00",
-  "topic": "PE fundraising"
- },
- {
-  "id": "1e90c8eb08",
-  "title": "World shares stay down after hawkish Fed minutes, oil drops",
-  "source": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
-  "published": "2026-12-30T22:04:56+00:00",
-  "topic": "Macro / banche centrali"
- },
- {
-  "id": "db567eccb3",
-  "title": "How a Cerberus Company Won a $10 Billion US Army Helicopter Contract",
-  "source": "Bloomberg",
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOY29zVXphQkJYMXgzZVpNaHR0QkRtWkgtUll5T2VjeEd5YllkRF82SFJ6SWNvVW1wMkllUy1iemRjQjJLUmJXcWZCN2VGcWxLQ0NEWnkxWjBUblB0bnJUcExsZnVSR29iSmdMaHVOWWJTNDhicThrbm1oRWs5d1BsYmVJSDBrOXRWbVg3eE1DZVV6emVoQWNOclBqQ3NNbzNEcGJQRDREZS1GM0VFeVVCS3lpRQ?oc=5",
-  "published": "2026-12-30T22:00:22+00:00",
-  "topic": "Internazionale: Bloomberg"
- },
- {
-  "id": "9879c8e1b2",
-  "title": "Forex Today: King Dollar reigns as Fed signals more rate hikes",
-  "source": "FXStreet",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYkllcXJmMDcwbWpyeU9HenlnYUxaNms1SlNKNnZsM1pxTjUzUmhPWjZIbGRyTVNnNGFlUTZZeGY5dURCal9neC1PcTVZUVhPS21USlpIY0MyVVVPLU1QLWQ5c0dNYkxvZVR2M1V4QTNHbXhWUzZid01ILUxaczBvdjRhTXhSZXpEVkhDdjJ3OXF5VzlzRVZXdXV5SzgwZ0FRTEstSWZnYw?oc=5",
-  "published": "2026-12-30T21:49:10+00:00",
-  "topic": "Macro / banche centrali"
- },
- {
-  "id": "c48e014465",
-  "title": "CCC Intelligent Solutions Cash Buyout Wins Stockholder Approval",
-  "source": "Securities.io",
-  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPc29ablVuNmVqUEI1WnBKdnFRN0NPVWM1Nk5IYmxBOUVIRjJHdHZ2REswZGZCT3pQWWw4eGFOQmV4RjRreFY3eGpvZzd5T01LalZaOW44WkFiVndXY0dvbEhfTXlBV2FUUXlMTnh6RjIzTU9taUhaR0tROU1KNzRYcDRhekw3TlB2cmVyMURSanVEQkE5?oc=5",
-  "published": "2026-12-30T21:25:04+00:00",
-  "topic": "PE Italy (EN)"
- },
- {
-  "id": "ef3d77ae12",
-  "title": "Form 8K AGL PRIVATE CREDIT INCOME FUND For: 30 December By Investing.com",
-  "source": "Investing.com UK",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcVpFU3NSQUlKamZNajlEZWtYSUpVQUdwLXZoTHQ0R3c1aTU3bUM1UG8zWEYwYnRLMDZGOG5UaDAxWVJoRWN4Q0FPT0JmTkh5Z0V2TWFzcWdFQ0VJWUlLcVJfSmhCYlBuRWFHZktmZUYzUUl2SU8ySld0bUtTbEk5ZkJNeVlSVWE2Zl9IN0t3MERCQ0ZwanNtX2FmdWFrT2pGdEZVdGFXWjE0NjRvMFVvVk96dHVNQQ?oc=5",
-  "published": "2026-12-30T21:06:00+00:00",
-  "topic": "Private credit Europe"
- },
- {
-  "id": "57911f0aff",
-  "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
-  "source": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
-  "published": "2026-12-30T20:50:41+00:00",
-  "topic": "Macro / banche centrali"
- },
- {
-  "id": "7aa791df7e",
-  "title": "Gold price tests $3,500 as Fed minutes fuel more rate hike bets",
-  "source": "FXStreet",
-  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUW5yNTFqaUVoMFkwTjVvT1NSRm1obVFEUXlGZFplUmEwQVpvWW0zdHRzNGU2ZGsxcU8yeGxlV0t0d2psX1VObEFiRHhTbFBib091T1NndUpzYmJpY3ZaVFdGY0NZc2wzeEF5MDZFYXRIM0hYSWw2MDRKX2VPd0F1bW1OY3ljQ0IwcVR5VnlkN2ozenlRTV9pcHk2bmxvblF0ekcwOWtOT3E?oc=5",
-  "published": "2026-12-30T20:28:56+00:00",
-  "topic": "Macro / banche centrali"
- },
- {
-  "id": "ff7c842a2d",
-  "title": "ElevenLabs Announces $300 Million Employee Buyout",
-  "source": "Brief IA",
-  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZW93UXFkZzRwbW5vcVlrMUhRdVp4TzdUM01CT2xWWDVzejhtZnZVQ0hqVENVb1NzMmZnMTFxU09iLWFna3VQSXNTelpuRnhVVEFrVW5mZDZVWTBkNDV0MHNNdFk1OVB0Z0N6a1dIMi1vOGUxemQyVFZoWmRQdVVJbFoxSGU4bUhkdmc?oc=5",
-  "published": "2026-12-30T20:11:29+00:00",
-  "topic": "PE fundraising"
- },
- {
-  "id": "61aaf49236",
-  "title": "GamaLife Italia (Bpce) si prepara a prendere il 9% di Banca Macerata",
-  "source": "Milano Finanza",
-  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWU5obHRTX0QyNXdzVlhFOFMwbUJOSWczR1NVXzhKdVhPZjU0RWhYX1pnOS1KYi14VGRjVEF3MlV4cDRDdnFHSm52Zkp6cHE2Z0VmaERIdlhuZHdNTWZSd1E5OWFrOE93YUxZSkh4ZThleFYxdXhpd0h5MjR0ZHNNUW9qdWtWRTFEVGxtTEpoOUN0Q2QyLURPQkU3aVdtMFNqQTZZZFRIRXoyNjBDNkFhcTB5Yk52cU5ldXc?oc=5",
-  "published": "2026-12-30T20:00:00+00:00",
-  "topic": "Milano Finanza"
- },
- {
-  "id": "f8a078ebd7",
-  "title": "Fed Officials Worried This Month That Inflation Progress Has Stalled",
+  "id": "525864cbc6",
+  "title": "Turbulence in the AI Trade Has Barely Dented Wall Street’s Optimistic Outlook",
   "source": "WSJ",
-  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYUJRUXQtUVllaFJMYnFoR19WT3BBcGY3Q1pMVG52V3RuM3pWWGJiN1MyOHhCcU9HN1BNbU80STJyWHlYNWNoTWNTY1c4ZzRHNnNsV0VkelMzekNkMjFGZm9semdKOEpHQ3dTcVZNLTl1WmRzN2Z3a283dTd5ZWFOa2pISHBYamxYS2NNU0pIYWU5NXd0Q09FWVlkZzJXU2E4QklYTnlRU1VWOFY3bjdVTzB1Y3JPUVhEVklmQlpn?oc=5",
-  "published": "2026-12-30T19:54:00+00:00",
-  "topic": "Macro / banche centrali"
- },
- {
-  "id": "c24fa9a43d",
-  "title": "Fed Minutes Show All Officials Supported December Rate Hike",
-  "source": "Bloomberg",
-  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVU9UZVZ6bzFTQThieVV5b1c1Ri0tUnFxV3IyS21sUmprcnJHTTJ4ZFBIWVRpajBUc3FHdEpkTF9GN1FVbjhubVlrcG1ES1pBVUFCNnFINklkRmZBSW8zczNpbHpaQzMteWxCdEZVOW9MNnVKaXBjdTR4QzkzRTdiMVBhQTBBWXZTMENPbTRiT0Ffc1FlRV9JMnVLMDhfOEhhSUVKSVpMajB0UXkxRlFz?oc=5",
-  "published": "2026-12-30T19:53:10+00:00",
-  "topic": "Macro / banche centrali"
- },
- {
-  "id": "dabf74458c",
-  "title": "Oil down 3% as US inventories rise, prices still up sharply for year",
-  "source": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYWVYdEthQ2VLSmltTnZKdWpyTDRqUVlqTkt0V0tGU25EZ2tWdHI2NHJCQUs4Z2JuQUg0Q3IzTjdSdmJMRURESTZ5c1VyMjFzMFMxSnctZGtLa3hhczdnV0VrWERJdi0xSnFJZ0liRzVZcHpUb2N4cEw2NDhPdTA5dUtJVVZPNTBEVUViRndaSXd6akZxTEp4M3FGWXA2aEFjb0tnUVNhM0d3NnhDU2lZTGpyYTM5eWVDVWNN?oc=5",
-  "published": "2026-12-30T19:49:48+00:00",
-  "topic": "Mercati globali"
- },
- {
-  "id": "5a63822bdb",
-  "title": "Prediction market traders are split on rate outlook for 2027",
-  "source": "CNBC",
-  "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOR3NvVFQxeTFNTGYtMzBnMUJIN3c1S2Y0Z1hvQkg3aGpRcHpITVVZTktaVjQ5OG5IREZCSnU1QlE3MHlKMEFXb3JtMGdiOWprMHNOUmZZSzNhRTNRVWlFM0M2NDhUYmdqN2RROGdmclU2NDhIdnM5TXhBRk0wUFZQN3AzRFRuWlJyVXNrRGdidkdqRnZUQlY5ZkJWeUtid9IBowFBVV95cUxNLXAtSzJUQy1DbEdVSVNuNnQzZ3FlVllvSDhzcUMwZjJYNUtPa094MldSZkdkeDZHQ0xUdjVBd3FNZUFvQ1NwbHFVbEM2M0t6VC1KLVhFaXFyaHNvN0N4NDd2RkRJdGdVU0FhX255NllNODVvcXdFS1FhbndsNi1QZUFGUm9pZjVMX3hVMzY1UWwtbE5GNkNMREoxZWk1UlhNcnhz?oc=5",
-  "published": "2026-12-30T19:47:49+00:00",
-  "topic": "Macro / banche centrali"
- },
- {
-  "id": "ef07fe2101",
-  "title": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
-  "source": "MarketWatch",
-  "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPU0lzV3d5OUFmTVVIeHBNVFJuVnBSbTZmMjlVTGNVM1gxMU1aRWRIbWhzUG9nMWt2akFWVWx1Z3l2aEhMaVhuVmpwRWYxRkJIXzkyQmZjQWdNNFZHQkgtN05OT0tTTjBMdk16RUVrRnV0S0h5VVEyNVFJMUVRQjdlamZIQkxXZGpHLXViMFhPdjlPY1U4ajloT2NqXy14ZU9QRzl3eU9DalMwRXQ5SUV0NHB3T2lxX1ZaRFlIUEZSQ0JQOXZaX1I3dWprS1haSEtZNVlhTzJPMTF5cmNlcEhQQzNZMUs1eGpfMmVhR2FwZjk2RU5XZ2VCbnYzdXltUlNZYjM1WA?oc=5",
-  "published": "2026-12-30T19:42:00+00:00",
-  "topic": "Macro / banche centrali"
- },
- {
-  "id": "82954da98f",
-  "title": "5 High-Yield Income Stocks to Avoid in 2027",
-  "source": "Investing Daily -",
-  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR1U5Q0pWWkxpTnd0U19mb1dlYUlKSEJkWlpvUHBxWXNrWmROYU1NUnozYzFyVEJQSUk3d0RaNzdNeDFWQkpfYVIwWXA5b19nNDFlMElFaFE2TjJjakdIanBidVRjemVLZDEycXZRQ01OdkhTcnE2UV9Ra1UyZ1BMaWtYbnRuUjE2dlE?oc=5",
-  "published": "2026-12-30T19:12:01+00:00",
-  "topic": "LevFin Europe"
- },
- {
-  "id": "aeb480390c",
-  "title": "Fed Officials See More Rate Hikes As Inflation Progress Stalls",
-  "source": "Forbes Middle East",
-  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX1YyOUpXMGVpeFY4MUMxMmdPMHZYa1lzUXI5UmlDM3ZMWEpaZU5HY2FkOUZYckY5cThIRlhicUQ4bGE5ZlhoaElCVFhLRGJJdmVPcS12VWNSUjZYR2M3dG1MVmV2UnN4d0hFQ0l5Z0d5QU9vVi1LNnVjSHIzc3pQb0EtZVpQU1FrdGwzRmJNYVM4ZkFMaktwOGlfYkR4TkZqcExUcUxqYlQwWHFxTVU2N1R3aDR6cFIzRnc?oc=5",
-  "published": "2026-12-30T19:04:24+00:00",
-  "topic": "Macro / banche centrali"
- },
- {
-  "id": "39eb3280c7",
-  "title": "Huhtamaki expands European molded fiber footprint with the acquisition of Grupo Celulosas Moldeadas",
-  "source": "BeBeez International",
-  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZDE1RHRNTm53RlA0UG8xRFdMMlk3aHRpUGhWNEllUnF1cHRRZ0ZBWktla2VXT1RpRi1EUTN3bmdpZ1pRZ3g5a0ZNcFhuaG9xSEJyOUxHX0h4N21ITmpHX3hGc2V1WFgwMnZjb1N5RXZxOVl6MUZ2VU1WVXJ6NlBhOUlGTFR5Y2ZvX0VJcGNTaFFuSUxVQ1JTaHJSdEZBbHBQMUlUNXBQcmZDUWtJbUdQN1pGd1hCd2RhMEtoQk1uM0ZIRFpnU3l4bA?oc=5",
-  "published": "2026-12-30T18:45:07+00:00",
-  "topic": "PE Italy (EN)"
- },
- {
-  "id": "a487f863e4",
-  "title": "Investors eye space as extension of AI infrastructure bets​",
-  "source": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVlZ4ekw3R0NpbU1BcWFjcmRmejdXdDVyQ29JTDdBYTJoN3pycDNhcFhYZUh0cXZFVTNYU3ctc2VaX0FfQWxmVmIwU1dYTDNZNGlSY1NLcjRNcjdvVjVjb18wZmxicldNR2doWUk3ZU1fTDU4QmpxU21TMVI2aXZ4ZTd2MlpaY1NTeEMwOG14XzlMal9RNndsLS1vSG96V3Fpcy1abnpLQ1g?oc=5",
-  "published": "2026-12-30T17:45:03+00:00",
-  "topic": "Internazionale: Reuters"
- },
- {
-  "id": "2abb0a2863",
-  "title": "Coima ufficializza l’entrata nel progetto di rigenerazione di Milano Santa Giulia",
-  "source": "Il Sole 24 ORE",
-  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYzVOWUxQOVZQVXZaSVBwaXNKQ24xYW0wZXRkTzRkT2ZiVzdIXzFPU0lnNkVZZTJmd0R2T3g3bHZTWlBkdG00eGs3aFBNZXoyVWdQbm1Da2toUTM2OFhxd0w4UWY2NEpwRzl1akdzenBFVW9jNGtweURWZkE4MFVtNl9mWHJJTUItdHpkX3BOYkhVbUU5Y3p4UENYdjY2dVpvaTIwTllVZ0tJVkU5TjFZbFVn?oc=5",
-  "published": "2026-12-30T17:35:14+00:00",
-  "topic": "Il Sole 24 Ore"
- },
- {
-  "id": "9a94318be7",
-  "title": "Milano Santa Giulia, Coima entra nel progetto di rigenerazione urbana al posto di Lendlease",
-  "source": "Milano Finanza",
-  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMkFKbjBHWFdoVC12c0NuVVdhTmNaaGtvNWt0b0V1WFdVV1FTT2VocXdqYXlvQmRzcFg2ZUpCS3Z3SkRaVXRPTVh1RThJSmM0SzY4TWRaZ19fWlB1Um9JbkZJbjJWVVFTbUJQSDhwOXlvX2VQQ3E5VWV2ZlZ5RWF5TWFYR0N4Wk9mNDJfYkxDVXFTeS1ReWFSeDl2LXVtV3F4NzNyU2dReU9WWmhDUHRVT184dVdDcEtnVVlwNDY3bHZsM0UtRmFpVVpmcTFwVktZb040dmFBZGxXYTg?oc=5",
-  "published": "2026-12-30T17:30:00+00:00",
-  "topic": "Milano Finanza"
- },
- {
-  "id": "164c635f0a",
-  "title": "Zydus and Formycon sign exclusive licensing agreement for pembrolizumab biosimilar FYB206 for European market",
-  "source": "BeBeez International",
-  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOS0psYlhRd0FYSlBBVmJ1Uy1wbFBiZjYxY0J6ZlBsRlNHcWhuMXhNSXdmTV9QS2M2RkZObUYzUjZPUUlsVTVFQnVLVXp6enVQd25NQlU5NnU2TWlJX0VXcUFpenlwdzRRT29jVGM1endsUE1TcExUYkRmUWpZRnpCbG5Ea0Z1NHdPdEQ4U1ZCWXB6ZnRaajF4cXduUHVzSkNrX2xpQVRYY2FhQVpDOFZCRkNIRkc2Uy1FME9hY3JtNWpla3RHZzlxU1hwZl9KMmoxMHRXYlZR?oc=5",
-  "published": "2026-12-30T17:14:46+00:00",
-  "topic": "PE Italy (EN)"
- },
- {
-  "id": "152e32d6b2",
-  "title": "Westbrook Wyddial European Investors (Feeder C) reports $49.8M sold to 2 investors in new Reg D 506(c) notice",
-  "source": "Crowdfund Insider",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUVhIMDJHR3pYc09qdTJsTElGQTFtOHJFWUNqWDVRcW8waEpqT1VlRE1aU0RjQWFFX2prSzhnQ1MzMzM1UXg4SllfYkNIVFc2RTVaVGNTdzQtWDRBenVwZVJJQi1acTNlRV9OSEstcWpMWHVvV2k1X0haRkVieWFuSzVLS0lrOEl2bTRLeEVTcjRVRExRZF9HbUliUDZINFBjYTluVQ?oc=5",
-  "published": "2026-12-30T17:05:01+00:00",
-  "topic": "PE fundraising"
- },
- {
-  "id": "6f3f257f29",
-  "title": "Ultim'ora news 30 dicembre ore 11.30",
-  "source": "Milano Finanza",
-  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaUhuLW5ST2M0SGtOTnh0MTRmeWkySy1WOHE1cWZWWVpoY2w3MzNUaUVmYU9QcTlFN1JCYjdubzZMSHdPcndsOV91X0ljTWVmZzhhR1QtNTluYjc1Q25oTU5xdkR0YTU5NmhHUmVid0dLTVhYVjNGRW1KRDNjRnp6VVdGSTFfS1B2?oc=5",
-  "published": "2026-12-30T16:26:31+00:00",
-  "topic": "Milano Finanza"
- },
- {
-  "id": "9ea65a856f",
-  "title": "Piazza Affari, i 5 titoli del Ftse Mib con i dividendi attesi più alti nel 2027",
-  "source": "TradingView",
-  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBXTHB1VTlwQXQtX095X0gtRm9xVmhidURfc2lFeFNzanJ2UkV1ODZSWlhyckJ4NnhqdEdPRVVUMUVjeVZtVVlyRUxIOXA5Z2dTaENpLW55eWIxaXJwRGprdU1rTGthV3ozblZGY1ZFbw?oc=5",
-  "published": "2026-12-30T16:00:25+00:00",
-  "topic": "Piazza Affari / EGM"
- },
- {
-  "id": "d743b2618d",
-  "title": "Spanish private equity looks to 2027 for an exit recovery",
-  "source": "Iberian Lawyer",
-  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Gd3Z5djRZSHhSS2ZzMFNtX1VlZUwwenZubW9LT2hvT0Z2UXAyeUdMdHAtUWhHVU81anVCX3Y0RXpDa0wzOW4xYllucHF0cVZ2dzdoY2tsSFBsaTVhMS03V2lmMTdzaVh2dFhFU2Z6U19uc2s1ZG4w?oc=5",
-  "published": "2026-12-30T16:00:24+00:00",
-  "topic": "PE fundraising"
- },
- {
-  "id": "bfe39b43ec",
-  "title": "Russian drivers face the price of Ukraine drone strikes",
-  "source": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQm03S2VzT3VvTVRPN3lYN0lfNTgzVnhDVFhMMEZuY1FWRmJPakplMWE4ejdUNkdaYU9yZ0Z6VHBZZEU2eFZxQWp0Qng3UlJDakcxWm1lZ2lxX2NLQUVYZGFUZUJRZWxjb1VFZ0dxQ3FlM3ltVVdXRTgwUDZwd0p5VFFEZVdDWkNVR2VGMnROZzJqNWMwbFZ1UXhzMm1nZnV2X1E?oc=5",
-  "published": "2026-12-30T15:57:18+00:00",
-  "topic": "Internazionale: Reuters"
- },
- {
-  "id": "1dc924b75f",
-  "title": "Heaviest snowfall in decades kills 25 in Indian Kashmir, authorities say",
-  "source": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNb1QwSHVEbHhWN0g3TnE3RWpOaEthM0ViYmpYNkxxOGJ6dFZ4RVFqQk91ek10UUx0bjNOZ2RaVDY4U3JQbVdLeWF0Ry1zY01mbWRlN1RtWmNqNWRYWkFDaFZBUjEyNENEZTNHVDFRLTVYb0xDRWJKUmR2aWxaOWVtaWtnYy15dGdFTThRNkFnU2U0amlLd09qclZ3NmJwdXJJQ3RBeEhRY0pSWUZ2WTJSRUJXZmpVZUY2V2lMNjRNZw?oc=5",
-  "published": "2026-12-30T15:51:43+00:00",
-  "topic": "Internazionale: Reuters"
- },
- {
-  "id": "7528448d7a",
-  "title": "Fed Hike Expectations Hold U.S. Dollar Near 22-Month High",
-  "source": "WSJ",
-  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNFFYVVVQOThEelVFSjIzUXJyczk0N2ZxdlJzblRtMHFTR2pwV1FHUjhjQXgzY1JQbi1WS25GTEZiMDYzMFhfSGx4UUtqaFg4cm10NkJtR1hxZ1drNkxSbUVFaFU4RTAyYU1mYy1FTFFORFc0b3BWak54SXRJdzZKSFZ1Nk9RYnlNOVpWMg?oc=5",
-  "published": "2026-12-30T15:42:00+00:00",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeXA2dHpJd1BSdUpVc09YeVVqVmhvOU5vSkxSTmhwcS1tMTZ3RDBESlJCN2lYaTlad0xqeXBxYngyRUZOWkR3d25kUGlBcVctRExQZk1YUV9NMVdFRnc0NzBuZVZnZWpzOGFZT0xwbmhUTUY3c2c0aXFpa24wZGJ2Z3JPTUUyd3JRZ1hzME9EWDhiWFBpNnBwQjI1X1pUUlM3emNBSXBRaHQ5MU1odkQyZmp5MURlQU5meWdWbQ?oc=5",
+  "published": "2026-12-31T02:00:00+00:00",
   "topic": "Internazionale: WSJ"
- },
- {
-  "id": "3b3852133b",
-  "title": "Investing",
-  "source": "Bloomberg.com",
-  "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xeUFyMENmenBaTGRCczBPZG5SWXRfNzVQcVJ3TmFCLUhCQVVjQVoyWkQ0ZGdFV19HLTFQZ1dFM1NaUG1JV2RXdEM1ZFgyX0NPdHFwRVBR?oc=5",
-  "published": "2026-12-30T15:02:51+00:00",
-  "topic": "Internazionale: Bloomberg"
- },
- {
-  "id": "e28712adf9",
-  "title": "Conor Patrick Gleeson, Comprise Ltd: Profile and Biography",
-  "source": "Bloomberg",
-  "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1JazFMdi03RUtZRkhJek9ZNzl3NkhMLXM2OTNqczVlOHYycEJvQ2QwRWF1RG5RVjd3MTZKejRzNGh6Smh3OTIwRXk5MXJzRDdkQlVkbWpNUnF3TllnTkE?oc=5",
-  "published": "2026-12-30T14:56:00+00:00",
-  "topic": "Internazionale: Bloomberg"
- },
- {
-  "id": "3a34885982",
-  "title": "Oil Futures Fall on Reported Build in U.S. Inventories",
-  "source": "WSJ",
-  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeWdQdjUtdmpzMlpIZGlPbTlDNzlKN0h0aUlEYVJGRU1uYW8tZVVOTzh1RUxuYXBsSEpBXzZONDZZLVFTem1jTGpfQVpodXlvblNzX19PZ2lSSW9UWHFKOTdvZk9sdG5Gc3paWlM4N01BWW5JcXBTSF85dkFaQ09tcjZpWG5KUGRFU3Jqb2F1ZUk4VWNodW51SjJ5bXJEaExEd1h0RHl5SW94VU5XNVQ1V1h3?oc=5",
-  "published": "2026-12-30T14:47:00+00:00",
-  "topic": "Internazionale: WSJ"
- },
- {
-  "id": "e1525216dd",
-  "title": "Piazza Affari, la capitalizzazione sfiora 1.200 miliardi. Ftse Mib: +14,8%. Ecco tutti i numeri del 2026",
-  "source": "Milano Finanza",
-  "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYUgxRmJGUTVLLVVfQm1IVG41al9YaThIeHhLYjZiSEJ2RDdCZXpEb3Z2cnNPanp1QkhJX3lwdG1YRG1UdkZFdFBndzducFFna3FBVFA4bGJBM3pSbFlPMTZvNGdjelNiUHI2cUQxWVhzcHZUeUZSUWh1b1BiX1BZRVQya3pVbUU2dUthNEpVZUlxbnBSYmdtdTJGNk5wVUViR3ZWb0JVY25zN1ZPMlZzT2tvOFNiVXJ4ZzExLXE0UWxrcS04TlFHZ2l1bWRmMGJKeVJSdg?oc=5",
-  "published": "2026-12-30T14:25:00+00:00",
-  "topic": "Piazza Affari / EGM"
- },
- {
-  "id": "c416d64e7a",
-  "title": "CSN Unlocks $1.2 Billion Ahead of Cement Sale to China’s Huaxin",
-  "source": "Bloomberg",
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWTVWOUp1LVprUmRBdW9ibFRvS2lZTkFwclM5ekdTZVNCQ2JQa1ZVZ1o5RkhxbS05eGN2UC1xX1QwVDhQbkJOTEpFcXJGclNYLThRNXhtTkxOcUpxZnZWd1daM1M0azlqYUlJbUp5RGVmeHJuTENXSnpCYWVDNFBxRUZUUjFDandhQlZjNUhqR3RnVVhLSDBJNVFMRzQxdzlvbFd5emJlenllT0VrU3AtVEprVQ?oc=5",
-  "published": "2026-12-30T14:21:27+00:00",
-  "topic": "Internazionale: Bloomberg"
- },
- {
-  "id": "8bb814391d",
-  "title": "Euro extends losses as markets expect more rate hikes from Fed than ECB",
-  "source": "FXStreet",
-  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOGlrNXgtemZCZkk2bGRuTExUU2lHUUliaUFRVURoRU9QaEZmODc5cXdmWWRJd1kyU0VJN0Q4djFSOG9pZjBqa0s0UGJnY0lnZ3g3RkJ3c2c5NVV5UV81ZHl0djBBZ3hWQkJLMDRsbWNRSlFrS3U0QnhCVG1fbWEzVDYtSzlOdjktcHhzVkQ5WjBnNndhNXR6cllfSzNwUnMybGpkakNqZHNzdlRLLUM2WV9rZDk?oc=5",
-  "published": "2026-12-30T14:10:02+00:00",
-  "topic": "Macro / banche centrali"
- },
- {
-  "id": "e7c7fc955e",
-  "title": "Wall Street’s elite investment banks leave rivals in dust",
-  "source": "Financial Times",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbXc1Yy1YbnpkUnh2Nm9xdUszUUJiRFQyNmV3R1lJZU5EQ0FPbWFYdVZtNWtVU2tqYWc3TDN2SDZERUtYWGE3cVMyMEwtR3F2Z3JILTczT1JzZmlvMGVDOUpXbzJrRC03TmVUV1JucF9GS29GRGxoU1JfUGJRSDVKS3VpSzQ?oc=5",
-  "published": "2026-12-30T14:00:03+00:00",
-  "topic": "Internazionale: Financial Times"
- },
- {
-  "id": "be81c8dc4f",
-  "title": "Dino Corsini (Consilium SGR) acquisisce il 100% di Landolfi, ricavi pro forma attesi a €50 mln nel 2026 per il Gruppo",
-  "source": "Il Giornale d'Italia",
-  "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOdXpQczc5d0N2RXlCTmNnSGVEd3AzYVI1blUwZ0drQ3lHazhPa2luMlZGTk1GVWVoVW9mMGgtTGxqSDBGak1PeFNOeXE1OW5HOXA4MG1RU0JJNFAxWHNWSjB4UDM1UVA0a0tJeVdJZ1dTY1lSX24yX2ZzOVFVWXZIb21PNmpGWEhfYks4dllpQklTcXlmekV3ZDBUbjdIc2lsUWFENkNhTnlJbG90UTVGbnJDU3lpVWV0cXFMLUZORkdQc0plcGhYc3daX0dFdE9xaEdUZ295MDZrRzVKX3VMcS1vSmIxTWpxR0NGMzZvdU83Q05iWEgtZ29qUlREcXc2c2h5Z2FUNA?oc=5",
-  "published": "2026-12-30T13:58:48+00:00",
-  "topic": "PE Italia"
- },
- {
-  "id": "9abc07c8a1",
-  "title": "Reckitt to pay up to $425 million to settle over 15,000 US baby formula claims",
-  "source": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbWpBMHBEN2tkZlVuSk9DUTk5WGpzRWlfbm9ZUnpPQzRCNUp2MEtmSzJveFVsOVV3c0p0YnRza1Z1SjZjcF85Q21CUklrZVVDZkJEVmpDMUwtTE9tYUN0NkZkanV4QUJDSF9DVkFCMzM3d19Nb2pTZXZoSGdhQ3JkQS1zTXpXdHBRUUx3TFo2a1V5bFlqR1B4d3g2X2JwZVhUNm1ZMHpnZWhoeHZDcHktMGV1X2lpZw?oc=5",
-  "published": "2026-12-30T13:57:24+00:00",
-  "topic": "Internazionale: Reuters"
- },
- {
-  "id": "8b94eae94c",
-  "title": "Gimme Credit Launches European High Yield Credit Research Service Expanding Its Global Coverage of Widely Held, Liquid Corporate Bonds",
-  "source": "WBOC TV",
-  "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPeGx6RXhCZktpMFlrMDZ2ZHJOclg5d1E5SlRvVHdiQjNWcko0Tk9wYXZSa1ZYTy1qdFFtWmwzNVJsR1JDSG8wOHNGZy0tMmE1alBkVFliajN1NjJxTGVPSzlCaXlnMVlvWjFSYmtlSk4yZGg4UlMxZzlVMm5aVmxEN2hxMU9sd1dkQ1pTdUhGaEgtSkROUlQxQk9BWTFqRjhxTm10MFpSYTl1ZmEzWFNLM2Rqb2FFdkM3d05peFVfRTM5Ui1Qd1hBSHZCWlItUW13Y0xTdlJLUktRZGt3OENsV19PS3hYMGtxbUQ1bkRLdHd3QXF0cGk5aUhrY2NzUGJKYXhydHpWaEZzSkFmWk5lUTFUTjJQdEVSaHBaVWRadjlnWEVHN0xnb2xyNDlQb1dO?oc=5",
-  "published": "2026-12-30T13:41:00+00:00",
-  "topic": "LevFin Europe"
- },
- {
-  "id": "85f003c4d7",
-  "title": "M&A Italia 2026, Kpmg: mercato da 74 miliardi, maxi deal al 70%. Tra i protagonisti Recordati, Iveco, Prysmian, Bending Spoons, Leonardo e UniCredit",
-  "source": "Industria Italiana",
-  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdGhQcjRoZVNCYTdKNDlqQURkZUFndXJOeFNmd0gwcDVFQm04ZTFDMUpTa1VtSzVTalhVMC1PdkZOQ0k3aEphanpqMW9XRHN0U2dtSm1VQXFiS09SM0hYcTlWY2lsQnJGMDJ2elBaMkozdzdoMnFyNC1NalZOMl9NVzgxWURoXzhxakU5V2JCcw?oc=5",
-  "published": "2026-12-30T13:19:27+00:00",
-  "topic": "PE Italia"
- },
- {
-  "id": "cb6c195e6e",
-  "title": "Partners Group: The end of taking things for granted",
-  "source": "finews.com",
-  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaUdJbHNzYVZIbDhIY2R4U3FJclJwNE1JVExWcTlRMnpxYWtqY0dvUjdFNWxjWUdlVmZiVVBjVFFrYlNNemFIb3dBbEVkbVl3Wmcyc2xvTjYyQ0toNWt0SXBJem1wcE1sQmo5LTlwWjhCdzJ2bnNNZ3JreWRnR0F1Nk4tVjVVVG9UQzk1THNPR2ZuTk9fR0V5UDlvUnl4NmxRS1NEdE85TDdFZ0Q0R3lOckJoa1lxUktQaXlJVUoyUS1RTUpmenN2ZHBsRHBXeVo2RmNwRzRseUR1d2k2UGV4U0JpZ3llR0E?oc=5",
-  "published": "2026-12-30T13:03:16+00:00",
-  "topic": "PE fundraising"
- },
- {
-  "id": "b702eebc70",
-  "title": "Nel 2026 Piazza Affari supera 1.181 miliardi di capitalizzazione: il 51,7% del Pil",
-  "source": "Adnkronos",
-  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUHJ2ck41cURRRjlUODFyNERBak9yOFEzNV9NcW0wQVRlb0kzR3AzaEFwSTQ3eTZKY0tXcHdEZUhILW9DX1pHUlBkYllwd0w1OThtakJQXzBaX0M4MkFETDhhY1g0THNqTXBQV1RwMHpneXFpQXQ1MzdDTXptU2UyZlRCdWRwcVNDVjFwZF9UdmVWMXh5TVhoeXQ4MVRBanlHS25ObnBOYVdMaW84d2c4Wjd6REZXWjNmZ2xHdEdNR1pJdnN4akNXR2lfUE1xZ2ZPSFE?oc=5",
-  "published": "2026-12-30T12:58:39+00:00",
-  "topic": "Piazza Affari / EGM"
- },
- {
-  "id": "96ddf42442",
-  "title": "Foggia, un progetto da 3 milioni di euro per rifare il bocciodromo della Villa comunale: ora la ricerca dei fondi",
-  "source": "l'Immediato",
-  "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTEI1aThiNzc3SUxjS0VwS0pIQU11OGZCRnlRVm1PcnE5RDVEV1k0MUE1el84eWlSTUZWY3owa192R3VRbm9SUHpaYkM0YXJFUFYtcmthTnNiQjNWM0JZWWt4ZXJ1QW1SWFFuSVNreGFYMVBUSEhCVF9jVFFXazVWem02NFJ6bGlPN25IalNJUWk0VlV4Y3pVMF9haWxGUDQwNUFNTnVQak5PN0IzZ2ZEYVFlYVBRSlBCcExwSHNwbmhpMHJBUVV6RUdTdGxHb3hwVDRPSWZ2YXhYUUpSOXRnLVNLZw?oc=5",
-  "published": "2026-12-30T12:58:10+00:00",
-  "topic": "Debt financing Italia"
- },
- {
-  "id": "87aef56118",
-  "title": "Piazza Affari vale il 51% del Pil, Unicredit l’azione più richiesta",
-  "source": "La Stampa",
-  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZHRraW43V05OeTEwZFp3VG1ob0JqUDBrUHdCNnNkZjBOaFF6T2RBSmwwWFVuOHBoTHhzTmJvR1JiTjNfY2l1UjNWcm0xSUVSMFFkdjZWTU9HZVlwVzQySm92ZmstOVdlM0VaTWhYS3hnNXZEXzVSR216TDhlZkNzQjhWaUthRTMzelNUVEx0WEJoRzVwSU85WVFBQmRWUmM0T1o4YmRtTUo2VWw2ZFBwcDJ1c2pfZ2Fsd2c?oc=5",
-  "published": "2026-12-30T12:52:00+00:00",
-  "topic": "Piazza Affari / EGM"
- },
- {
-  "id": "2bd4db665f",
-  "title": "Spanish Inflation Cools to Nine-Month Low on Lower Fuel Prices",
-  "source": "WSJ",
-  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTk5XRUlzYmZhSWwtNGlCOGY3NGNaaldiNXFxOEhLR0VFb0EydHdiRGxyWGVlSXJYNW11aXVUNzdycjlsNEtVLUE0LXpiMmV2RWFnUXNOdElmaUdyVW8wUVZWb2J1Q0RkbGx6XzVtbjVFUGhhS2tSbjI4S3V0bkFuOFZkSENnR2dENnJ0VDFNdFFkQ1dJVmNWd1ZiOGprRHk2MmFFaWlsamVvdw?oc=5",
-  "published": "2026-12-30T12:38:00+00:00",
-  "topic": "Internazionale: WSJ"
- },
- {
-  "id": "33d481936d",
-  "title": "Are markets really expecting two ECB rate hikes this year?",
-  "source": "ING THINK Economic and financial analysis | ING THINK",
-  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMlpWRHFSVmRvcENXOEI2anFzX2tuMWpRbGhPMXdtUEQ1bVlJOF95eUI3RzdSd0dIakVldy0wTlRvNVR3SmgtcEh6dTd5cXB2X3B6Z2dyVy1ybWc0NWpsWVI0NndUclN0bkZzMjIzNmtMc1dYOWNMaElFZld5M3k4bmR2SC03TEdNdkFKYzljYUJlR2tlV1V5SWxDQkU1RDV3OUdVZzhB?oc=5",
-  "published": "2026-12-30T12:28:18+00:00",
-  "topic": "Macro / banche centrali"
- },
- {
-  "id": "3cd7abefd8",
-  "title": "2026 unpacked: 10 insights from a year that defied expectations",
-  "source": "Funds Europe",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNG4yTjBXT3dBWnFUbEdtWXJmbXlkY1ZielYyRTBZSC1yQXFzRjRqSFg5UmtkdVhITXZjNEwteVNPaHJubDZqcHhZWkRBTllDc0RqdG4tRXlRTUlrS1lTekxmZU8xQzhlSXQzZVpZRkQzYV9qaHY4QVZ0ZTNZTXI0SjVwREVvemFJWXpDZ19BLXpZdw?oc=5",
-  "published": "2026-12-30T12:25:09+00:00",
-  "topic": "PE fundraising"
- },
- {
-  "id": "e1c68bb7dd",
-  "title": "Japan’s SMFG to take control of India’s Yes Bank in $5.7bn deal",
-  "source": "Financial Times",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPU0gta2puZkt2d1c2b1pkanNNbHdDQUtyODdDLTVRTkZiUl9DcGNnbFBKWW91TUNEU2d2TkxBVmgzZ0pDZmV1b3dZY0pOWWs1aHZTVXBkTl9pR2NrWFRLLTREci1CM3IzU01NQlZ5UGZ1WTJTS1NySVJLWjdOVWMzM2FJUGs?oc=5",
-  "published": "2026-12-30T12:21:46+00:00",
-  "topic": "Internazionale: Financial Times"
- },
- {
-  "id": "aab1ef4091",
-  "title": "Borsa Italiana, 2026 da +14,8% sul FTSE MIB. OPA per 16 miliardi, IPO per 215 milioni",
-  "source": "ANSA",
-  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVVZXeGpvNExSSkdCeURIcU9Kb2wyNTIyN3NhNTNPc3lOVUsyT0I4OWhNRGxBcm5WQU9qMVI0NTdIMWRHdGdWWTZ6Zmk3YWpkcmVtaHZEaktIVEt3R0JLU1RXZnZVOVRJdjBhVncwMmdOTk9BUTh2SEJtUHIzTFNyNzFVSExIb2Y5eWxreG84OUFnTldqY3pMQXpCamlLb28wbEVZMVhfdmcwNmUwVU9yWHJSM1h0dDJ4X2RHTlVfMjNQQ3c?oc=5",
-  "published": "2026-12-30T12:20:50+00:00",
-  "topic": "Piazza Affari / EGM"
- },
- {
-  "id": "e5ed589d43",
-  "title": "Financial Trends AI and Central Banks in 2026 Analysis for International Investors Overview and Prospects Explained Clearly Today Now Update Insights Focus Financial Markets Outlook Goals Strategy Summary Future Trends Direction Plan Action Vision Su",
-  "source": "Funds Society",
-  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa3RqZG5qd1ZwUDNSZDVwQ0hhOHJXSVV0bm8yX3N4dXctZ2wtQUJ5NjdSaFRJN19yQ3RYa2hsVE5Xa3hyQlhnQ0lzWmZ6SnlkbE0yYU5oRVBvMHBYMlc2WkR6MXpia2xaa0c0NTJFX1lIMWlFVWQ4Y1c0RFRTRlR0eldEanJSdzVCNGRLcHFkSEhSNWtnSXBZR3VqUG9Ody1SNHktNG1ScEVvd1ptOGtLOHI3bGZkRGZLLThtUmg5bDNNOGc?oc=5",
-  "published": "2026-12-30T12:04:08+00:00",
-  "topic": "Private credit Europe"
- },
- {
-  "id": "6859122195",
-  "title": "Piazza Affari vale 1.181 miliardi. Il FTSE MIB guadagna il 14,8%, ma le IPO restano al palo",
-  "source": "Euroborsa",
-  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ZQ2U0cXV0R3kzX1VnMjM3YzdpRjVkZ2Q4S29MWWdXVkt4MVJ0SFlNUnVva1otSXNQc281UER1eUlFSF9pRG5uR2syYVE3T3VCRFAxN0YtUjhRQjd3eXoxQ3Nsb0pyUQ?oc=5",
-  "published": "2026-12-30T12:00:00+00:00",
-  "topic": "Piazza Affari / EGM"
- },
- {
-  "id": "929f0447df",
-  "title": "Dino Corsini rileva il 100% di Landolfi & C: gli avvocati coinvolti",
-  "source": "Legalcommunity",
-  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObGt6a0p1elVQaURUMHJlLTVFR1BKcFMzd0kzXzVQVldDa0luYmJiRURZa0ZTY3VqM1pNMFRodTVSSHMyUnBBLXhyYlRYbEJpa3M2eUlYQ0dRNVB0dlhqLXdLejlzaG5MczRNb3c3V1ZNS0M5NGwxTkxLYlNVVUNnM25yNERiNmptSFZod0NOZ2J4RUxM?oc=5",
-  "published": "2026-12-30T11:28:49+00:00",
-  "topic": "PE Italia"
- },
- {
-  "id": "fcb49cde72",
-  "title": "Piazza Affari 2027: le grandi saghe azionarie tra sequel e nuovi attori protagonisti",
-  "source": "Morningstar",
-  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOT2ktS3NXcTlkS2I5WDByUnpiYzRESFhfS292bXlMT2NQaGc2NS1oLVBFb2s4MThkQktrZmFkS2oybHJiWUw1alFBVWZrUl80dmtFS2ZBZmNROTRUdU1Iay1TNlVyZFk3TXVXOWh3SElCZXk2M3ZwTFdyZHVhRktBVGYzM1RJTThCLS1SR3BPNlVtNTk0alQ1aTRGdlh4N2pJUTJSbHdmYlZpbW03djlvLVJQWjVISlJYTHFfLXQ0aGlNZw?oc=5",
-  "published": "2026-12-30T11:20:53+00:00",
-  "topic": "Piazza Affari / EGM"
- },
- {
-  "id": "9a1366b9c1",
-  "title": "Stocks drop as AI uncertainty mounts",
-  "source": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
-  "published": "2026-12-30T11:14:00+00:00",
-  "topic": "Mercati globali"
- },
- {
-  "id": "7ff3a7ad59",
-  "title": "COMMENTARY: Super-sized global trade imbalances are a ticking time bomb",
-  "source": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbUFUbk1MeHFiZHpiMkxOX0xrNXJGXzMxTUNKeXZ4YzBSNEtkaW1YaUZXWW9wcmtBNkRFZHBoRXh5RGVybjJ0OTc1LWp1QUNnUEQxR0VMTm5EZVpBZU9tVl9nc3FyamtETEdGSzBOdGNJQWxBN05pU2ZUVVV4ei1iVjNBdWFDY1V5NTBPYld1OE0wcnM5aDhIMDJ3ZXBUMXJMM2x4NnRkRS1DZ2RHSFQxOGZKY3l6Ykg0cENjVWpsR3FvVC1i?oc=5",
-  "published": "2026-12-30T11:01:14+00:00",
-  "topic": "Internazionale: Reuters"
- },
- {
-  "id": "525fa52b61",
-  "title": "Tech investors power record year for sports team takeovers",
-  "source": "Financial Times",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOG1IWlBiNXprcWpCSnFXS0w0cEZ3UnNFbGhyRXpNcUtDZzNUTHR0Q2NpV0lNWmtNa1NwVTQ5SnFfWVRxc2lBZDFXVlJSWUhwSUhrMHpRNWpLcmJHd3dIU2FhZ2xkLWg3UjNQX2FwRVpVTGI2ZmxtdXBjTGFsVzBKQk1YRmU?oc=5",
-  "published": "2026-12-30T11:00:03+00:00",
-  "topic": "Internazionale: Financial Times"
- },
- {
-  "id": "6c1833d8b5",
-  "title": "Manovra 2027, bonus nuovi nati: dai 100 euro annui alle detrazioni del 19% per i contributi dei familiari",
-  "source": "Il Sole 24 ORE",
-  "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPTU1WMFpNYXZwc3JkUy1SbGRoM0EtckhmTmcxY0loTXJraFJibnl0Z2dwR0VWb3RWS3l1Z3BYZFRkVGNoaXFlVzF3OW1pX3NoNU1lcHhiMENTeVNjcVJQU25ySi0zVmVpUDVNMHBEc2llOWhqMGlBZFpnRWxXU0k1dHdGdGhBU2pBUUY4STRDS0hVNWZYeVV3MzF2M0IxRWlRSG5HR2ROS1pMdEswMkpQc3U2U3BlWGM0aF9mMGdBb1Fra05YUEFWSnJpZVp1UTl6X25sUjJ6ZTFTT0tkV3BHTHBsR3I?oc=5",
-  "published": "2026-12-30T10:56:17+00:00",
-  "topic": "Il Sole 24 Ore"
- },
- {
-  "id": "a90e51556c",
-  "title": "Borsa, perché non conviene ancora vendere le azioni: i 10 motivi di Pictet per restare sul mercato nel 2027",
-  "source": "Milano Finanza",
-  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUHY4UlNvOEVzaXd6VzN1ZEsyYUNjMjA2VUItaUF0di1sbHZWRTRGb3hSUmNlbG9QRTR3SjBGVHdsLTAxZW91bnQtWkFMQm85d1pDRUsyZDFxaDR6dGZMMzVmcGlHYndoa1JJTUF4Y0pESnBwLU04UEl2LXZGY1RGcjFiZmE2Z3QtTUtvWXZoWFRvTm0yRXdVSlZuUXNCVS1vVHpyZllfcWZSRUctMzZ1NUE3blBueUMzU090bkdUVEJSUXplZnNvVHU2ekkwc0JGS1dqLW82LWh5WjhkblUwUEt6ZjBZUDJu?oc=5",
-  "published": "2026-12-30T10:51:00+00:00",
-  "topic": "Milano Finanza"
- },
- {
-  "id": "92cbedf188",
-  "title": "Big hedge funds pull in most new money as industry fundraising hits 16‑year high",
-  "source": "AMWatch",
-  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmVXQ2b2hwT0M0ZEtKYzA1Y0drZERPeThZVjJZclRKNjNqU204LXljYzU0emJIdVpfZ1JsWXUzbHhzMTFISkNtb0k3c3JJTURMZTM4YzR6UDdIckptRFhzNTdLSDRLVk5KVHR3c3lGdw?oc=5",
-  "published": "2026-12-30T10:32:20+00:00",
-  "topic": "PE fundraising"
- },
- {
-  "id": "ea15f6080e",
-  "title": "Financials drag Indian shares down as cybersecurity concerns outweigh easing oil",
-  "source": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTzRaQWRCUWY1UUNHTU5HeUt1VV9MMldId1V5RFFKa2dhdlRQeFFxVUFFQmE4S2Fzb2JJMnEwQ1dadXBiaXdXbU9GRi02RUE1UmJqV3JUSWo5QnFNeGxxdjZXWFFRblM1bW9LOUNMMEZIVlZZN1hQWU9CWEpoV256clotaVd0R1pwREdyc1lpbjg4RGV3Z3VnaEJB?oc=5",
-  "published": "2026-12-30T10:20:57+00:00",
-  "topic": "Mercati globali"
- },
- {
-  "id": "960d11d6dd",
-  "title": "Yoon Yoon-soo, inspiration of Fila's 'legend of the salaryman,' dies at 81",
-  "source": "Korea JoongAng Daily",
-  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVlhIX2F5bXNzNTdMYXEyRHVFNU5lVHhYZEZrSnFaVjZCVEZNWVNhcFh3Y1RON0szNkVmNHNjNDBCZU5oVUxjbmxwXy1aOXFRS1EyeFNuSlNBenFCMXlxUjVTZUVPNlkyYWY5TFRDMDV5M2dTTDR3aVFNMnlJLWlDWmlKdVN0QUZ4MU11bVJRR0VmNDNPUkRjVmNJb082MGlRcm94VGNjVmpVeXRLMmIwMDVPaDRacGcyNzdzM3k3cHhjdTg?oc=5",
-  "published": "2026-12-30T10:14:19+00:00",
-  "topic": "PE Italy (EN)"
- },
- {
-  "id": "36b4a0c0e4",
-  "title": "New Bank Lending to Eurozone Businesses Jumped in November",
-  "source": "WSJ",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWHB6cW5XdTlrS0N4WFhJdFJpV0Vqc2NKU3hjSUZvbV9GWVZZUm4ycjRreWczN0d0NExlZG40cXc4SDRyaXJDcVVHQWp4YlhEci1tSXE5SThpOHd6TXRoREdUU2EzbWw2a0J2eEtqR19wOFhndXNfQkJfMTh2emFGWWZiblVyQmMyUE5DZ2xlOFNmOG9RZllVdDJaMmFoc253YndtSA?oc=5",
-  "published": "2026-12-30T10:06:00+00:00",
-  "topic": "Internazionale: WSJ"
- },
- {
-  "id": "2d8bcd840d",
-  "title": "Hedge Funds Pull In $124bn; Giants Squeeze Rivals | 2026",
-  "source": "European Business Magazine",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNN1puLXdnelRNckxzb2ZNTUlsUEd0X1NiY213MVhiZ0VrcmtfWTVqU2ZJZUFLWWlReHRzLW56UlRmanppZTVhcGNicWRWTWI2RmdIYUdjdktza3poMnYxX2hUTkh0elNWOVNMdFkwVERIM1pRaWFQSkZGS3owQVloXzVCM0RuZl9pRmRNZXl3WW1JUQ?oc=5",
-  "published": "2026-12-30T09:23:29+00:00",
-  "topic": "Private credit Europe"
- },
- {
-  "id": "0bd0c4ca99",
-  "title": "Gli advisor dell’acquisizione di Landolfi & C.",
-  "source": "Financecommunity",
-  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5fbWZqMG1CRFNaOGlZMlplMktoYkt2NE1BdFo1cDV3OEpnajNIUlNINXM0eE1IbnFTNWhyWFp2YzYyLW9DYkJjSTFnemx1UmRLM0tBcm1fRXRxelNFNThnVGVvZEFNWm1MaFpkN0YzNXRxWWVyYTJpeTAydVhQUQ?oc=5",
-  "published": "2026-12-30T09:09:07+00:00",
-  "topic": "PE Italia"
- },
- {
-  "id": "8bc7fafaf1",
-  "title": "Dino corsini acquisisce landolfi e amplia la gamma di prodotti per la GDO",
-  "source": "Foodaffairs.it",
-  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSWNFTkFLTGdUQlFOTEpubV9uQWNLYnE2VnNRSTE4Y1FfRzhwTmY3c1UxTnV6VV9PbGJ3U3VtOS1EZ3lkRUFfMFEtd2ZMZ2ZqWG03dFBiWnlPNGRaZHdTWFdoQ293UlctQ0NDSDhiNGNqaTBsQWROY2dyWENnYW50WUktZjl3bmtiUXpxeWFxbHc0TWx1WEo2ME5jbW0tUENoX1dFSEJ3aWMzZXYxWjRzWllB?oc=5",
-  "published": "2026-12-30T09:08:07+00:00",
-  "topic": "PE Italia"
- },
- {
-  "id": "96fdf717bf",
-  "title": "Chinese chip firms CVA Innovation, XTX Technology more than double in Hong Kong debuts",
-  "source": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTTYzblB4TElvTjExUWRoV2FUdnNaNm1yLXdpdkpFbVpTNUhxTWpOdkpYam02aGx4MlJOTDF4YVEyMmtWRTZtazl2MmtKMUZUYmRnTzA0dTdfaWNpNndlOG9ORmZpWHRqdV9RQjVNSkF2cEM0cVhVemVZY0VIYmFORGtCdGI4NE8wbDNJTGNDQk8xZDhTWS03NFB4MVgwZTREV2ZaQ1c3Zm0yVW9yMUhqajlvaGZTMFZrQmFfSmRjUm5PR1M5RE9kcWdn?oc=5",
-  "published": "2026-12-30T09:03:39+00:00",
-  "topic": "Internazionale: Reuters"
- },
- {
-  "id": "e579ebb217",
-  "title": "Europe’s property market in 2027: Spain, Italy and Portugal remain in focus",
-  "source": "Idealista",
-  "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZGpORVdwR09mbFpUVTlyNHRZUVBUR1dDMHBmVGVsMWtwbTZrOVZFeFN0MXdleXhJbHZKVXRvZWp1NW9PZ21jVGY4czJrbDVPQWFnWFRNbVFSazBIMXBJT2VLSXZ6VFNMN2ZwdFp5Y05rTVE0NmpKMk1yWVNnT0ZsRHQwTG1zWXNWaTRKMmJsNXdxeXJhMTd1VEFROEM0ME5RUnJwVjVCa0JIS0ZsYUMtZ29LV0JobWQ5VnZfT19sWmY2TVdhT00wUjNFd19IQzFHZlN0dFZlZTU4XzBQeFlyZGpXeXZkUjTSAewBQVVfeXFMUFhWYVRIMTFydGREcl9nNWRiMkN3cWx4V1dNNjJKRl8yREU4d0Ftcm5UUzEwTnQ4ZUJKUkFrLXRDNWVaMzNDRmpKQzFWTThtTlhNbDVfWlJ2d0tpdFRnTFU0dXV2eHVQa2tvZVBuakpxeWlJLWZPWWJsVnRueG16NDZIS1g4OUNTeVI0TGVqUnhfZzRNNkM5c3cxMWYzUGYzN1JGN1VUTzdQTTdmbk52Q1RKU3N0azY3ejQwdElvX1BlR2RWMHFVRUVfOXpqeHIxUWJhaTJwUXY2U01XTWpnbDJ0LVFYcDFiM1Q1c3g?oc=5",
-  "published": "2026-12-30T09:00:00+00:00",
-  "topic": "PE Italy (EN)"
- },
- {
-  "id": "7cef39c6cb",
-  "title": "Palm Beach Capital eyes $500m for seventh buyout fund, less than three years after Fund VI close",
-  "source": "AltAssets Private Equity News",
-  "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQOE9uVTh6MEtyQWtQWnNCd3lpcjBqREpxcVR5X0JxZ2xXcGcwZzVHTkswcVB1M3BkVVZZU2w0X3VPMWZVc0c5MWVqc0J0S2V0bFN2YVVaMEZhUWF3dnBHbXdwMktzOXN5Y3B4WWhWeVpwSGlnOXp6Rkg0ZmpKaHJtcG5BV3oxRGtRQ2ZGbHZudnlUSDF3ZUcySFpBVkQtbEY5elNKcFE4WFB6RTFuWjh4MWIyNDRGb2tmQndwVGhIZU4xQUoyaTd6Y0ttbi16enhEcjBIcTZSbi1uZzlwNGYyRXZ2b21NSFg3LUxxTE00UGI4dF9RMkYxZWpldklVd3Y5OVFxNE9YM0RNY1hPWWVaWE96a1g3NXBIQ1AyU0xjYlVyaDdQNmtSOXZJZm9kb2YyQ2ZQWWJJcElBcjRXRFE?oc=5",
-  "published": "2026-12-30T08:59:36+00:00",
-  "topic": "PE fundraising"
- },
- {
-  "id": "2299a13078",
-  "title": "Ultim'ora news 30 dicembre ore 9.00",
-  "source": "Milano Finanza",
-  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVG5UdmJEUW9rV3J1aXF0bV9RVkVjTGZLUDFmcUdNc1Q2S3pNeEoxQzZYNUZkMktWRi1OQ3ZPaVRicXcwX0tVa1Zhb3pneXk3NFpaS0twZ1UxUmozME1mWk4yaThKTDVjX0hXcjFabkxHdXV2cVNQSkNoT0ZSVlN4VWhmNHFBMVE?oc=5",
-  "published": "2026-12-30T08:42:14+00:00",
-  "topic": "Milano Finanza"
- },
- {
-  "id": "a920962399",
-  "title": "Gualtiero Lulli analizza i mercati asiatici e statunitensi",
-  "source": "Milano Finanza",
-  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTmR4UDlScWlKTmpaSzV4QlM2TkV4dTJHcTlJazZpYmR2cFo3RW5fbHN5R2tJTktYNHZwTnItRmhFZmMxSTg4VUx2T2xmZnBGSlhtVk9HZGZKeG55bE55YW9HVTJVNlZhQ01KYzRYQm95cWZUSGc0Z184b0pGeC1MQkNzTlpwbVNJY080emkzanFPZmlFeFhuOVBiM0dhbXZVWnVEQU53?oc=5",
-  "published": "2026-12-30T08:20:09+00:00",
-  "topic": "Milano Finanza"
- },
- {
-  "id": "439bb4fda1",
-  "title": "Piazza Affari: Saipem e l'ottomatica in crescita, Ferrari in calo",
-  "source": "Milano Finanza",
-  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1Qb1llV09mMXNQS18zaE1JRllJeXZpZHpXZ1RDMER0SmxYX2pjU1BSRW5jMVE2Y0N6cktJc0NXb0laLV9YVUtxWkN4dHZKYXJBOUpnT0JHSUg?oc=5",
-  "published": "2026-12-30T08:08:22+00:00",
-  "topic": "Milano Finanza"
- },
- {
-  "id": "890fe4013b",
-  "title": "Avvocati: promozioni e assunzioni, nomine e incarichi, ingressi e aperture",
-  "source": "ItaliaOggi",
-  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTHBMNXUxeHRaazJ3dzRUZW1rTnhiMzhPUkpldTF0aUE2Q0d3TnhtMFFlWXdfU0ppZFQ4cWJQdEpYTXpIeTdPZ1VCdm5Pc0pvalFaVGdpR1N4cFFjcUhPcW4xTzdibkppY3F6ZHYxc0VHQ3NxelNHTzZoZE14cHcwRFJqbXROWWZ2SHF0c2tuN3IzczNwajRQRjZTc1JSbnJ6Z29SNFg5VHRxbHR0UVhzVUtxT2hSU3F5cjRnQ2x4aFdLMXRpaEE?oc=5",
-  "published": "2026-12-30T08:00:00+00:00",
-  "topic": "Debt financing Italia"
- },
- {
-  "id": "d841275cc8",
-  "title": "Stellantis to sell US battery JV stake to Samsung SDI for $812 million",
-  "source": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS2xIUXBqUmNfcllWdzRIYjZ0ejZpTGdocldzOVpIVHN2WV8xVld5dFM3cWxMRElCajBUM0tNX0RYdlpHOEtEOEd1bXd2ZGNxaVQtOUxfVUZMQ203Tzd0X2FhTWx5cTR5dEZEMXZVdmZJdkRMQkFDMjRGQUlzR284Zk1hTnV0d285SlA2anpMekpzZEtqVVZ5c1pUUmZSZU5sSkdVejcxcllXdnFRSDFraHQ3b0RZRE1Ga1hv?oc=5",
-  "published": "2026-12-30T07:58:00+00:00",
-  "topic": "Internazionale: Reuters"
- },
- {
-  "id": "9291b70194",
-  "title": "La rassegna stampa di oggi 30 dicembre",
-  "source": "Milano Finanza",
-  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOHQ1ZVdhMUR0a0NueHZnVXFJV1M4dmFvbFI3VFNpZ0N0NnVlTk9KWWZwV2N4NUUzem9FeG1uZm5UcExUeGUtbURvQ0FsOExad1pLeDhXV09sYmZYZHlaZm9SRkJjd1dVSm8yRmNCamFZbjBJeVYta251aGpBNFRxMUNnTHVqUHpMbnhuNQ?oc=5",
-  "published": "2026-12-30T06:53:46+00:00",
-  "topic": "Milano Finanza"
- },
- {
-  "id": "2203b66196",
-  "title": "Senato approva manovra 2027, restano dubbi su condoni e stipendi",
-  "source": "Milano Finanza",
-  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZWpYZmJ1NllqeExPbUdNY1daZUYwWDhNUXEwMndWX2dtT2pUSzBuQnpWM1JNWFNlLUZ0ZjRORFV6NkZYeGFNaFJJeVY5R2l4REJNWkdwZjhBYm9nRURvMGp0Tms3dzdPYlN3c1BpRm94SzNzSTJzV1E1cmVXdDJtd0F2bXZPQ0owQjNTMXZYMXRmeHpkZGctSVhtUzd3Smo4R09wTFZEOWI2Z1hP?oc=5",
-  "published": "2026-12-30T06:23:45+00:00",
-  "topic": "Milano Finanza"
- },
- {
-  "id": "fadecaab31",
-  "title": "Orrön Energy secures 4 GW of grid connections in Germany and increases its capital expenditure guidance for 2026",
-  "source": "BeBeez International",
-  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMEJvaXN4THNpNExwMk10dVhwekZlWGpmeFJIVDdIQURDLWVBY19Fd200OTI3bHBfcEFhdXd6OU1XaHNzWjNsbXF1aW1CZXZkZ3g1bXRzNnkyckdIS2dVU1VRdS05TzNnaW0tRmo0ZVI3enV4cm01bVlaRFhtbUEzV1M3RHQ5Mi1nQktOek9Qb29MUVd4Sk9nOHhpWDlaZDhRN1BCblZ6N2tMdHpTVUwzOW9sUmYwOE5fQURpTVVPdHVOTVZQMklLdGU1STd2Q2s3RnVhTUVweUJfUQ?oc=5",
-  "published": "2026-12-30T06:12:19+00:00",
-  "topic": "PE Italy (EN)"
- },
- {
-  "id": "9a0fa7b9f8",
-  "title": "Dino Corsini compra i biscotti Landolfi",
-  "source": "Milano Finanza",
-  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbEc2Wko4dVhmTlByTjN3eVVrTm9vYVlqUUs3d0ZKOEhDS09MVDZycXJYclE0RFEyWXZLQy1DeTEzQVBnN3o0T1JnRkxGckFNbTJQRVI5ckNIelVTbnBYbkFVeFpWcHVqR0pfU05valU5TWx0N1BRNGtsNFRnRkdUR1BxZ2gyTWRkQW5ocVNVMDh2MGR4TVlj?oc=5",
-  "published": "2026-12-30T05:49:00+00:00",
-  "topic": "Milano Finanza"
- },
- {
-  "id": "f5aa87bfd1",
-  "title": "Private credit in 2027: ABF and secondaries tipped to lead growth",
-  "source": "Alternative Credit Investor",
-  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVjUyWTFHNHYtSmRTWWx5Mk8zY04tdTJDMTM2alk4OHd3bjM5YkpKT0g1cnhXS3AtOGM1eGJhU0w3UnpTdzdEcW01ZHJ5OHVvSGhYRWI1TXZ1b1dlZmpGZXkyZkU5RE4zQjk3SmlUY0RIcGNmT3hwcXAtVVhyd2lxTTZ4dmZBY3diakJISy1TamhkQWduSWNlYkhBdVFqUkJjQTBvUjJkWXFSQ0U1YjMwcVZmUXA?oc=5",
-  "published": "2026-12-30T05:36:13+00:00",
-  "topic": "Private credit Europe"
- },
- {
-  "id": "84305e5108",
-  "title": "How software groups are gearing up for the AI era",
-  "source": "Financial Times",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVmxveWtRVFRhMjh4MjBPbjVlSjRZVEVSb3hzWHpyc2hiUTBGTlo3WHUyeG1EazlGVWY4QmMySjVZaGZmdDlLckV2dUxVcmtVRWRNMHJXOUpZaG1CdVNmRTcxWm52eEtTRHJxdVpZWmJIbnIzNHN0cTBkcU5hTkZ5Y3ZZOHA?oc=5",
-  "published": "2026-12-30T05:05:00+00:00",
-  "topic": "Internazionale: Financial Times"
- },
- {
-  "id": "b5a183e013",
-  "title": "Biggest hedge funds thrive in banner fundraising year for sector",
-  "source": "Financial Times",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaDhlQTFpVUZxdGxrbjd3a3p0QThyY1pPT0tTNU1wTXEyVUl1SGRNN2xZY0gwa3B0WVRrQkZON25UaUlmbno1N210NmJEVFJibVc0SlpIZ1ZsWGFIVC1DQVcydElQeWdSd1ZLR2hYMkh2QVNpRnluV0JJTEZnbF9zeVNBT1o?oc=5",
-  "published": "2026-12-30T05:01:00+00:00",
-  "topic": "PE fundraising"
- },
- {
-  "id": "ba8c928d9c",
-  "title": "Iran war drags Gulf dealmaking to 8-year low",
-  "source": "Financial Times",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYWtTZ1FDZVVaQ0lDRHAwVTd6X0FHQXAyeU5BZF9UWElSZ09IVTBVQ0VCOUlmdFdzR3QtXzJZbDNRVEUxV0NyVWxaVm45X281Wm5TWUdKOVhkdHppUHhfNVZCU0ZvNVE4aEV5Ty1vbTdXVlpUZy04eHBOQlFXNFQtWWRqN1o?oc=5",
-  "published": "2026-12-30T05:01:00+00:00",
-  "topic": "Internazionale: Financial Times"
- },
- {
-  "id": "861fdd2920",
-  "title": "Dog days for the pet health market",
-  "source": "Financial Times",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdWRhdEtqMEE3YWZ2bjBTalpTOXo1MllDTFdIbm81ZnBCaXRadEplTTRnT1ZmMEtEVHpMVFdfM3pnNTNHS3BlOGRTVUlwQXhiVmtGN21vUzN4akk1OVo5VHJpSnBJa0N3OWFINllQMkhXS3FLX2paalR2Z29QUHNTYU1mdmo?oc=5",
-  "published": "2026-12-30T05:01:00+00:00",
-  "topic": "Internazionale: Financial Times"
- },
- {
-  "id": "9415a00eb4",
-  "title": "Wild swings in metals markets leave traders bracing for turbulence ahead",
-  "source": "Financial Times",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNN0dydG41RDVpZjB4Zm9GSjR6Vml6UENoOHRIYXJMeWNNTkxWSUxyYWZkaVJ3dTZ3VnYteHIyblZmZ0kyZDluNHUtZnpGclItdnlCYnZLYzRXNXpOazFjd2VYNGlocVNqc1NHeEdHaEp4WlpGaGlCRHpGNVdxUUQyb3hzTTU?oc=5",
-  "published": "2026-12-30T05:01:00+00:00",
-  "topic": "Internazionale: Financial Times"
- },
- {
-  "id": "bf6fd982b6",
-  "title": "Sagar Defence Engineering valued at $2.3 billion after India market debut",
-  "source": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcmFlUlN1b20yQzNGRm9TYWJYNFFXVmhzdnJjLWF1T1NpM04yU1dDeE9YQlRCNXNhcks2RFBlV3FfMUszWXgxUFZ1V3p5bHdGYlREMkpiSER5SWJ3NGtiUGdENl9rTHR0amVlLWJsQTBKM3g0V3ZrbGdxTWdHam1wcnl0STZGUmI2SDF3Zll5aDZnOWdieVRVcWw0TGc3OC1pLXJ1M3hPdHJhclBlT3FVQ2c3Zi1KTHc?oc=5",
-  "published": "2026-12-30T04:56:00+00:00",
-  "topic": "Mercati globali"
- },
- {
-  "id": "0c76d62a5d",
-  "title": "M&a, il 2027 parte con il freno a mano tirato. Ma dopo la cautela iniziale, fusioni e acquisizioni sono pronte ad accelerare",
-  "source": "Milano Finanza",
-  "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPemZGdUFDdEx5SnJyd1dFa3FGR2JMSUdxeWdMbTUwWnpTTmg2X2lfYmNuX1FJVVFUOWd4eFJsMy1KWmU5azFhRGhZZU5sZjVkR3JfbjdrMDF3Tm96NVhSU3NIX2RxM3pRWUtKWHdRQ0lTZ25oUU9pZGQzWTc3X2FTbGlGeDhlRVhHTV95UV9OR3NqbHJzeFRMbFQzU3ZDbFdUaHA1M1FKZl9za0MwRklfRk5FZ0lmaXZXcVdpaGhMVGpKOUhTclRXMXdFVk81ajlfdWRsZk1IeGM0RTN6TDVQRjItcWNwR0Ja?oc=5",
-  "published": "2026-12-30T03:00:00+00:00",
-  "topic": "Milano Finanza"
- },
- {
-  "id": "ed45bb8615",
-  "title": "Dollar holds gains after Fed meeting minutes",
-  "source": "Reuters",
-  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQnNxSmpVUXJyMmh2MHZlanRpM2VMSWVySlM2WTVwSnhzSjMyUGRtcUU5UUlaUE1vSThkbkQ1QnZaM0psallsWUowc3l4RnR5bGJyckpEMHBxVXM4Z2xtX3NJdS00ZXVvemZCOVZZVm1iRGVHdldyU0hTWnZFZF9SVjhCcnA3aEZkU0FpWmdrWDNrZm1BSVc0MU5HcDc5czJpUUE?oc=5",
-  "published": "2026-12-30T02:03:00+00:00",
-  "topic": "Mercati globali"
- },
- {
-  "id": "bcb212afb3",
-  "title": "Inside the ‘Truth Machine’— What Kalshi Doesn’t Tell You",
-  "source": "WSJ",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOLV9jX0d6ejB2QnNkeTFlR21nMVBrS2NBXzRMX09pZEtSOVc4eGFRME9ZbUN5QlVwVkQ0c3FXSHdXa3RGU2d4VmFjYkhNTUlYQWFVUDVmVjM0NHhtUERveFFRTXZEZXVmWXk1YlBYS2RJdkxNUlg4NDFqLXE4eEdUdk1mdFpOUlRpanBBREUxdXZyWnM?oc=5",
-  "published": "2026-12-30T02:00:00+00:00",
-  "topic": "Internazionale: WSJ"
- },
- {
-  "id": "60e2e9e033",
-  "title": "Japanese stock market suffers worst year for listings in over a decade",
-  "source": "Financial Times",
-  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTDl2NzlMcTRLZzJoV0RyN0pEZWNCRjlZM2hMRVpXVkdJdnYyalZsSEpVaE52XzhrWTdWTTVsYnBQNWRWbmR2Wlp4TV9USVZVcWRhbG12WkVvOG9IVXk4dkQ0bmtuUXBuTjI5TEs5aUZJMjdRUlRGWlZOSDRqQk5HMk5qZHo?oc=5",
-  "published": "2026-12-30T01:40:27+00:00",
-  "topic": "Internazionale: Financial Times"
- },
- {
-  "id": "9d829c1031",
-  "title": "Private credit manager Benefit Street sees no AI bubble contagion risk",
-  "source": "Nikkei Asia",
-  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPck5qN0FMczhCM3JTMktrOW9aRlQyckVmNUhMdV9SSzEyRXpEZ01tbnFxM1BfckZTY3pMel9KRk1kVHo5cXNNSTdqdEpudFdQaEU1ZUVBSW0wNm81QU84a1JlbmQ4U3huVTJHMThzSEp1NURBeXRnZGZpalVXaXNEejJNT3Y4YVJMWHQ2c1oxeUI3dGtNQTAxMUtfNjdZOTVZeGJIUmtWQkJ5RzhTTll0QkgxcVdzeDUzQ240?oc=5",
-  "published": "2026-12-30T01:24:00+00:00",
-  "topic": "Private credit Europe"
  }
 ]
